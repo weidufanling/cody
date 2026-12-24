@@ -1,0 +1,105 @@
+{
+  "film": "So Clean",
+  "artist": "Silicon Chimp",
+  "source": "so clean.m4v",
+  "source_sha256": "5fe07d5ae37fe872a61b687d4756701a0dd04781e5ebbe3e0dc367e65a48fdd4",
+  "source_fps": 30,
+  "frame_number_base": 0,
+  "source_size": [
+    1080,
+    1920
+  ],
+  "display_size": [
+    1080,
+    720
+  ],
+  "method": "The portrait master squeezes the image horizontally. Matching four frames at 1:40, 2:04, 2:46 and 3:17 to earlier landscape references gives an estimated visible image ratio of 1.502 to 1.505. These viewing copies use 3:2. FFmpeg 7.1 scaled the whole picture vertically, keeping the original width, framing and orientation. The PNGs use the BT.709 video matrix. No retouching or generative reconstruction.",
+  "clip": {
+    "file": "change.mp4",
+    "start_seconds": 99,
+    "duration_seconds": 10,
+    "frames": 300,
+    "sound": false,
+    "sha256": "f8b8bfb79378faaa0df36f66929360877bef10d3f2a4ef9134842016e7a81d40",
+    "description": "The original sequence from the crystal spires through the cut to the crowd, the change of paint and the walk toward the arch. Preserve the intermediate looks only within this sequence."
+  },
+  "frames": [
+    {
+      "file": "city.png",
+      "time_seconds": 100,
+      "frame": 3000,
+      "description": "Crystal city. The walk and the scale of the crowd. This view is soft and the feet are out of frame.",
+      "sha256": "dfc6c9cfd66f74b5bde9e76ed1719ee8b5507cf6b9aed65d29a70df1da389b6b"
+    },
+    {
+      "file": "front.png",
+      "time_seconds": 105.9,
+      "frame": 3177,
+      "description": "Performance face. Clean view of the hair, left temple, paint, hoops and dark jacket just before the image dissolves.",
+      "sha256": "e5b22a71af62d8e11f32953b8d008c5fc6b5a2e65987e9f2eec792796d107b33"
+    },
+    {
+      "file": "front106.png",
+      "time_seconds": 106,
+      "frame": 3180,
+      "description": "Performance face at the earlier 1:46 reference time.",
+      "sha256": "562100dcf43f19213ea6ac9b63e3cadf40219d82c77c2aa47f93e98ae2e35c86"
+    },
+    {
+      "file": "crystal-back.png",
+      "time_seconds": 109.5,
+      "frame": 3285,
+      "description": "Rear view of the long patchwork coat on the crystal path.",
+      "sha256": "093df10202dba0d8d55ee63212b16c8b2bd7c2cdaa11d57de85da07646ccfa58"
+    },
+    {
+      "file": "front124.png",
+      "time_seconds": 124,
+      "frame": 3720,
+      "description": "Performance face at the earlier 2:04 reference time. The shot is still fading in.",
+      "sha256": "d54372e223691d34c958bbe480880790226900d0bae825cf663e09ef487ebfdd"
+    },
+    {
+      "file": "hood.png",
+      "time_seconds": 125.5,
+      "frame": 3765,
+      "description": "Closer frontal view in better light. Check the jaw, loose lock, uneven red marks and hood.",
+      "sha256": "6f3f2b35c023772923d080ea3d60f32f74b98fda5156b0e802b64432f6f483a8"
+    },
+    {
+      "file": "turn.png",
+      "time_seconds": 127.1,
+      "frame": 3813,
+      "description": "Partial turn toward screen left. Follow the zigzag over Cody’s left eye and the separate cheek mark.",
+      "sha256": "8ef865f16912d4123f92b1f04f3b1346f07d517b2432a36a31ac78b62459271b"
+    },
+    {
+      "file": "arrival.png",
+      "time_seconds": 162,
+      "frame": 4860,
+      "description": "Full figure on arrival. Use for stride and proportion. The outfit belongs to this part of the film.",
+      "sha256": "f57c349a50be6a38c83d3306e33080cf27d5aeeec299a5e39179982199b3f211"
+    },
+    {
+      "file": "nape.png",
+      "time_seconds": 166,
+      "frame": 4980,
+      "description": "Rear three-quarter view. Use for the cropped nape and rough jacket edge.",
+      "sha256": "e632921c06a107c6501cc58196948ab17d61eedb3e334b21ecb4fbff053115b5"
+    },
+    {
+      "file": "reunion-close.png",
+      "time_seconds": 186.5,
+      "frame": 5595,
+      "description": "Reunion look. The shorter fringe and dripping red around one eye belong to this scene.",
+      "sha256": "39a3da73ad9eb384fc864bfbc7c7dada66a10e024ccf1416d29ccead5ec7b4af"
+    },
+    {
+      "file": "reunion.png",
+      "time_seconds": 197,
+      "frame": 5910,
+      "description": "Reunion in profile. Cody is on the right in gold knit, touching foreheads with the partner.",
+      "sha256": "fdab0840fc4834ef0ca8e223611bd03247efa941fdc316e0bd8fc57c368f73f9"
+    }
+  ]
+}

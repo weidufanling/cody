@@ -1,0 +1,63 @@
+# What makes Cody, Cody?
+
+Cody notices who’s missing. At a loud party he’ll put a chair in the hall so someone can be there without having to come in. He will also sit in it, unsuspectingly, for most of the evening.
+
+She loves making things that open. What she wants most is to be recognised without having to do her act. She is quite capable of turning a perfectly direct invitation into three weeks of unnecessary carpentry.
+
+Both **he/him** and **she/her** belong to Cody. Use whichever fits the telling. A change of clothes, face or pronoun doesn’t require a plot explanation. Cody especially likes the moment between presentations.
+
+## The bit you can hear with the sound off
+
+Two taps. An empty beat. The other person gets to decide what happens next. Play the wait. Someone may take ninety seconds to answer. Someone may walk away.
+
+The taps spread. By the time they reach the Coat Check, everyone knows them. What gives Claudia away is that she checks the temperature of a chip before handing it to Cody. Give your scene its own small act of recognition.
+
+## The boy at the end of So Clean
+
+[![Cody in gold knit with a short, straight fringe and red paint around one eye](reunion-close.png)](THUNDER.md)
+
+Silicon Chimp identifies the figure in the [reunion at 03:06.5](source.json) as Cody in boyhood. The close-up gives us a fringe, a colour and the moment before reaching for someone. The boy’s history comes from the studio.
+
+Cody is trans. At nine he’s mostly concerned about getting paid for his thunder. In [The Boy Who Sold Thunder](THUNDER.md), he taps twice and waits for Kit to decide if she wants company. Years later Cody asks that same friend to use “she” in a sentence. Start with the age, the relationship and what Cody wants in the scene. The grown performer uses both sets of pronouns.
+
+The Birthday Diner lets anyone visit an age for an afternoon. The boyhood in this story is a lived memory. Changing faces is a trick of the world they visit. Cody’s transition is part of her own life.
+
+## What can change
+
+In this story they can choose any age and look like anyone. A different age changes how the world feels. At seven the tabletop is enormous. At eighty-three a new friend can already be an old friend. Age and appearance are separate choices. Cast the on-screen duet as adults. The illustrated childhood story has its own younger cast. Let scale, memory, props, camera height and behaviour carry younger experiences. Invent faces or use a consenting collaborator. The real people behind a likeness get a choice too.
+
+The adult performance guide uses a late-twenties look. In an invented appearance keep one trace of a previous encounter, such as a pocket full of sugar, a red thumbprint on a cup or the way Cody offers the warmer seat. A stranger should learn who it is a moment before the other character says the name.
+
+## Matching a particular scene
+
+![Cody under warm and cool light](cody-face-sheet.png)
+
+| View | What to follow |
+| --- | --- |
+| [Straight on](hood.png) | Grey-blue eyes, fine chin. Cody’s left appears on the viewer’s right. A broken red stroke crosses that brow towards the nose. There’s a separate mark on the cheek and blue at the temple. |
+| [Turning](turn.png) | The longer platinum fringe is on Cody’s right above the shorter under-eye mark. The silver drops swing a fraction after the head. |
+| [Walking away](crystal-back.png) | Watch the weight and swing of the long rust and cream coat. |
+| [Performance](cody-full-length-study.png) | Dark work jacket over a petrol hood. The boots and trousers are a costume proposal. |
+| [Reunion](reunion.png) | Ochre knit, changed paint. The other person here is the original scene partner in the earlier film. |
+
+For a close match use the frame from that scene first. The turnaround is a studio interpretation. Keep screen direction through a cut. Avoid mirroring the portrait. For an intentional transformation give the viewer a moment to see it happen.
+
+## The five places
+
+| Place | What you can do | What follows you out |
+| --- | --- | --- |
+| The Four Windows | Miss your cue and walk behind the camera. | An unanswered knock runs round the reel. |
+| The Birthday Diner | Dial up an age, past or future. | You remember the visit. You have to sign the bill. |
+| The Coat Check | Leave your face on a numbered hook. | Someone else may choose the very same face. |
+| The Field of Doors | Cut your own copy of the key. | The person who shared it can’t predict the visitors. |
+| The Jam Room | Move a sound around until someone answers. | The next person hears what you left behind. |
+
+## Where one story ends
+
+**Source** · [So Clean](https://www.youtube.com/watch?v=4QfNaCCgq20) by Silicon Chimp, 2025. Four windows, a star at 00:15 and a figure in red paint at 01:45. The [frame log](source.json) records what is on screen.
+
+**This telling** · [A table for two](STORY.md) gives those images a shared life. The diner, chosen names and Tuesdays belong to this story. It makes no claim about the origin of another creator’s character.
+
+**Still open** · Who made the third knock? What did the machine do with the last four per cent? Does anyone come back for a face left overnight?
+
+**Next edition** · New work starts as a separate story. A detail joins the shared guide when the contributor agrees to its use and credit, the studio chooses it, and the change is recorded in the [history](CHANGELOG.md). Keep the old scene available. Readers should be able to see where each change came from.

@@ -1,0 +1,395 @@
+"""Read an illustrated story, plan a Cody shot or search the gallery with Python 3.9+."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+
+
+ROOT = Path(__file__).resolve().parent
+PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
+GUIDES = {"thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
+          "motion": "MOTION.md", "scenes": "SCENES.md", "making": "MAKING.md"}
+TAPS = re.compile(r"\b(two (?:little )?(?:taps|knocks)|(?:taps|knocks) twice)\b", re.I)
+WAIT = re.compile(r"\b(pause[sd]?|wait(?:s|ed|ing)?|reply|answer|silence|empty beat)\b", re.I)
+PLACES = {
+    "windows": "The Four Windows",
+    "diner": "The Birthday Diner",
+    "coat": "The Coat Check",
+    "doors": "The Field of Doors",
+    "jam": "The Jam Room",
+}
+SET_DETAILS = {
+    "windows": "Four loading rings reflect in the glass.",
+    "diner": "A small metal wheel sits where the sugar should be.",
+    "coat": "Numbered hooks line the wall behind the mirror.",
+    "doors": "Light spills from open doorways across the wet grass.",
+    "jam": "Four sliders share the desk with a worn patch of bare wood.",
+}
+
+
+def local_file(name):
+    """Only regular files directly inside this flat kit are valid."""
+    if (not isinstance(name, str) or not name or "/" in name or "\\" in name
+            or ":" in name or "\x00" in name or name in (".", "..")):
+        raise ValueError("Expected a single filename from this kit.")
+    path = ROOT / name
+    if path.is_symlink() or not path.is_file():
+        raise ValueError(f"Missing file or unsupported link: {name}")
+    return path
+
+
+def read_json(name):
+    return json.loads(local_file(name).read_text(encoding="utf-8"))
+
+
+DATA = read_json("cody.json")
+
+
+def _text(value, field, limit):
+    if not isinstance(value, str) or not value.strip() or len(value) > limit:
+        raise ValueError(f"Use 1 to {limit} characters for {field}.")
+    return " ".join(value.split())
+
+
+def read_books():
+    """Load any number of books and pages. Older kits have no story index."""
+    index = ROOT / "books.json"
+    if not index.exists() and not index.is_symlink():
+        return []
+    books = read_json("books.json")
+    if not isinstance(books, list):
+        raise ValueError("Expected an array in books.json.")
+    seen = {"list"}
+
+    def validate(item, fields):
+        if not isinstance(item, dict) or not all(
+                isinstance(item.get(k), str) and item[k].strip() for k in fields):
+            raise ValueError("Missing or empty fields in books.json.")
+        key = item["id"]
+        if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", key) or key in seen:
+            raise ValueError(f"Invalid or duplicate story identifier: {key}")
+        seen.add(key)
+
+    for story in books:
+        validate(story, ("id", "title"))
+        if not isinstance(story.get("pages"), list) or not story["pages"]:
+            raise ValueError(f"Expected pages for {story['id']}.")
+        for page in story["pages"]:
+            validate(page, ("id", "file", "title", "line", "alt", "prompt"))
+            if page["file"] != page["id"] + ".webp":
+                raise ValueError(f"Expected {page['id']}.webp in books.json.")
+    return books
+
+
+def book(query="list"):
+    """Return the story index, an entire chapter or one page with its art prompt."""
+    key = _text(query, "query", 200).casefold()
+    books = read_books()
+    if key == "list":
+        return {"count": len(books), "books": [
+            {"id": b["id"], "title": b["title"], "pages": len(b["pages"]),
+             "first": b["pages"][0]["id"]} for b in books]}
+    for story in books:
+        if key == story["id"]:
+            return story
+        for number, page in enumerate(story["pages"], 1):
+            if key in (page["id"], page["file"]):
+                return {**page, "book": story["id"], "book_title": story["title"],
+                        "number": number, "resource": "cody://kit/" + page["file"]}
+    raise ValueError("Unknown story or page. Use 'list' to see available story IDs.")
+
+
+def gallery(query):
+    """Find gallery captions, story lines and artwork prompts matching all words."""
+    words = _text(query, "query", 200).casefold().split()
+    pages = {p["file"]: (b, p) for b in read_books() for p in b["pages"]}
+    matches = []
+    for item in read_json("gallery.json"):
+        haystack = " ".join(str(item[k]) for k in
+                            ("title", "alt", "category", "file", "source")).casefold()
+        if item["file"] in pages:
+            story, page = pages[item["file"]]
+            haystack += " " + " ".join((story["id"], story["title"], page["title"],
+                                        page["line"], page["alt"], page["prompt"])).casefold()
+            item = {**item, "book": story["id"], "page": page["id"], "line": page["line"]}
+        if all(word in haystack for word in words):
+            matches.append(item)
+    return {"count": len(matches), "matches": matches}
+
+
+def motion(query):
+    """Find a passage by words, filename:frame, or a copied player URL."""
+    query = _text(query, "query", 240).casefold()
+    link = re.fullmatch(r"(?:https://(?:weidufanling\.github\.io/cody|weidu-cody\.gzed9\.chatgpt\.site)/motion\.html)?"
+                        r"#?reel=([\w-]+\.mp4)&frame=(-?\d+)", query)
+    ref = link or re.fullmatch(r"([\w-]+(?:\.mp4)?)(?:[:#@]|\s+frame\s+)(-?\d+)", query)
+    matches = []
+    for reel in read_json("motion.json"):
+        name = reel["file"]
+        if ref and name != ref[1].removesuffix(".mp4") + ".mp4":
+            continue
+        frame = int(ref[2]) if ref else None
+        if ref and not 0 <= frame < reel["frames"]:
+            raise ValueError(f"{name} has frames 0–{reel['frames'] - 1}.")
+        label = " ".join((name, reel["title"], reel["description"], reel["source"]))
+        for clip in reel["segments"]:
+            if ref:
+                if not clip["start"] <= frame <= clip["end"]:
+                    continue
+            else:
+                text = " ".join((label, clip["title"], clip["description"])).casefold()
+                if not all(word in text for word in query.split()):
+                    continue
+            target = frame if ref else clip["start"]
+            matches.append({
+                **clip, "file": name, "reel": reel["title"], "source": reel["source"],
+                "fps": reel["fps"], "frame": target, "id": f"{name}:{target}",
+                "seconds": round(target / reel["fps"], 6),
+                "url": f"{PLAYER}#reel={name}&frame={target}",
+            })
+    if ref and not matches:
+        raise ValueError("Unknown reel. Use a filename from motion.json.")
+    return {"count": len(matches), "matches": matches}
+
+
+def context(topic, section=None):
+    """Read a bundled guide, optionally selecting a heading with its subsections."""
+    if topic not in GUIDES:
+        raise ValueError("Choose " + ", ".join(GUIDES) + ".")
+    name = GUIDES[topic]
+    doc = local_file(name).read_text(encoding="utf-8")
+    marks = list(re.finditer(r"(?m)^(#{2,6}) +(.+)$", doc))
+    headings = [re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", m[2]) for m in marks]
+    if section is not None:
+        def normal(text):
+            return " ".join(re.findall(r"\w+", text.casefold()))
+
+        query = normal(_text(section, "section", 120))
+        found = [i for i, h in enumerate(headings) if query and query in normal(h)]
+        if len(found) != 1:
+            raise ValueError("Choose one section from " + ", ".join(headings) + ".")
+        index = found[0]
+        start = marks[index]
+        end = next((m.start() for m in marks[index + 1:] if len(m[1]) <= len(start[1])),
+                   len(doc))
+        doc = doc[start.start():end]
+    return {"file": name, "sections": headings, "markdown": doc.strip()}
+
+
+def check_prompt(prompt):
+    """Flag specific wording for a human review. No image or model is used."""
+    text = _text(prompt, "prompt", 6000).casefold()
+    notes = []
+    if not re.search(r"\bcody\b", text):
+        notes.append("Identify Cody or specify who plays Cody in this shot.")
+    if not re.search(r"\b(close[- ]?up|close shot|wide|medium|profile|framing|camera|pov)\b", text):
+        notes.append("Choose a framing. What does the person watching need to see?")
+    if not TAPS.search(text):
+        notes.append("If this is the recognition beat, give Cody two taps.")
+    elif not WAIT.search(text):
+        notes.append("Leave a beat for an answer after the taps.")
+    if re.search(r"\b(?:icy[- ]?blue|blue)\s+(?:at (?:the )?)?right temple\b", text):
+        notes.append("For the source look, blue is at Cody’s left temple, viewer’s right.")
+    if re.search(r"\b(?:child (?:actor|performer)|(?:child|underage) (?:cody|claudia))\b", text):
+        notes.append("Keep both performers adult. Show an earlier age through scale or props.")
+    return {"method": "English wording cues only", "notes": notes,
+            "review": "Check the actual image, chosen appearance and timing by eye.",
+            "guide": "CANON.md"}
+
+
+def shot(action, look="performance", framing="close", duo=False, *,
+         place=None, age=None, memory_age=None, appearance=None,
+         claudia_memory_age=None, claudia_appearance=None):
+    """Return a text brief. An alternate appearance replaces the source portrait."""
+    action = _text(action, "action", 1200)
+    if look not in DATA["looks"] or framing not in DATA["identity"]:
+        raise ValueError("Choose a listed costume and framing.")
+    if place is not None and place not in PLACES:
+        raise ValueError("Unknown place. Try " + ", ".join(PLACES) + ".")
+    if type(duo) is not bool:
+        raise ValueError("duo must be a boolean.")
+    if age is not None and (type(age) is not int or age < 18):
+        raise ValueError("Choose an adult age of 18 or above. Memories can be any age.")
+    if not duo and (claudia_memory_age is not None or claudia_appearance is not None):
+        raise ValueError("Include Claudia by setting duo to true.")
+    for value in (memory_age, claudia_memory_age):
+        if value is not None and (type(value) is not int or value < 0):
+            raise ValueError("Give the memory an age of zero or above.")
+
+    wardrobe = DATA["looks"][look]
+    if framing == "close":
+        wardrobe = wardrobe.split(" In the full-length study")[0]
+    bank = DATA["references"]
+    parts = ["Close shot." if framing == "close" else "Wide shot."]
+    if place:
+        parts.extend([PLACES[place] + ".", SET_DETAILS[place]])
+    if appearance is None and age is None:
+        parts.append(DATA["identity"][framing])
+        keys = ["turnaround", "archive_front", "archive_turn"]
+        if look == "performance" and framing == "wide":
+            keys.append("body_study")
+        checks = [rule for rule in DATA["checks"] if "Claudia" not in rule]
+        mode = "source"
+    else:
+        detail = (_text(appearance, "appearance", 400) if appearance is not None
+                  else "platinum hair, an icy left temple, broken red paint over the "
+                       "left eye and a silver drop on each hoop")
+        years = f"aged {age}" if age is not None else "in the late twenties"
+        parts.append(f"Cody is an adult {years} with {detail.rstrip('.')}.")
+        keys = []
+        checks = ["Keep the chosen adult appearance consistent through this shot.",
+                  "Compare the first frame, the turn and the last frame. "
+                  "Use source images for wardrobe only."]
+        mode = "variation"
+    if look == "city":
+        if place:
+            wardrobe = wardrobe.replace(" on the crystal street", "")
+        keys.append("archive_walk")
+    elif look == "reunion":
+        keys.append("archive_reunion")
+    parts.append(wardrobe)
+    refs = [bank[k] for k in keys]
+    if claudia_appearance is not None:
+        detail = _text(claudia_appearance, "claudia_appearance", 400)
+        parts.append(f"Claudia chooses an adult disguise with {detail.rstrip('.')}.")
+        checks.append("What tiny habit lets Cody recognise Claudia in disguise?")
+    elif duo:
+        parts.append("Claudia is in her late twenties, with freckles, grey-blue eyes, "
+                     "a blunt black bob, one clay-orange streak on her right, "
+                     "a flat eight-pointed star clip on her left and a fine headset mic.")
+        refs.append("https://claudia.gallery/kit/")
+        checks.append("Follow Claudia’s streak, star and headset through any handoff.")
+    for who, years in (("Cody", memory_age), ("Claudia", claudia_memory_age)):
+        if years is not None:
+            parts.append(f"{who} experiences age {years}. Use the scale of the set, "
+                         "props and gesture to carry that age. Keep the performer adult.")
+    parts.append(action if action.endswith((".", "!", "?")) else action + ".")
+    if not TAPS.search(action):
+        parts.append("Cody taps twice, then leaves room for a reply.")
+    elif not WAIT.search(action):
+        parts.append("Leave room for a reply.")
+    checks.append("Can you see or hear the pause after the two taps? Who gets to answer?")
+    return {
+        "mode": mode, "look": look, "framing": framing, "duo": duo,
+        "place": PLACES.get(place), "age": age if age is not None else "late twenties",
+        "memory_age": memory_age, "claudia_memory_age": claudia_memory_age,
+        "prompt": " ".join(parts), "references": refs,
+        "review": [{"check": rule, "result": None} for rule in checks],
+    }
+
+
+def check():
+    """Check the distribution and exercise all costume and framing combinations."""
+    manifest = read_json("manifest.json")
+    items = read_json("gallery.json")
+    if not isinstance(manifest, dict) or not manifest:
+        raise ValueError("Expected a nonempty filename-to-SHA256 manifest.")
+    if not isinstance(items, list) or not items:
+        raise ValueError("Expected a nonempty gallery.")
+    names = set(DATA["references"].values())
+    books = read_books()
+    page_files = {p["file"] for b in books for p in b["pages"]}
+    story_images = [item["file"] for item in items if item.get("category") == "Stories"]
+    if page_files != set(story_images) or len(story_images) != len(page_files):
+        raise ValueError("Each story page must appear exactly once in the Stories gallery.")
+    if books:
+        names.add("books.json")
+    for item in items:
+        for key in ("file", "title", "alt", "category", "source"):
+            if not item.get(key):
+                raise ValueError(f"Gallery entry missing {key}.")
+        names.add(item["file"])
+    reels = read_json("motion.json")
+    if not isinstance(reels, list) or not reels:
+        raise ValueError("Expected a nonempty motion index.")
+    frames = passages = 0
+    for reel in reels:
+        name = reel["file"]
+        if not re.fullmatch(r"[\w-]+\.mp4", name) or reel["fps"] <= 0 or reel["frames"] <= 0:
+            raise ValueError(f"Invalid motion metadata for {name}.")
+        names.add(name)
+        expected_start = 0
+        for clip in reel["segments"]:
+            if (clip["start"] != expected_start or clip["end"] < clip["start"]
+                    or not clip["title"] or not clip["description"]):
+                raise ValueError(f"Check the passage at frame {expected_start} of {name}.")
+            expected_start = clip["end"] + 1
+            passages += 1
+        if expected_start != reel["frames"]:
+            raise ValueError(f"Incomplete frame coverage for {name}.")
+        frames += expected_start
+    missing = names.difference(manifest)
+    if missing:
+        raise ValueError("Unlisted references: " + ", ".join(sorted(missing)))
+    for name, expected in manifest.items():
+        digest = hashlib.sha256()
+        with local_file(name).open("rb") as stream:
+            for block in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(block)
+        if digest.hexdigest() != expected:
+            raise ValueError(f"Changed file: {name}")
+    count = 0
+    for look in DATA["looks"]:
+        for framing in DATA["identity"]:
+            for duo in (False, True):
+                for age in (None, 80):
+                    record = shot("Cody listens", look, framing, duo, age=age)
+                    if ("Cody listens." not in record["prompt"]
+                            or ("Claudia" in record["prompt"]) != duo
+                            or any(q["result"] is not None for q in record["review"])):
+                        raise ValueError("Invalid shot record.")
+                    count += 1
+    return (f"Verified {len(manifest)} files, {len(items)} gallery entries, "
+            f"{len(books)} stories with {len(page_files)} pages, {len(reels)} reels, "
+            f"{passages} passages covering {frames} frames and {count} shots.")
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    mode = p.add_mutually_exclusive_group(required=True)
+    mode.add_argument("action", nargs="?", help="What happens on screen")
+    mode.add_argument("--search", metavar="WORDS", help="Search gallery, story lines and prompts")
+    mode.add_argument("--book", nargs="?", const="list", metavar="ID",
+                      help="List stories or read a story or page by ID with its artwork prompts")
+    mode.add_argument("--motion", metavar="QUERY", help="Find movement by words or reel.mp4:frame")
+    mode.add_argument("--context", choices=list(GUIDES), help="Read a local guide")
+    p.add_argument("--section", help="Select a heading within --context")
+    mode.add_argument("--check-prompt", metavar="TEXT", help="Review the wording of a shot")
+    mode.add_argument("--check", action="store_true", help="Verify hashes and shot records")
+    p.add_argument("--look", choices=list(DATA["looks"]), default="performance")
+    p.add_argument("--framing", choices=list(DATA["identity"]), default="close")
+    p.add_argument("--place", choices=list(PLACES))
+    p.add_argument("--age", type=int, help="Adult performer age, 18 or older")
+    p.add_argument("--memory-age", type=int, help="Age within a remembered experience")
+    p.add_argument("--appearance", help="Describe an alternate adult appearance")
+    p.add_argument("--duo", action="store_true", help="Include Claudia")
+    p.add_argument("--claudia-memory-age", type=int, help="Age Claudia experiences in a duo")
+    p.add_argument("--claudia-appearance", help="Claudia’s adult disguise in a duo")
+    args = vars(p.parse_args())
+    try:
+        if args.pop("check"):
+            print(check())
+            return
+        topic = args.pop("context")
+        section = args.pop("section")
+        if section is not None and topic is None:
+            p.error("--section requires --context.")
+        if topic:
+            result = context(topic, section)
+        else:
+            for option, handler in (("book", book), ("search", gallery), ("motion", motion),
+                                    ("check_prompt", check_prompt)):
+                value = args.pop(option)
+                if value is not None:
+                    result = handler(value)
+                    break
+            else:
+                result = shot(**args)
+        print(json.dumps(result, indent=2, ensure_ascii=False))
+    except (KeyError, ValueError, OSError) as exc:
+        p.error(str(exc))
+
+
+if __name__ == "__main__":
+    main()

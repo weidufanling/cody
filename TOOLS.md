@@ -1,0 +1,144 @@
+# Direct a scene
+
+[Story](STORY.md) · [Character guide](CANON.md) · [Gallery data](gallery.json) · [Credits](CREDITS.md)
+
+Try the diner scene from [A table for two](STORY.md#the-birthday-diner). Cody chooses eighty-three. Claudia chooses seven. Both actors are adults. Where would you put the camera to make the table feel enormous?
+
+Download and unpack the [Cody repository](https://github.com/weidufanling/cody) or clone it. Open a terminal in the folder containing `cody.py`. Python 3.9 or newer is all you need. On Windows, `py -3` can stand in for `python3`.
+
+```sh
+python3 cody.py --duo --place diner --age 83 --claudia-memory-age 7 "Cody ducks under the table to check for monsters."
+```
+
+The result is a JSON shot brief. Read the `prompt`, open the images under `references`, then decide which details your scene needs. Every review question starts with a blank result. Copy the brief into your own project and mark those after watching a take. The tools make no external calls, render no media and need no API keys.
+
+## Find a page from a picture story
+
+Use the short list to pick a story. Ask for a whole chapter or a single image and its original prompt.
+
+```sh
+python3 cody.py --book
+python3 cody.py --book thunder
+python3 cody.py --book thunder-01
+```
+
+[Open the illustrated reader](https://weidu-cody.gzed9.chatgpt.site/books.html#thunder-01) · [All pages and captions](books.json)
+
+## Try three different shots
+
+**Keep the original performance look.** See how much the person outside the frame can change the scene.
+
+```sh
+python3 cody.py --place jam "Cody slides the spare chair towards a sound on the stairs."
+```
+
+**Give them matching disguises.** Decide how long the audience needs to work out who’s who.
+
+```sh
+python3 cody.py --duo --place coat --appearance "silver curls and a red thumbnail" --claudia-appearance "silver curls and a red thumbnail" "One checks a chip for heat. The other has already eaten three."
+```
+
+**Change the scale.** Try this as a wide shot, then run it again with `--framing close`.
+
+```sh
+python3 cody.py --place doors --look city --framing wide --memory-age 6 "Cody reaches for the handle with both hands."
+```
+
+| Choice | What changes |
+| --- | --- |
+| `--place windows`, `diner`, `coat`, `doors`, `jam` | One detail from the setting. Leave this out to invent a place. |
+| `--look performance`, `city`, `reunion` | Clothes and relevant visual references. The default is the performance jacket. |
+| `--framing close`, `wide` | The default is close. A wide performance shot adds the full-length study. |
+| `--age 83` | Cody’s visible adult age, 18 or above. |
+| `--appearance "…"` | Replace Cody’s source portrait. Describe a fictional face or work with a consenting collaborator. |
+| `--duo` | Add Claudia. Use `--claudia-appearance "…"` for a disguise. |
+| `--memory-age 6`, `--claudia-memory-age 7` | The age each person experiences, from zero up. Play it through gesture, props or scale. Claudia’s options require `--duo`. |
+
+The brief’s `mode` describes Cody. Specifying an age or alternate appearance switches to `variation`. This leaves out the face sheet so the portrait won’t compete with your casting. Any archive references in this mode are wardrobe suggestions. Keep the pause after the two taps long enough for someone else to decide what happens.
+
+## Find a picture
+
+```sh
+python3 cody.py --search "doors grass"
+python3 cody.py --search "silver"
+```
+
+Every word must match somewhere in the title, description, category, filename or source. For pictures in Stories the search also includes lines and prompts. The first search finds [The field at dawn](doors.jpg). Each result includes a local filename and alt text. Check [credits and reuse](CREDITS.md) before publishing.
+
+## Find a shot or a single frame
+
+Try to catch the moment the red paint settles. Search the [motion index](MOTION.md) first, then take a closer look fifteen frames into that passage.
+
+```sh
+python3 cody.py --motion "silver temple"
+python3 cody.py --motion "change.mp4:207"
+```
+
+The first result starts at [frame 192](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=192). The second lands on [frame 207](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207), 6.9 seconds into the same reel. The returned `id` pairs a filename with a zero-based frame number. The `url` can be pasted back into a search in quotes. The tool constructs the link locally and reads only the bundled index.
+
+Each text search tests all words against the reel and passage names, descriptions, filename and source. Every matching passage has its own inclusive `start` and `end` frames. Compare `missed-cue.mp4:74` and `booth.mp4:74` to see why a frame number needs its reel.
+
+## Read a recipe and check a prompt
+
+```sh
+python3 cody.py --context thunder --section "same hall"
+python3 cody.py --context making --section "two clocks"
+python3 cody.py --context prompts --section "third knock"
+python3 cody.py --context story --section "the coat check"
+python3 cody.py --check-prompt "Close shot. Cody taps twice."
+```
+
+Choose `canon`, `story`, `motion`, `making`, `scenes` or `prompts`. Omit `--section` for the entire guide and a list of headings. A few words from a unique heading select just that passage. The [production prompts](PROMPTS.md) describe the studio pictures. The [editing guide](MAKING.md) takes you through the decisions behind the music video.
+
+The last command asks where the reply goes. Try adding “Cody waits until the kettle stops whistling.” The checker uses English word patterns to flag details such as a missing camera cue, a reversed temple mark or a pause left out of the action. An empty list of notes only means those patterns raised no questions. Watch the performance before deciding whether the shot works.
+
+## Connect a local assistant
+
+The included [MCP server](cody_mcp.py) runs as a local subprocess. Point a client that supports [standard input and output](https://modelcontextprotocol.io/specification/2025-11-25/basic/transports#stdio) to the Python executable and the full path of `cody_mcp.py`. Find both in a terminal from the kit folder.
+
+```sh
+python3 -c "import sys, pathlib; print(sys.executable); print(pathlib.Path('cody_mcp.py').resolve())"
+```
+
+For clients that use an `mcpServers` block, substitute the two paths in this example. Each path stays one string, including any spaces.
+
+```json
+{
+  "mcpServers": {
+    "cody": {
+      "command": "/absolute/path/to/python3",
+      "args": ["-B", "/absolute/path/to/cody_mcp.py"]
+    }
+  }
+}
+```
+
+Restart or reconnect the client. Try asking it to find a picture of doors in wet grass, read the diner story, then plan the moment just before Cody crawls under the table.
+
+| [Tool](https://modelcontextprotocol.io/specification/2025-11-25/server/tools) | Example arguments |
+| --- | --- |
+| `cody_book` | `{"query":"thunder-01"}` |
+| `cody_gallery` | `{"query":"doors grass"}` |
+| `cody_shot` | `{"action":"Cody puts down the spoon.","place":"diner","age":83,"duo":true,"claudia_memory_age":7}` |
+| `cody_motion` | `{"query":"change.mp4:207"}` |
+| `cody_context` | `{"topic":"prompts","section":"third knock"}` |
+| `cody_check_prompt` | `{"prompt":"Close shot. Cody taps twice."}` |
+
+For `cody_shot`, use the terminal option names with underscores in place of hyphens. All six tools return JSON as text. A host with [resource support](https://modelcontextprotocol.io/specification/2025-11-25/server/resources) can read `cody://kit/STORY.md`, `cody://kit/CANON.md`, `cody://kit/books.json`, `cody://kit/motion.json` and `cody://kit/gallery.json`. Append a gallery filename to `cody://kit/` to request an image, for example `cody://kit/doors.jpg`. Request images individually to keep replies small. Motion searches return reference links. The server leaves the video files on disk.
+
+The server exposes only the text and images named in `RESOURCES`. It rejects symlinks, arbitrary paths and unknown resource names. It has no upload, shell or editing functions. Your chosen client may send results to its model provider. Use the terminal directly if you want everything kept offline.
+
+The server supports the [MCP initialization handshake](https://modelcontextprotocol.io/specification/2025-11-25/basic/lifecycle) for 2025-11-25, 2025-06-18 and 2025-03-26. It accepts one JSON-RPC message per line, up to 64 KiB including the newline, and exits when the client closes standard input. Running it by hand waits quietly for a client.
+
+## Check your copy
+
+```sh
+python3 cody.py --check
+python3 -B -m unittest -v test_cody
+```
+
+The first command compares the files listed in [the manifest](manifest.json) to their SHA-256 digests, checks the frame ranges for gaps and exercises the shot combinations. Compare any changed file with the same release. The tests exercise both ends of every motion passage, character variations, guide lookup, prompt review and an actual stdio exchange, including error recovery. For visual continuity, check the source frame, the moment of the turn and the last frame yourself.
+
+## Updating the site
+
+The HTML files are ready to read. To change the guide, edit the Markdown sources. Edit the homepage in `home.in`, and edit the still records in `gallery.json`. Keep story art in sync with `books.json` and edit the reader in `books.in`. A maintainer rebuilding the HTML, display previews and manifest needs Python with the Markdown package and FFmpeg with WebP support. Run `python3 build.py` in a clean copy containing only files you intend to share, then run the two checks above. The gallery retains the original image files. Updating the film reels also requires refreshing the embedded motion index and contact sheets in motion.html.

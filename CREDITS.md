@@ -1,0 +1,23 @@
+# Credits and use
+
+**Cody was created by Silicon Chimp.** The early performance appears in [So Clean](https://www.youtube.com/watch?v=4QfNaCCgq20) (2025). The studio later gave the performer the name Cody. The first joint story here is [A table for two, ninety seconds apart](STORY.md).
+
+**Claudia is an open character by anabology ([claudia.gallery](https://claudia.gallery/)).** See her [character reference](https://claudia.gallery/claudia/), [use guide](https://claudia.gallery/use/) and [creator toolkit](https://github.com/anabologyco-maker/claudia-bot). The connection between the earlier star and Claudia’s clip is a piece of fiction for this duet. This is an independent Silicon Chimp project. It has no affiliation with anabology or Anthropic.
+
+## Make something
+
+Use this guide as a reference to draw, write, rehearse and plan your own Cody scenes. Try the tools locally. Share your own work under your own name. We’d love a link back to the guide. A suggested credit is “Cody by Silicon Chimp · weidu-cody.gzed9.chatgpt.site”. Credit Claudia separately when she appears. Say what was AI-assisted.
+
+This reference collection has no blanket commercial, merchandise, training or redistribution licence. For use of the supplied artwork, footage or recordings in a release, or to discuss other rights, [ask the studio](https://github.com/weidufanling/cody/issues/new). The Jam Room is a separate listening and mixing session. Other creators’ terms remain their own. Keep a copy of the source, version and permission for work you plan to publish.
+
+## Where the materials come from
+
+- **So Clean.** Eleven stills and four silent reels from the original film, corrected for display. The [frame record](source.json) preserves the source numbers and dimensions. The [motion guide](MOTION.md) explains which ranges are continuous.
+- **Skeleton Key.** The studio’s AI-assisted performance tests supply the duet pictures and ten additional silent reels. Individual shots are experiments. For a precise portrait, start with the film and check the side of each mark. Film stills can differ from the guide.
+- **Studies.** The face sheet is an earlier studio interpretation. The full-length costume and stairwell are proposed designs. The dream portrait is a production study.
+- **Story pictures.** Eight AI-generated variations using the studio’s existing reference portraits. Read the [complete image prompts](PROMPTS.md). The puppet, print, ceramic and illustrated scenes explore the world outside the filmed performance.
+- **Picture stories.** 72 separate illustrations made with OpenAI image generation. The Boy Who Sold Thunder uses [the reunion close-up](reunion-close.png) from *So Clean* at 03:06.5. The other chapters use [Cody](dream.jpeg) and [the pair](laugh.jpg). Open any [page](https://weidu-cody.gzed9.chatgpt.site/books.html) to see its exact prompt. WebP editions keep the source dimensions. The caption and alt text reflect the finished picture, which may differ from the brief.
+- **Words and tools.** Silicon Chimp with OpenAI Codex. Claude Fable 5.2 contributed story starts and Gemini Neon contributed camera ideas for the [scene workshop](SCENES.md). All are creative suggestions. The character guide records the choices made for this edition.
+- **Before We Had Names.** An independent Silicon Chimp duet with AI-assisted lyrics, performances, instruments and imagery. The [public mix](https://jam.weidufanling.au/) is available at Weidu. This repository carries no soundtrack.
+
+[Look through the gallery](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Propose a scene](CONTRIBUTING.md)

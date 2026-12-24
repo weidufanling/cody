@@ -1,0 +1,336 @@
+"""Run from this directory with python3 -B -m unittest -v test_cody."""
+import base64
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+
+import cody
+import cody_mcp as mcp
+
+
+class Kit(unittest.TestCase):
+    def test_boyhood(self):
+        self.assertIn("cupboard", cody.context("thunder")["markdown"].lower())
+        self.assertIn("Kit", cody.context("thunder", "same hall")["markdown"])
+        self.assertEqual(mcp.RESOURCES["cody://kit/THUNDER.md"], "THUNDER.md")
+        self.assertEqual(cody.book("thunder-01")["file"], "thunder-01.webp")
+
+    def test_source(self):
+        shot = cody.shot("Cody looks up", framing="wide")
+        self.assertEqual(shot["mode"], "source")
+        self.assertIn("cody-full-length-study.png", shot["references"])
+        self.assertNotIn("Claudia", shot["prompt"])
+        self.assertTrue(all(q["result"] is None for q in shot["review"]))
+        self.assertIn("crystal-back.png", cody.shot("Walk", "city")["references"])
+        self.assertIn("reunion.png", cody.shot("Look", "reunion")["references"])
+
+    def test_variation(self):
+        shot = cody.shot("Cody pockets the candle.", duo=True, place="diner",
+                         age=73, memory_age=6, appearance="a crown of silver curls")
+        self.assertEqual(shot["mode"], "variation")
+        for term in ("Birthday Diner", "aged 73", "silver curls", "experiences age 6",
+                     "Claudia", "taps twice", "reply"):
+            self.assertIn(term, shot["prompt"])
+        self.assertNotIn("platinum", shot["prompt"])
+        self.assertNotIn("cody-face-sheet.png", shot["references"])
+        self.assertEqual(cody.shot("Smile", age=18, memory_age=0)["memory_age"], 0)
+
+    def test_diner_and_coat_check(self):
+        shot = cody.shot("Cody ducks under the table.", duo=True, age=83,
+                         claudia_memory_age=7, place="diner")
+        self.assertIn("Claudia experiences age 7.", shot["prompt"])
+        self.assertIn("Keep the performer adult.", shot["prompt"])
+        disguise = "a silver braid"
+        shot = cody.shot("They turn.", duo=True, place="coat", appearance=disguise,
+                         claudia_appearance=disguise)
+        self.assertEqual(shot["prompt"].count(disguise), 2)
+        with self.assertRaises(ValueError):
+            cody.shot("Smile", claudia_appearance=disguise)
+
+    def test_input(self):
+        for args in ({"action": " "}, {"action": "x" * 1201}, {"age": 17},
+                     {"age": True}, {"memory_age": -1}, {"duo": 1}, {"place": "road"},
+                     {"appearance": ""}, {"framing": "overhead"}, {"look": "unknown"}):
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                cody.shot(**{"action": "Smile", **args})
+
+    def test_gallery(self):
+        self.assertIn("doors.jpg", [m["file"] for m in cody.gallery("GRASS doors")["matches"]])
+        self.assertEqual(cody.gallery("unmatched_xyz")["count"], 0)
+        for art in cody.read_json("gallery.json"):
+            self.assertIn(art["file"], mcp.RESOURCES.values())
+
+    def test_motion(self):
+        record = cody.motion("silver temple")["matches"][0]
+        self.assertEqual((record["title"], record["frame"]), ("The new face", 192))
+        frame = cody.motion("change.mp4:207")["matches"][0]
+        self.assertEqual(frame["url"], "https://weidu-cody.gzed9.chatgpt.site/"
+                         "motion.html#reel=change.mp4&frame=207")
+        self.assertEqual(cody.motion(frame["url"])["matches"], [frame])
+        self.assertEqual(frame["seconds"], 6.9)
+        for query in ("change.mp4:-1", "change.mp4:300", "missing.mp4:0"):
+            with self.assertRaises(ValueError):
+                cody.motion(query)
+        self.assertEqual(cody.motion("unmatched_xyz")["count"], 0)
+
+    def test_all_passage_boundaries(self):
+        reels = cody.read_json("motion.json")
+        self.assertEqual(len({r["file"] for r in reels}), len(reels))
+        for reel in reels:
+            self.assertEqual(len(reel["segments"]), cody.motion(reel["file"])["count"])
+            for clip in reel["segments"]:
+                for edge in ("start", "end"):
+                    key = f"{reel['file']}:{clip[edge]}"
+                    found = cody.motion(key)
+                    self.assertEqual(found["count"], 1)
+                    self.assertEqual(found["matches"][0]["title"], clip["title"])
+
+    def test_context(self):
+        recipe = cody.context("prompts", "third-knock")
+        self.assertIn("linocut", recipe["markdown"])
+        self.assertNotIn("cloakroom.png", recipe["markdown"])
+        self.assertIn("Cody", cody.context("canon")["markdown"])
+        self.assertIn("Table for three", cody.context("scenes", "Three beginnings")["markdown"])
+        self.assertNotIn("Table for three", cody.context("scenes", "Leave the gap")["markdown"])
+        for args in (("story", "unmatched_xyz"), ("../outside",), ("canon", "!")):
+            with self.assertRaises(ValueError):
+                cody.context(*args)
+
+    def test_prompt_review(self):
+        short = cody.check_prompt("Close shot. Cody taps twice.")
+        self.assertTrue(any("answer" in note for note in short["notes"]))
+        prompt = cody.shot("Cody taps twice.")["prompt"]
+        self.assertEqual(prompt.count("taps twice"), 1)
+        self.assertFalse(cody.check_prompt(prompt)["notes"])
+        side = cody.check_prompt("Medium shot. Cody has an icy blue right temple.")
+        self.assertTrue(any("left temple" in note for note in side["notes"]))
+
+    def test_cli(self):
+        output = subprocess.check_output(
+            [sys.executable, "-B", str(cody.ROOT / "cody.py"), "--duo", "--place", "jam",
+             "--age", "68", "--memory-age", "9", "The fader slips."], timeout=10)
+        self.assertEqual(json.loads(output)["place"], "The Jam Room")
+
+    def test_manifest_changes_and_links(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            root = Path(tmp)
+            image = {"file": "front.png", "category": "Test", "alt": "Face",
+                     "title": "Front", "source": "test"}
+            (root / "gallery.json").write_text(json.dumps([image]))
+            clip = {"title": "Intro", "description": "Watch the door.", "start": 0, "end": 1}
+            reel = {"file": "change.mp4", "fps": 24, "frames": 2, "segments": [clip]}
+            (root / "motion.json").write_text(json.dumps([reel]))
+            names = set(cody.DATA["references"].values()) | {"front.png"}
+            for name in names:
+                (root / name).write_bytes(b"test")
+            digest = hashlib.sha256(b"test").hexdigest()
+            (root / "manifest.json").write_text(json.dumps(dict.fromkeys(sorted(names), digest)))
+            self.assertIn("Verified", cody.check())
+            (root / "motion.json").write_text(json.dumps([{**reel, "frames": 3}]))
+            with self.assertRaisesRegex(ValueError, "Incomplete frame coverage"):
+                cody.check()
+            (root / "motion.json").write_text(json.dumps([reel]))
+            front = root / "front.png"
+            front.write_bytes(b"changed")
+            with self.assertRaisesRegex(ValueError, "Changed file"):
+                cody.check()
+            front.unlink()
+            try:
+                front.symlink_to(root / "gallery.json")
+            except OSError:
+                self.skipTest("Symlinks unavailable on this computer")
+            with self.assertRaises(mcp.ProtocolError):
+                mcp.resource("cody://kit/front.png", read=True)
+
+
+def request(method, params=None, number=1):
+    msg = {"jsonrpc": "2.0", "method": method, "params": params or {}}
+    if number is not None:
+        msg["id"] = number
+    return msg
+
+
+def initialize(version="2025-11-25"):
+    return request("initialize", {"protocolVersion": version, "capabilities": {},
+                                 "clientInfo": {"name": "test", "version": "1"}})
+
+
+class Books(unittest.TestCase):
+    """Use a small independent edition to exercise mixed chapter lengths and access."""
+
+    def setUp(self):
+        tmp = TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        for name in ("cody.py", "cody_mcp.py", "cody.json"):
+            (self.root / name).write_bytes(cody.local_file(name).read_bytes())
+        patcher = patch.object(cody, "ROOT", self.root)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        self.books = []
+        self.art = []
+        # A header fixture for byte transport only. The server never decodes images.
+        self.payload = b"RIFF\x04\x00\x00\x00WEBP"
+        for slug, count in (("sea", 2), ("half-moon", 1)):
+            pages = []
+            for number in range(1, count + 1):
+                key = f"{slug}-{number:02d}"
+                image = key + ".webp"
+                entry = {"file": image, "title": "A turn", "alt": "A small door."}
+                pages.append({**entry, "id": key, "line": "It creaked.",
+                              "prompt": "Dry brush with vermilion ink."})
+                self.art.append({**entry, "category": "Stories", "source": slug})
+                (self.root / image).write_bytes(self.payload)
+            self.books.append({"id": slug, "title": slug.title(), "pages": pages})
+        self.write_indexes()
+
+    def write_indexes(self):
+        (self.root / "books.json").write_text(json.dumps(self.books), encoding="utf-8")
+        (self.root / "gallery.json").write_text(json.dumps(self.art), encoding="utf-8")
+
+    def test_lookup(self):
+        self.assertEqual([s["pages"] for s in cody.book()["books"]], [2, 1])
+        self.assertEqual(cody.book("sea"), self.books[0])
+        page = cody.book("SEA-02")
+        self.assertEqual(page["number"], 2)
+        self.assertEqual(page["prompt"], "Dry brush with vermilion ink.")
+        self.assertEqual(cody.book(page["file"]), page)
+        self.assertEqual(page["resource"], "cody://kit/sea-02.webp")
+        result = cody.gallery("half-moon creaked vermilion")
+        self.assertEqual([p["page"] for p in result["matches"]], ["half-moon-01"])
+        for query in ("../books.json", "sea-03", " "):
+            with self.assertRaises(ValueError):
+                cody.book(query)
+        (self.root / "books.json").unlink()
+        self.assertEqual(cody.book()["count"], 0)
+        self.assertFalse(mcp.story_resources())
+
+    def test_cli_and_stdio(self):
+        def run(*args):
+            return json.loads(subprocess.check_output(
+                [sys.executable, "-B", str(self.root / "cody.py"), "--book", *args], timeout=10))
+        self.assertEqual(run(), cody.book())
+        self.assertEqual(run("sea"), cody.book("sea"))
+        self.assertEqual(run("sea-01"), cody.book("sea-01"))
+        messages = [initialize(), request("notifications/initialized", number=None),
+                    request("tools/call", {"name": "cody_book", "arguments": {"query": "sea-01"}}, 2),
+                    request("resources/read", {"uri": "cody://kit/sea-01.webp"}, 3)]
+        replies = subprocess.check_output(
+            [sys.executable, "-B", str(self.root / "cody_mcp.py")], timeout=10,
+            input=b"".join(json.dumps(m).encode() + b"\n" for m in messages))
+        _, shot, image = [json.loads(line)["result"] for line in replies.splitlines()]
+        self.assertEqual(json.loads(shot["content"][0]["text"]), cody.book("sea-01"))
+        self.assertEqual(image["contents"][0]["mimeType"], "image/webp")
+        self.assertEqual(base64.b64decode(image["contents"][0]["blob"]), self.payload)
+
+    def test_webp_allowlist(self):
+        uri = "cody://kit/sea-01.webp"
+        self.assertIn(uri, mcp.story_resources())
+        with patch.object(mcp, "RESOURCES", mcp.story_resources()):
+            (self.root / "sea-01.webp").write_bytes(b"Not a picture")
+            with self.assertRaises(mcp.ProtocolError):
+                mcp.resource(uri, read=True)
+            with self.assertRaises(mcp.ProtocolError):
+                mcp.resource("cody://kit/../sea-01.webp", read=True)
+        self.art[0]["category"] = "Private"
+        self.write_indexes()
+        self.assertNotIn(uri, mcp.story_resources())
+        for filename in ("../sea-01.webp", "sea-01.webp.txt", "cody.py", "other.webp"):
+            self.books[0]["pages"][0]["file"] = filename
+            self.art[0].update(file=filename, category="Stories")
+            self.write_indexes()
+            self.assertFalse(mcp.story_resources())
+
+    def test_metadata(self):
+        self.books.append(self.books[0])
+        self.write_indexes()
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            cody.read_books()
+        self.books.pop()
+        self.art.pop()
+        self.write_indexes()
+        (self.root / "manifest.json").write_text('{"books.json":"unused"}')
+        with self.assertRaisesRegex(ValueError, "Stories gallery"):
+            cody.check()
+
+
+class Protocol(unittest.TestCase):
+    def setUp(self):
+        self.server = mcp.Server()
+        self.server.handle(initialize())
+        self.server.handle(request("notifications/initialized", number=None))
+
+    def test_negotiation(self):
+        s = mcp.Server()
+        self.assertIn("error", s.handle(request("tools/list")))
+        self.assertEqual(s.handle(initialize("unknown"))["result"]["protocolVersion"],
+                         mcp.VERSIONS[0])
+        self.assertEqual(mcp.Server().handle(initialize("2025-06-18"))["result"]["protocolVersion"],
+                         "2025-06-18")
+        self.assertIn("error", s.handle(request("tools/list")))
+        self.assertIsNone(s.handle(request("notifications/initialized", number=None)))
+        self.assertIn("result", s.handle(request("tools/list")))
+
+    def test_no_arbitrary_paths(self):
+        for uri in ("file:///etc/hosts", "cody://kit/../outside", "cody://kit/cody.py",
+                    "cody://kit/%2Fetc", "cody://kit/manifest.json", 99):
+            result = self.server.handle(request("resources/read", {"uri": uri}))
+            self.assertEqual(result["error"]["code"], -32002)
+        self.assertEqual(self.server.handle(request("resources/write"))["error"]["code"], -32601)
+
+    def test_resources(self):
+        records = self.server.handle(request("resources/list"))["result"]["resources"]
+        self.assertIn("cody.json", [r["name"] for r in records])
+        art = mcp.resource("cody://kit/doors.jpg", read=True)
+        self.assertEqual(art["mimeType"], "image/jpeg")
+        self.assertEqual(base64.b64decode(art["blob"]), cody.local_file("doors.jpg").read_bytes())
+
+    def test_creator_tools(self):
+        self.assertEqual(set(mcp.HANDLERS), {tool["name"] for tool in mcp.TOOLS})
+        for name, args, expected in [
+                ("cody_book", {"query": "list"}, "books"),
+                ("cody_motion", {"query": "change.mp4:207"}, "frame=207"),
+                ("cody_context", {"topic": "making", "section": "two clocks"}, "two clocks"),
+                ("cody_check_prompt", {"prompt": "Cody taps twice."}, "answer")]:
+            reply = self.server.handle(request("tools/call", {"name": name, "arguments": args}))
+            self.assertFalse(reply["result"]["isError"])
+            self.assertIn(expected, reply["result"]["content"][0]["text"])
+
+    def test_bad_arguments(self):
+        for args in (None, {"action": "a", "duo": "false"}, {"action": "a", "age": 2},
+                     {"action": "a", "path": "CANON.md"}, {"action": "a", "place": []}):
+            result = self.server.handle(request("tools/call", {"name": "cody_shot",
+                                                               "arguments": args}))
+            self.assertTrue(result["result"]["isError"])
+
+    def test_stdio(self):
+        messages = [initialize(), request("notifications/initialized", number=None),
+                    request("tools/list", number=2),
+                    request("tools/call", {"name": "cody_shot",
+                           "arguments": {"action": "Cody waves."}}, 3),
+                    request("tools/call", {"name": "cody_gallery",
+                           "arguments": {"query": "doors"}}, 4),
+                    request("resources/read", {"uri": "cody://kit/cody.json"}, 5),
+                    request("ping", number="alive")]
+        payload = b"{bad json\n" + (b"x" * (mcp.MAX_REQUEST + 2)) + b"\n"
+        payload += b"".join(json.dumps(msg).encode() + b"\n" for msg in messages)
+        raw = subprocess.check_output([sys.executable, "-B", str(cody.ROOT / "cody_mcp.py")],
+                                      input=payload, timeout=10)
+        replies = [json.loads(line) for line in raw.splitlines()]
+        self.assertEqual([r["id"] for r in replies], [None, None, 1, 2, 3, 4, 5, "alive"])
+        self.assertEqual(replies[0]["error"]["code"], -32700)
+        self.assertEqual(replies[1]["error"]["code"], -32600)
+        self.assertEqual({t["name"] for t in replies[3]["result"]["tools"]}, set(mcp.HANDLERS))
+        self.assertIn("Cody waves.", replies[4]["result"]["content"][0]["text"])
+        self.assertIn("doors.jpg", replies[5]["result"]["content"][0]["text"])
+        self.assertEqual(json.loads(replies[6]["result"]["contents"][0]["text"])["name"], "Cody")
+        self.assertEqual(replies[7]["result"], {})
+
+
+if __name__ == "__main__":
+    unittest.main()

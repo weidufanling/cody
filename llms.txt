@@ -1,0 +1,29 @@
+# Cody by Silicon Chimp
+
+> The fictional performer in So Clean and Before We Had Names. He/him and she/her. Reference library, local tools and a story about two taps.
+
+## Read
+
+- [Character](CANON.md)
+- [Cody’s boyhood and Kit](THUNDER.md)
+- [Meeting](STORY.md)
+- [Scenes](SCENES.md)
+- [Making the film](MAKING.md)
+- [Image prompts](PROMPTS.md)
+- [Source mapping](MOTION.md)
+- [Credits and use](CREDITS.md)
+- [How contributions work](CONTRIBUTING.md)
+- [History](CHANGELOG.md)
+
+## Build
+
+- [Kit](https://github.com/weidufanling/cody)
+- [Local assistant instructions](SKILL.md)
+- [Python and MCP](TOOLS.md)
+- [Cody settings](cody.json)
+- [Illustrated stories, captions and generation prompts](books.json)
+- [Gallery](gallery.json)
+- [Reels and segments](motion.json)
+- [Source frames](source.json)
+- [Integrity manifest](manifest.json)
+- [The Jam Room](https://jam.weidufanling.au/)

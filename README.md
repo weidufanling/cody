@@ -1,95 +1,88 @@
 # Cody
 
-**A fictional performer by Silicon Chimp** · He/him and she/her · [So Clean, 2025](https://www.youtube.com/watch?v=4QfNaCCgq20&t=186s) · [Try the mix in the Weidu Jam Room](https://jam.weidufanling.au/)
+**A character by Silicon Chimp.** He/him and she/her. First seen in *So Clean* (2025).
 
-How do you recognise someone who can look like anyone?
+[**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
-## The Boy Who Sold Thunder
+![Cody in the Birthday Diner, testing whether Claudia will still be funny at eighty-three](eighty-three.png)
 
-Cody’s first paid job in entertainment was weather.
+Cody chose eighty-three. She wanted to know if she’d still find Claudia funny when she knew all the jokes.
 
-At nine he charged six hot chips for a storm. Ten if you wanted it to follow somebody home. He’d do light drizzle for free, although there were complaints about how close you had to stand to his mouth.
+“Well?”
 
-The thunder came out of a sheet of tin behind the hall. His best mate, Kit, had bought three storms for the school play and was having a terrible time getting her money’s worth.
+“It’s worse,” said Cody. “I know you’re about to tell one.”
 
-“Can you make it sound further away?”
+## They were in the same film, ninety seconds apart
 
-Cody went round the corner.
+The star is there at 00:15. The red paint arrives at 01:45. It takes twelve screenings, two ruined coffees and a stolen chip to get them to the same table. [How Claudia met Cody](STORY.md) is our fictional beginning for *Before We Had Names*.
 
-“It still sounds like a cupboard falling over.”
+They can choose any age and wear any face. Even the two taps that used to give them away have caught on. [What makes Cody recognisable now?](CANON.md)
 
-“Yeah, but where’s the cupboard?”
+| [The original performance](hood.png) | [The Coat Check](cloakroom.png) | [The Field of Doors](doors-at-dawn.png) |
+| --- | --- | --- |
+| ![Cody in So Clean](hood.png) | ![Handing in a paper mask](cloakroom.png) | ![A miniature Cody in the field](doors-at-dawn.png) |
 
-Kit thought about it. “Next door.”
+## [The Boy Who Sold Thunder](THUNDER.md)
 
-He put out his hand for the chips.
+At nine Cody could do a thunderstorm for six hot chips. On opening night his best mate Kit was the moon. She got stage fright. [Read the full story](THUNDER.md) or [download the illustrated book](The-Boy-Who-Sold-Thunder.pdf).
 
-### The moon was running late
+## [Read the picture stories](https://weidu-cody.gzed9.chatgpt.site/books.html)
 
-Kit played the moon. She’d spent all Sunday sticking bits of the racing guide onto a hula hoop. There was a horse called Unreasonable Expense running up the inside of her left cheek.
+72 new illustrations in 9 short stories. Pick a page, open the prompt or save a picture. Each is a different telling of Cody. Try changing the face, keeping the gesture and seeing who answers.
 
-Her job was to walk across the stage and say, “It’s safe to come out now.”
+![Cody shakes a sheet of tin in front of a queue of children with cones of chips.](thunder-01.webp)
 
-On the night, she got as far as “It’s”.
+[The Boy Who Sold Thunder](https://weidu-cody.gzed9.chatgpt.site/books.html#thunder-01) · At nine, Cody sold thunder behind the hall. Six chips for a storm. Salt and vinegar cost extra.
 
-Cody knew how to get a laugh. He could do the cupboard. He could do the headmaster starting his motorbike. His hand was halfway up the tin when he saw how hard Kit was gripping the moon.
+[The landlord at low tide](https://weidu-cody.gzed9.chatgpt.site/books.html#sea-01) · It was low tide when Cody found the first front door.
 
-He tapped twice with one knuckle.
+[The Tuesday Club](https://weidu-cody.gzed9.chatgpt.site/books.html#tuesday-01) · Cody founded the Tuesday Club for people who were absolutely dreadful at something.
 
-It was what they did on each other’s bedroom windows. *Want me to come out?*
+[The night shift](https://weidu-cody.gzed9.chatgpt.site/books.html#night-01) · On her sixtieth birthday June told the night mechanic she’d never had a surprise party.
 
-He waited.
+[A shadow on the payroll](https://weidu-cody.gzed9.chatgpt.site/books.html#lights-01) · The candle blew itself out. The shadows stayed.
 
-The headmaster started to get up.
+[The shelf of little weather](https://weidu-cody.gzed9.chatgpt.site/books.html#weather-01) · Every morning Cody dusted the weather and gave the thunder a good shake.
 
-From under the hem of the moon came two small knocks. Kit’s heels on the floorboards.
+[The museum of wrong turns](https://weidu-cody.gzed9.chatgpt.site/books.html#museum-01) · Cody got the right coat and entirely the wrong shadow.
 
-Cody walked on and took the other end. For a few seconds they just stood there, looking out at the tops of all those heads.
+[The lost faces](https://weidu-cody.gzed9.chatgpt.site/books.html#lost-01) · Nell’s sister was on the six ten and neither could remember which face they’d agreed on.
 
-“It’s safe to come out now,” said Kit.
+[The third knock](https://weidu-cody.gzed9.chatgpt.site/books.html#knock-01) · After the third knock a menu slid under the door and three little candles lit themselves.
 
-“Bit bloody late,” whispered Cody.
+[Browse the full illustrated index](books.json) · [First eight picture prompts](PROMPTS.md)
 
-Unfortunately the microphone was in the moon.
+## Take what you need for a scene
 
-### Same hall, years later
+| Try this | Start here |
+| --- | --- |
+| Find a portrait, costume or location | [108 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
+| Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
+| Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
+| Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
+| Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-They’d come to stack the chairs after somebody else’s wedding. Kit had found the moon behind the urn. There were two little dents where her front teeth had been.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The picture gallery counts 80 separately generated works, four studio studies and 24 stills. It counts no frame exports.
 
-Cody had been trying to get a sentence out since the bridal waltz.
+## Run it at home
 
-“I think I’d like you to call me she.”
+[Download the whole kit](https://github.com/weidufanling/cody/archive/refs/heads/main.zip), unpack it and open **index.html**. The story, stills, scene builder and motion player work offline. When opening the archive directly from disk, your browser may ask you to select the matching local reel to save a frame.
 
-“Righto.”
+For the command line, use Python 3.9 or later. No installs or API keys are required.
 
-“Could you do it now?”
+```sh
+python3 -B cody.py --duo --place diner --age 83 "Cody checks for monsters under the table."
+python3 -B cody.py --motion "change.mp4:207"
+python3 -B cody.py --book thunder-01
+python3 -B cody.py --check
+python3 -B -m unittest test_cody
+```
 
-“She.”
+![Claudia and Cody pause halfway down the stairs](third-knock.png)
 
-“Jesus Christ, Kit. In a sentence.”
+## Who made the third knock?
 
-Kit looked round the empty hall for someone to tell.
+Draw it, film it, write it or just tell us. [Leave an idea](https://github.com/weidufanling/cody/issues/new). If we’d like to take it into a future episode we’ll ask first and agree on a credit with you.
 
-“She still owes me three chips,” she informed the urn.
-
-Cody laughed, then went very quiet.
-
-“Do another.”
-
-Kit put her feet up on the chair in front of her.
-
-“She can stay at mine tonight if she likes.”
-
-Outside, the first fat drops of a summer storm hit the roof. They listened to it coming up the valley.
-
-“Cupboard,” said Cody.
-
-“Next door,” said Kit.
-
----
-
-The young Cody in the closing sequence of *So Clean* inspired this new piece of fiction. Kit and the moon belong to this telling. The two taps turn up again when Cody meets Claudia.
-
-**Your turn.** What could you do with two taps and a sheet of tin? [Share an idea](https://github.com/weidufanling/cody/issues/new). If we’d like to weave it into a future episode, we’ll ask first and agree on a credit with you.
-
-Cody and *So Clean* by Silicon Chimp. Claudia by [anabology](https://claudia.gallery/). Independent, AI-assisted work.
+Cody and *So Clean* by Silicon Chimp. Claudia is an open character by anabology ([claudia.gallery](https://claudia.gallery/)). Independent, AI-assisted work. See [credits and use](CREDITS.md).

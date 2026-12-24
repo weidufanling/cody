@@ -1,0 +1,57 @@
+{
+  "name": "Cody",
+  "created_by": "Silicon Chimp",
+  "source": "So Clean",
+  "pronouns": [
+    "he/him",
+    "she/her"
+  ],
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine.",
+  "identity": {
+    "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
+    "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
+  },
+  "sides": {
+    "character_left": "Viewer’s right in a frontal shot. Icy-blue temple, broad broken red eye mark and separate lower cheek slash.",
+    "character_right": "Viewer’s left in a frontal shot. Long fringe and short red under-eye mark."
+  },
+  "looks": {
+    "performance": "A distressed dark canvas jacket lies over a petrol-teal hoodie. The hood rests below the nape. In the full-length study, faded black work trousers fall over worn black lace-up boots.",
+    "city": "A long, weathered rust and cream patchwork duster moves behind Cody on the crystal street.",
+    "reunion": "A mustard knit hood and snood frame the face above a frayed ochre coat and a blue-grey sequinned tunic."
+  },
+  "voice_trial": "One possible reading for Skeleton Key is a low conversational delivery, dry and near the microphone. Leave a beat for a reply. Keep a smile audible without announcing the joke.",
+  "references": {
+    "turnaround": "cody-face-sheet.png",
+    "archive_front": "hood.png",
+    "archive_turn": "turn.png",
+    "body_study": "cody-full-length-study.png",
+    "archive_walk": "crystal-back.png",
+    "archive_reunion": "reunion.png",
+    "change": "change.mp4"
+  },
+  "checks": [
+    "Compare with the reference face for this scene. Keep the chosen adult presentation consistent until a deliberate change.",
+    "Follow the paint around the head as it turns. Check the near and far eye independently.",
+    "Check the single blue temple, longer pale lock on the opposite side and the silver drops where visible.",
+    "Keep the costume continuous within the scene. A presentation change can happen without changing identity.",
+    "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
+    "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
+  ],
+  "version": "1.1.0",
+  "gesture": "Two taps. Wait for the reply, however late it comes.",
+  "places": [
+    "The Four Windows",
+    "The Birthday Diner",
+    "The Coat Check",
+    "The Field of Doors",
+    "The Jam Room"
+  ],
+  "history": {
+    "story": "THUNDER.md",
+    "reference": "reunion-close.png",
+    "frame": 5595,
+    "illustrations": "thunder",
+    "note": "Cody is trans. The boy in the reunion is the studio’s starting point. Kit and the thunder sheet are original fiction."
+  }
+}

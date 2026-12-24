@@ -1,0 +1,63 @@
+<link rel="stylesheet" href="books.css">
+<main id="main" class="wrap picture-books">
+  <noscript>Turn on JavaScript to read the picture stories, or browse the <a href="GALLERY.html">picture index</a>.</noscript>
+  <div class="book-mast">
+    <p id="book-series" class="kicker">Picture stories</p>
+    <button id="book-contents" type="button" aria-haspopup="dialog" aria-controls="book-index">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h6v6H0zm10 0h6v6h-6zM0 10h6v6H0zm10 0h6v6h-6z"/></svg>
+      All stories
+    </button>
+  </div>
+  <h1 id="book-title" tabindex="-1"></h1>
+  <article id="book-sheet" aria-labelledby="book-page-title" hidden>
+    <figure>
+      <a id="book-open" target="_blank" rel="noopener" title="Open the full-size picture in a new tab">
+        <img id="book-art" alt="" fetchpriority="high">
+        <span aria-hidden="true">Zoom</span>
+        <span class="book-access">Open the full-size picture in a new tab</span>
+      </a>
+    </figure>
+    <div class="book-copy">
+      <div id="book-caption" aria-live="polite" aria-atomic="true">
+        <p class="kicker" id="book-page"></p>
+        <h2 id="book-page-title"></h2>
+        <p id="book-line"></p>
+      </div>
+      <p id="book-childhood" hidden><a class="gold" href="THUNDER.html">Read the full short story</a> · <a href="The-Boy-Who-Sold-Thunder.pdf">PDF</a></p>
+      <div class="book-turns" role="group" aria-label="Turn the page">
+        <button id="book-prev" type="button" aria-keyshortcuts="ArrowLeft" title="Previous page (left arrow)"><span aria-hidden="true"></span> <span id="book-back-label">Previous</span></button>
+        <button class="btn" id="book-next" type="button" aria-keyshortcuts="ArrowRight" title="Next page (right arrow)"><span id="book-next-label">Next page</span> <span id="book-next-arrow" aria-hidden="true"></span></button>
+      </div>
+      <div class="book-tools">
+        <a id="book-download" download>Save picture <span aria-hidden="true">↓</span></a>
+        <button id="book-link" type="button">Copy link</button>
+        <button id="book-share" type="button" hidden>Share</button>
+      </div>
+      <p class="book-note" id="book-notice" role="status"></p>
+      <input aria-label="Public page address" id="book-link-manual" readonly hidden>
+      <details id="book-details">
+        <summary>Image prompt</summary>
+        <p id="book-prompt"></p>
+        <button id="book-copy-prompt" type="button">Copy prompt</button>
+        <p class="book-note" role="status" id="book-prompt-status"></p>
+        <textarea id="book-prompt-manual" aria-label="Image prompt for copying" rows="4" readonly hidden></textarea>
+        <p class="book-references" id="book-origin" hidden>Reference from <a href="reunion-close.png">So Clean · 03:06.5</a></p>
+        <p class="book-references" id="book-references">Reference pictures &nbsp; <a href="dream.jpeg">Cody</a> · <a href="laugh.jpg">Claudia &amp; Cody</a></p>
+      </details>
+    </div>
+    <nav id="book-strip" aria-label="Pages in this story"></nav>
+  </article>
+  <div class="book-tail">
+    <span id="book-help">Use the arrow keys or swipe the picture to turn the page.</span>
+    <a href="index.html#gallery">Picture library</a>
+  </div>
+  <dialog id="book-index" aria-labelledby="book-index-title">
+    <div class="book-index-head">
+      <h2 id="book-index-title">Picture stories</h2>
+      <button id="book-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div id="book-shelf"></div>
+  </dialog>
+</main>
+<script type="application/json" id="book-data">BOOKSDATA</script>
+<script src="books.js" defer></script>

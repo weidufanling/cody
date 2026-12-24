@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081619"><title>Cody in motion · Cody by Silicon Chimp</title><meta name="description" content="Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own."><meta property="og:image" content="https://weidu-cody.gzed9.chatgpt.site/laugh.jpg"><link rel="stylesheet" href="site.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="wrap"><a class="brand" href="index.html">Cody</a><nav><a href="STORY.html">Story</a><a href="index.html#gallery">Gallery</a><a href="motion.html">Motion</a><a href="index.html#make">Make</a><a href="index.html#library">Guide</a></nav><a class="gold" href="https://jam.weidufanling.au/">Jam Room</a></header><main class="page" id="main"><h1 id="cody-in-motion">Cody in motion</h1>
+<p><a href="CANON.html">Character guide</a> · <a href="STORY.html">Story</a> · <a href="motion.json">Motion index</a> · <a href="gallery.json">Still gallery</a> · <a href="TOOLS.html">Creator tools</a></p>
+<p><strong>14 silent reels · 63 annotated passages · 5,121 frames</strong></p>
+<p>Try <a href="missed-cue.mp4">A joke between takes</a>. Stop at frame 74, just as Cody pulls away. Cover one half of the screen. How long does it take to tell whether the joke landed? Now cover the other half.</p>
+<p>For camera movement, compare <a href="coffee.mp4">One coffee to go</a> with <a href="neon.mp4">Between signs</a>. One camera lets Cody walk out of the frame. The other travels with him. For a change of presentation, cut to <a href="booth.mp4">The Birthday Diner</a> just before she laughs. Try to keep the same sense of mischief across all three shots.</p>
+<h2 id="find-a-frame">Find a frame</h2>
+<p>Use the filename and a zero-based frame number together. The first frame is 0. Both ends of each range in <a href="motion.json">motion.json</a> are included. Each passage has a title and a note on what to look for. Reels use constant frame rates. A frame begins at <code>frame / fps</code> seconds. For playback software that rounds to a nearby boundary, aim for the middle at <code>(frame + 0.5) / fps</code>.</p>
+<p>For instance, frame 207 of <a href="change.mp4">The red arrives</a> corresponds to frame 3177 of <em>So Clean</em> at 105.9 seconds. <a href="front.png">Compare the original still</a>. To export this frame from the viewing copy with FFmpeg, run the following from the repository folder.</p>
+<pre><code class="language-sh">ffmpeg -i change.mp4 -vf &quot;select=eq(n\,207)&quot; -frames:v 1 cody-207.png
+</code></pre>
+<h2 id="from-so-clean">From So Clean</h2>
+<p>Silicon Chimp’s 2025 performance is the reference for the original face and movement. These four reels contain <strong>2,431 frames</strong> at <strong>30 fps</strong>, displayed at <strong>1080 × 720</strong>. The <a href="source.json">source record</a> explains how the squeezed portrait file was checked against landscape references. The whole picture is shown at 3:2, with its original screen direction.</p>
+<table>
+<thead>
+<tr>
+<th>Reel</th>
+<th style="text-align: right;">Frames</th>
+<th>Original frame numbers in playback order</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="change.mp4">The red arrives</a></td>
+<td style="text-align: right;">300</td>
+<td>2970–3269</td>
+</tr>
+<tr>
+<td><a href="through-the-arch.mp4">The arch and the eye</a></td>
+<td style="text-align: right;">675</td>
+<td>3270–3496, 3712–3831, 3889–4002, 4037–4250</td>
+</tr>
+<tr>
+<td><a href="crossing.mp4">The crossing</a></td>
+<td style="text-align: right;">638</td>
+<td>4251–4284, 4321–4443, 4479–4579, 4598–4635, 4651–4788, 4803–4906, 4919–5018</td>
+</tr>
+<tr>
+<td><a href="together.mp4">The reunion</a></td>
+<td style="text-align: right;">818</td>
+<td>5428–5487, 5567–6324</td>
+</tr>
+</tbody>
+</table>
+<p>The ten-second transformation includes the original reaction shot of the crowd at frames 47–108. The camera leaves Cody briefly. The final reel shows the original scene partner in <em>So Clean</em>. The later duet with Claudia belongs to a different production.</p>
+<h2 id="from-skeleton-key">From Skeleton Key</h2>
+<p>The nine Cody and duet studies contain <strong>1,970 frames</strong>. The other <strong>720 frames</strong> give Claudia’s side of three exchanges. All are 1280 × 720 at 24 fps, except K04 at 16 fps. These are AI-assisted performance studies. Read differences in hair, age and costume alongside <a href="CANON.html">the character guide</a>. The names in the first column refer to the original production takes.</p>
+<table>
+<thead>
+<tr>
+<th>Take</th>
+<th>Reel</th>
+<th>Source frames</th>
+<th>Look for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A08</td>
+<td><a href="turn-to-camera.mp4">Before the smile</a></td>
+<td>0–239</td>
+<td>Profile, eye movement and earrings</td>
+</tr>
+<tr>
+<td>V2</td>
+<td><a href="smoke.mp4">The door in the dark</a></td>
+<td>0–239</td>
+<td>Backlight, smoke and an approaching face</td>
+</tr>
+<tr>
+<td>S1</td>
+<td><a href="coffee.mp4">One coffee to go</a></td>
+<td>0–208</td>
+<td>A turn and a change of stride on a wet street</td>
+</tr>
+<tr>
+<td>S3</td>
+<td><a href="neon.mp4">Between signs</a></td>
+<td>0–239</td>
+<td>Younger adult styling and a moving camera</td>
+</tr>
+<tr>
+<td>S2b</td>
+<td><a href="booth.mp4">The Birthday Diner</a></td>
+<td>0–239</td>
+<td>A laugh in three stages across a booth</td>
+</tr>
+<tr>
+<td>A12</td>
+<td><a href="handover.mp4">Your turn</a></td>
+<td>0–239</td>
+<td>Who carries the weight of the headset</td>
+</tr>
+<tr>
+<td>A10</td>
+<td><a href="missed-cue.mp4">A joke between takes</a></td>
+<td>0–239</td>
+<td>The pause between a whisper and a laugh</td>
+</tr>
+<tr>
+<td>S4</td>
+<td><a href="white-city.mp4">The long way home</a></td>
+<td>0–239</td>
+<td>Walking together from behind</td>
+</tr>
+<tr>
+<td>K04</td>
+<td><a href="threshold.mp4">Who gets the key?</a></td>
+<td>0–80</td>
+<td>A cool doorway, a warm key and a turn into profile</td>
+</tr>
+<tr>
+<td>A02, S2, C02</td>
+<td><a href="other-side.mp4">Claudia’s side of the scene</a></td>
+<td>0–239 from each take</td>
+<td>Television at 0–239, diner at 240–479, key at 480–719</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-the-count-works">How the count works</h2>
+<ul>
+<li>The first 13 reels cover <strong>4,401 frames</strong> of Cody’s sequences, including their short reaction shots and transitions. The final reel contains <strong>720</strong> matching frames of Claudia. The still gallery is counted separately. The transformation clip is indexed once.</li>
+<li>Every selected source frame appears once at its original cadence. There is no interpolation, speed change, reversal, loop or padding. Cuts skip blank transitions, unrelated sequences and the empty street after Cody leaves. The <em>So Clean</em> pictures were re-encoded for display correction. The <em>Skeleton Key</em> video streams were copied without re-encoding.</li>
+<li>Each reel decoded from start to end. SHA-256 hashes of all 5,121 decoded frames gave <strong>zero exact duplicates</strong> across the 14 files. Adjacent frames can look very similar, especially during a held gaze. These are frames of moving performances, with multiple frames per pose.</li>
+<li>The 14 MP4s total 65,651,740 bytes. Each contains one H.264 video track and no audio. The music video’s historical launch material and the 1969 recording are excluded.</li>
+</ul>
+<p>Cody and <em>So Clean</em> by Silicon Chimp. Claudia by <a href="https://claudia.gallery/">anabology</a>. See the <a href="TOOLS.html">creator guide</a> for using a reference in a scene.</p><hr><a href="index.html#library">All guides</a></main><footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer></body></html>
