@@ -121,7 +121,7 @@ def gallery(query):
 def motion(query):
     """Find a passage by words, filename:frame, or a copied player URL."""
     query = _text(query, "query", 240).casefold()
-    link = re.fullmatch(r"(?:https://(?:weidufanling\.github\.io/cody|weidu-cody\.gzed9\.chatgpt\.site)/motion\.html)?"
+    link = re.fullmatch(r"(?:https://(?:weidufanling\.github\.io/cody|weidu-cody\.gzed9\.chatgpt\.site)/motion(?:\.html)?)?"
                         r"#?reel=([\w-]+\.mp4)&frame=(-?\d+)", query)
     ref = link or re.fullmatch(r"([\w-]+(?:\.mp4)?)(?:[:#@]|\s+frame\s+)(-?\d+)", query)
     matches = []
