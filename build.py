@@ -9,7 +9,7 @@ def get(name):
  return Path(name).read_text(encoding='utf-8')
 def put(name,s):
  Path(name).write_text(s,encoding='utf-8')
-nav='''<a class="skip" href="#main">Skip to content</a><header class="wrap"><a class="brand" href="index.html">Cody</a><nav><a href="STORY.html">Story</a><a href="index.html#gallery">Gallery</a><a href="motion.html">Motion</a><a href="index.html#make">Make</a><a href="index.html#library">Guide</a></nav><a class="gold" href="https://jam.weidufanling.au/">Jam Room</a></header>'''
+nav='''<a class="skip" href="#main">Skip to content</a><header class="wrap"><a class="brand" href="index.html">Cody</a><nav><a href="STORY.html">Story</a><a href="index.html#gallery">Gallery</a><a href="angles.html">Studio</a><a href="motion.html">Motion</a><a href="index.html#make">Make</a><a href="index.html#library">Guide</a></nav><a class="gold" href="https://jam.weidufanling.au/">Jam Room</a></header>'''
 foot='''<footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer>'''
 def page(name,title,body,art='dream.jpeg'):
  header=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081619"><title>{html.escape(title)} · Cody by Silicon Chimp</title><meta name="description" content="Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own."><meta property="og:image" content="https://weidu-cody.gzed9.chatgpt.site/{art}"><link rel="stylesheet" href="site.css"></head>'''
@@ -27,8 +27,10 @@ for book in books:
  for i,item in enumerate(book["pages"]):
   groups[item["file"]]=book["id"]+"-"+str(i//12)
 paths={}
+for j,item in enumerate(json.loads(get('angles.json'))):
+ if item['file'] in groups: raise ValueError(item['file'])
 for g in gallery:
- key=groups.get(g["file"],"library")
+ key=groups.get(g["file"],"studio" if g["category"]=="Studio" else "library")
  paths.setdefault("proof-"+key+".js",[]).append(g["file"])
 lookup={}
 for chunk,files in paths.items():
@@ -55,6 +57,16 @@ for file in sorted(root.glob('*.md')):
  title=raw.splitlines()[0].lstrip('# ').replace('*','')
  if file.name in ('STORY.md','PAIR.md'):doc=doc.replace('<p>','<p class="read">')
  page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
+portraits = json.loads(get('angles.json'))
+assert portraits and len({p['id'] for p in portraits}) == len(portraits)
+assert len({p['file'] for p in portraits}) == len(portraits)
+for p in portraits:
+ assert re.fullmatch(r'[a-z0-9-]+', p['id'])
+ assert p['group'] in ('Head', 'Body', 'Expression', 'Detail')
+ assert all(p[k].strip() for k in ('title', 'alt', 'caption'))
+ cody.local_file(p['file'])
+page('angles.html', 'Cody in detail', get('angles.in').replace('PORTRAIT_DATA', json.dumps(portraits, ensure_ascii=False).replace('<','\\u003c')), portraits[0]['file'])
+
 assets={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(root.iterdir()) if f.is_file() and not f.name.startswith('.') and f.name!='manifest.json'}
 put('manifest.json',json.dumps(assets,indent=2)+'\n')
 print(len(assets)+1,'kit files')

@@ -1,0 +1,60 @@
+<link rel="stylesheet" href="angles.css">
+<main class="wrap portraits" id="main">
+  <div class="pt-title">
+    <div>
+      <p class="kicker">Cody &nbsp; / &nbsp; Studio references</p>
+      <h1>In detail</h1>
+    </div>
+    <div class="pt-tools">
+      <div class="pt-zoom" role="group" aria-label="Magnification">
+        <button type="button" data-scale="1" aria-pressed="true">Fit</button>
+        <button type="button" data-scale="2" aria-pressed="false">2×</button>
+        <button type="button" data-scale="4" aria-pressed="false">4×</button>
+      </div>
+      <button type="button" id="pt-compare" aria-pressed="false" title="Keep this picture on the left while browsing others">
+        <svg aria-hidden="true" width="20" height="18" viewBox="0 0 20 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 2h7v14H1zM12 2h7v14h-7z"/></svg>
+        <span>Pin &amp; compare</span>
+      </button>
+    </div>
+  </div>
+  <noscript>Enable JavaScript to compare views, or visit the <a href="GALLERY.html">picture index</a>.</noscript>
+  <div class="pt-workspace" id="pt-workspace" hidden>
+    <section class="pt-stage" aria-label="Selected photographs">
+      <div id="pt-panes"></div>
+      <div class="pt-turn">
+        <button id="pt-prev" type="button" aria-keyshortcuts="ArrowLeft">Previous</button>
+        <button id="pt-swap" type="button" hidden>Swap A / B</button>
+        <span id="pt-count"></span>
+        <button id="pt-next" type="button" aria-keyshortcuts="ArrowRight">Next</button>
+      </div>
+      <p id="pt-hint"></p>
+      <p id="pt-message" role="status"></p>
+      <textarea id="pt-manual" aria-label="Selected caption" readonly rows="4" hidden></textarea>
+    </section>
+    <section class="pt-index" aria-labelledby="pt-sheet">
+      <div class="pt-index-title">
+        <h2 id="pt-sheet">Contact sheet</h2>
+        <span class="kicker" id="pt-total"></span>
+      </div>
+      <div id="pt-list"></div>
+    </section>
+  </div>
+  <p class="pt-tail">AI-assisted character studies &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a></p>
+  <p id="pt-live" class="pt-sr" aria-live="polite" aria-atomic="true"></p>
+  <template id="pt-pane">
+    <article>
+      <div class="pt-frame" tabindex="0" role="group"><img draggable="false" alt=""></div>
+      <div class="pt-info">
+        <p class="kicker"></p>
+        <h2></h2>
+        <p class="pt-caption"></p>
+        <div class="pt-actions">
+          <a download>Download</a>
+          <button type="button">Copy caption</button>
+        </div>
+      </div>
+    </article>
+  </template>
+</main>
+<script type="application/json" id="pt-data">PORTRAIT_DATA</script>
+<script defer src="angles.js"></script>

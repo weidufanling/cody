@@ -4,11 +4,18 @@
 <div class="kicker">A character by Silicon Chimp</div>
 <h1>Cody</h1>
 <p>Two kids. One pair of skates.<br>Who let go first?</p>
-<div class="actions"><a class="btn" href="PAIR.html">Read One Pair</a><a href="books.html">Picture stories</a><a href="#gallery">Gallery</a></div>
+<div class="actions"><a class="btn" href="PAIR.html">Read One Pair</a><a href="books.html">Picture stories</a><a href="angles.html">Studio references</a></div>
 </div><span class="identify kicker">One Pair · Silicon Chimp</span>
 </section>
 <main class="wrap" id="main">
 <div class="line row"><a href="CANON.html">He/him &amp; she/her</a><a href="#gallery"><strong>GALLERY_COUNT</strong> selected images</a><a href="motion.html"><strong>5,121</strong> film frames</a><a href="books.html"><strong>BOOK_COUNT</strong> picture stories</a></div>
+<section class="bend" aria-labelledby="studio-title">
+<div class="bend-lede"><p class="kicker">Studio · Adult Cody</p>
+<h2 id="studio-title">Which side<br> is the blue?</h2>
+<p>Cody’s left. Turn the head, follow the paint and check the silhouette all the way down to the boots.</p>
+<div class="actions"><a class="btn" href="angles.html#front~left">Compare angles</a><a href="Cody-Studio.zip" download>Take the reference pack</a></div></div>
+<div class="diptych portrait-pair"><a href="angles.html#right"><img src="angle-right.webp" loading="lazy" alt="Cody’s right profile, facing the blue temple in the adjacent portrait"><span>Right profile</span></a><a href="angles.html#left"><img src="angle-left.webp" loading="lazy" alt="Blue at the left temple, the longer red mark and the hanging disc"><span>Left profile</span></a></div>
+</section>
 <section class="bend" aria-labelledby="bend-title">
 <div class="bend-lede"><p class="kicker">Cody &amp; Claudia · The shared bend</p>
 <h2 id="bend-title">Where the <br>red came from.</h2>
@@ -27,9 +34,9 @@
 </section>
 <section id="gallery" class="section">
 <p class="eyebrow">02 &nbsp; / &nbsp; The picture library</p><h2>Find a face.</h2>
-<p class="sub"><a href="books.html">Read the picture stories</a> with STORY_ART_COUNT original illustrations. Or browse the whole collection, including the <a href="PROMPTS.html">first eight experiments</a>, four studies and 24 film stills.</p>
+<p class="sub"><a href="books.html">Read the picture stories</a> with STORY_ART_COUNT original illustrations. Or browse the whole collection, including the <a href="PROMPTS.html">first eight experiments</a>, <a href="angles.html">the studio sitting</a>, four studies and 24 film stills.</p>
 <div class="filters" role="group" aria-label="Picture collections">
-  <button aria-pressed="true">All</button><button aria-pressed="false">Stories</button><button aria-pressed="false">New worlds</button><button aria-pressed="false">Studies</button><button aria-pressed="false">Duet</button><button aria-pressed="false">So Clean</button>
+  <button aria-pressed="true">All</button><button aria-pressed="false">Studio</button><button aria-pressed="false">Stories</button><button aria-pressed="false">New worlds</button><button aria-pressed="false">Studies</button><button aria-pressed="false">Duet</button><button aria-pressed="false">So Clean</button>
   <button id="favourites" aria-pressed="false">Favourites <span id="total">0</span></button>
   <input type="search" id="search" aria-label="Search pictures" placeholder="Try ‘skates’ or ‘diner’">
 </div>

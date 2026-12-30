@@ -1,0 +1,89 @@
+/* Uses the gallery’s type and colours. All photographs stay uncropped at Fit. */
+.portraits { border-block: 1px solid var(--line); padding-bottom: 1.5rem }
+.portraits h1 { font: 400 clamp(2.55rem, 5vw, 4.9rem)/1 var(--ser); letter-spacing:-.052em; margin:.09em 0 0 -.035em }
+.portraits h2 { font-size:clamp(1.48rem,2vw,2rem); letter-spacing:-.035em; line-height:1.12 }
+.portraits .kicker, .portraits h3, .pt-turn span { font: 500 .82rem/1.5 ui-monospace,Menlo,monospace; letter-spacing:.07em; text-transform:uppercase }
+.pt-title, .pt-tools, .pt-zoom, .pt-index-title, .pt-actions, .pt-turn, #pt-compare { display:flex; align-items:center }
+.pt-title, .pt-index-title, .pt-turn { justify-content:space-between }
+.pt-title { padding:1.6rem 0; gap:1.25rem; align-items:flex-end; flex-wrap:wrap }
+.pt-tools, .pt-turn, .pt-actions { font-size:.9rem; line-height:1.3 }
+.pt-tools { gap:clamp(.7rem,2vw,1.8rem); flex-wrap:wrap }
+.pt-zoom { gap:.3rem }
+.pt-zoom button, #pt-compare, .pt-turn button, .pt-actions>* { min-height:44px; min-width:44px }
+.pt-zoom button { border-bottom:2px solid transparent; color:var(--muted); font-variant-numeric:tabular-nums }
+.pt-zoom [aria-pressed=true] { border-color:var(--gold); color:var(--gold) }
+#pt-compare { border:1px solid var(--gold); color:var(--gold); padding:.62rem 1rem; gap:.6rem; justify-content:center }
+#pt-compare[aria-pressed=true], #pt-compare:hover { background:var(--gold); color:var(--bg) }
+.pt-workspace { display:grid; grid-template-columns:minmax(0,2fr) minmax(290px,1fr); gap:clamp(22px,3.5vw,58px); align-items:start }
+#pt-panes { display:grid; gap:clamp(8px,1vw,17px); grid-template-columns:minmax(0,1fr) }
+.pt-paired #pt-panes { grid-template-columns:repeat(2,minmax(0,1fr)) }
+#pt-panes article { display:flex; flex-direction:column; overflow-wrap:anywhere }
+.pt-frame { position:relative; height:clamp(355px,64vh,900px); overflow:hidden; background:#040c0e; user-select:none; -webkit-user-select:none }
+.pt-paired .pt-frame { height:clamp(316px,min(64vh,43vw),790px) }
+.pt-frame img { pointer-events:none; position:absolute; inset:0; width:100%; height:100%; object-fit:contain; object-position:center }
+.pt-magnified .pt-frame { cursor:grab; touch-action:none }
+.pt-magnified .pt-frame:active { cursor:grabbing }
+.pt-info { padding:1rem .12rem .3rem; flex:1; display:flex; flex-direction:column; align-items:start }
+.pt-info h2 { margin:.18em 0 .28em }
+.pt-caption { font-size:.96rem; line-height:1.5; max-width:66ch; color:var(--muted); margin-bottom:.5rem }
+.pt-actions { gap:0 1.25rem; flex-wrap:wrap; color:var(--gold); margin-top:auto }
+.pt-actions a { display:inline-flex; align-items:center; text-decoration:none }
+.pt-turn { border-block:1px solid var(--line); gap:.48rem; min-height:54px }
+.pt-turn span, .pt-index-title .kicker { color:var(--muted) }
+#pt-swap { color:var(--gold) }
+#pt-hint, #pt-message, .pt-tail { margin-top:.88rem; color:var(--muted); font-size:.88rem; max-width:68ch; text-wrap:pretty }
+#pt-message { color:var(--gold) }
+#pt-message:empty { display:none }
+#pt-manual { margin-top:.7rem }
+.pt-tail { margin-top:2.3rem }
+.pt-index-title { border-bottom:1px solid var(--line); padding:0 0 .85rem }
+.pt-index h3 { color:var(--gold); padding:1rem 0 .7rem }
+.pt-strip { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem .7rem }
+.pt-strip button { text-align:left; align-self:start; line-height:1.32; overflow-wrap:anywhere; font-size:.84rem; position:relative }
+.pt-strip img { aspect-ratio:3/4; object-fit:contain; background:#040c0e; margin-bottom:.53rem }
+.pt-strip button[aria-pressed=true] img, .pt-strip button:hover img { outline:2px solid var(--gold); outline-offset:2px }
+.pt-strip button[aria-pressed=true], .pt-strip button:hover, .pt-turn button:hover, .pt-zoom button:hover { color:var(--gold) }
+.pt-strip button[data-slot]::before { content:attr(data-slot); position:absolute; top:0; left:0; background:var(--gold); color:var(--bg); min-width:1.45rem; text-align:center; font:600 .84rem/1.45rem ui-monospace,Menlo,monospace }
+.pt-actions a:hover, .pt-actions button:hover, #pt-swap:hover { text-decoration:underline; text-underline-offset:.24em }
+.pt-sr { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+@media(min-width:901px) {
+  .pt-index { max-height:calc(64vh + 13rem); overflow:auto; scrollbar-width:thin; scrollbar-color:var(--line) transparent; padding:0 12px 12px 6px }
+  .pt-index-title { position:sticky; top:0; z-index:1; background:var(--bg) }
+}
+@media(max-width:900px) {
+  .pt-workspace { grid-template-columns:minmax(0,1fr); gap:2.2rem }
+  .pt-strip { grid-template-columns:repeat(5,minmax(0,1fr)) }
+  .pt-paired .pt-frame { height: min(65vh,68vw) }
+}
+@media(max-width:660px) {
+  .pt-title { padding:1.1rem 0 .9rem; gap:.85rem }
+  .pt-tools { width:100%; justify-content:space-between; font-size:.85rem; gap:.5rem }
+  .pt-zoom { gap:0 }
+  #pt-compare { padding:.56rem .62rem; gap:.35rem }
+  .pt-frame { height:min(66vh,128vw) }
+  .pt-strip { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .pt-info { padding:.8rem 0 .25rem }
+  .pt-paired .pt-info h2 { font-size:1.3rem }
+  .pt-paired .pt-caption { font-size:.9rem }
+  .pt-paired .pt-actions { flex-direction:column; align-items:start }
+  .pt-turn, .pt-actions { font-size:.86rem }
+  .pt-turn span, .portraits .kicker { letter-spacing:.025em }
+  .pt-turn span { font-size:.8rem }
+}
+@media(max-width:365px) {
+  #pt-compare svg { display:none }
+  .pt-strip { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .pt-paired #pt-count { display:none }
+}
+@media print {
+  body:has(.portraits) :is(header, footer, .pt-tools, .pt-stage, .pt-tail, .skip), .pt-strip button[data-slot]::before { display:none }
+  .portraits { width:100%; color:black; border:none; padding:0 }
+  .pt-workspace { display:block }
+  .pt-index { max-height:none; overflow:visible; padding:0 }
+  .pt-index-title { position:static; background:white }
+  .pt-strip { display:grid; grid-template-columns:repeat(4,1fr) }
+  .pt-strip button { break-inside:avoid }
+  .pt-strip img { height:43mm; outline:none!important; background:white }
+  .portraits :is(.kicker, h3, button) { color:black!important }
+  .portraits h3 { break-after:avoid }
+}

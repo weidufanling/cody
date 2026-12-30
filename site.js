@@ -128,8 +128,11 @@ function openPic(index){
  $('large').alt=p.alt;$('large').src=p.file;
  $('original').href=p.file;$('original').setAttribute('aria-label','Open full size in a new tab · '+p.title);
  $('ref').textContent=p.source;$('detail').textContent=p.line||p.alt;
- $('readbook').hidden=!story;
+ const studio=p.category==='Studio';
+ $('readbook').hidden=!story&&!studio;
+ $('readbook').textContent=studio?'Compare in studio':'Story & prompt';
  if(story)$('readbook').href='books.html#'+p.file.replace(/\.webp$/,'');
+ else if(studio)$('readbook').href='angles.html#'+p.file.slice(6,-5);
  else $('readbook').removeAttribute('href');
  $('download').href=p.file;
  mark($('keep'),p);

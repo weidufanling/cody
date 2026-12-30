@@ -12,3 +12,5 @@ Read CANON.md and the relevant scene in STORY.md. Separate the original So Clean
 5. Supply the draft or shot list, selected sources, review questions, AI disclosure and relevant credit. Check CREDITS.md. Ask before spending, contacting others, or posting if the user has not already authorised it.
 
 Verify the desired face, paint orientation, wardrobe, eyeline and movement at the cut. Before documenting a change to shared continuity read CONTRIBUTING.md and CHANGELOG.md.
+
+For adult turnaround work, read STUDIO.md and angles.json. Use the nearest profile plus the front portrait. Keep Cody’s left and right consistent.

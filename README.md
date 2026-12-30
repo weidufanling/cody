@@ -4,6 +4,16 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
+## Cody in detail
+
+[**Compare the profiles**](https://weidu-cody.gzed9.chatgpt.site/angles#left~right) · [Front and back](https://weidu-cody.gzed9.chatgpt.site/angles#whole-front~whole-rear) · [Download the studio pack](Cody-Studio.zip) · [Shot guide](STUDIO.md) · [Image data](angles.json)
+
+| The long fringe | Straight on | The blue temple | The nape |
+| --- | --- | --- | --- |
+| ![Right profile](angle-right.webp) | ![Front](angle-front.webp) | ![Left profile](angle-left.webp) | ![Rear](angle-rear.webp) |
+
+18 photorealistic AI references for adult Cody. Check the turn, inspect expression and clothing, or copy a caption into your own scene. The loose strand falls on Cody’s right. The blue is on Cody’s left.
+
 [![Cody and Claudia skate arm in arm from a Chicago winter to an Australian summer, one skate apiece.](pair-04.webp)](PAIR.md)
 
 ## One Pair
@@ -73,7 +83,7 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [136 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [154 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |

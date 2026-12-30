@@ -145,3 +145,7 @@ The first command compares the files listed in [the manifest](manifest.json) to 
 ## Updating the site
 
 The HTML files are ready to read. To change the guide, edit the Markdown sources. Edit the homepage in `home.in`, and edit the still records in `gallery.json`. Keep story art in sync with `books.json` and edit the reader in `books.in`. A maintainer rebuilding the HTML, display previews and manifest needs Python with the Markdown package and FFmpeg with WebP support. Run `python3 build.py` in a clean copy containing only files you intend to share, then run the two checks above. The gallery retains the original image files. Updating the film reels also requires refreshing the embedded motion index and contact sheets in motion.html.
+
+## Adult reference photos
+
+Open [Cody in detail](angles.html) or load [angles.json](angles.json). The local MCP server exposes the index at `cody://kit/angles.json` and the individual studio images by filename. For example, `cody://kit/angle-left.webp` shows the blue temple. Use [these camera notes](STUDIO.md) when you turn the subject.

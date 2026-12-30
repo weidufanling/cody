@@ -88,3 +88,5 @@
 @media(min-width:721px){.splash>img{width:74%;object-position:52% 52%}.splash:after{background:linear-gradient(90deg,#060f12 0%,#060f12 26%,#060f12dc 32%,#060f1266 41%,transparent 54%),linear-gradient(0deg,#030f13aa,transparent 28%)}}
 @media(max-width:720px){.splash>img{object-position:50% 43%}.splash .intro .actions{gap:14px;flex-wrap:wrap;font-size:.88rem}.splash .intro .btn{padding:.76rem 1rem}.splash .intro p{max-width:16em}.bend .actions{font-size:.92rem}}
 @media print{.rink-story{color:#111;max-width:90%;margin:0 auto}.rink-story p.read{font-size:12pt}.rink-story img{width:73%;break-inside:avoid}.rink-story h2{break-after:avoid}#rink,body:has(.rink-story) header,body:has(.rink-story) footer{display:none}}
+
+.diptych.portrait-pair a img{object-position:50% 40%;aspect-ratio:2/3}

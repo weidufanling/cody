@@ -26,6 +26,10 @@ Silicon Chimp reads the two young people at the end of *So Clean* as Cody and Cl
 
 The new illustrated stories include a childhood before the rink, a race that lasts across realities and the echo of the stamp in adult life. The gallery now supports local favourites. A sound-effects desk lets visitors call a race without giving the site access to a microphone.
 
+## 1.3.0 · Cody in detail · 30 December 2026
+
+The new [studio viewer](angles.html) has 18 separate photorealistic adult references, including both profiles, the nape and the complete outfit. Pin one view for comparison, check the pair at up to four times magnification, save an individual image or take the [captioned set](Cody-Studio.zip). [Continuity notes](STUDIO.md) explain the asymmetry.
+
 ## When the next scene arrives
 
 A proposal begins with the [contributor](CONTRIBUTING.md). For each accepted change record the date, source, author’s agreed credit, what changed and one example of what still holds. Give an alternate interpretation its own name before changing shared details. Keep prior references available and link the entry that replaces them. Record corrections separately from changes to the story.

@@ -1,0 +1,34 @@
+# Cody in detail
+
+A studio sitting with the adult performer. These are synthetic photographs of the same fictional 28-year-old. They interpret the performer in *So Clean*. Use the [original frame](hood.png) for a specific shot in the film.
+
+[Compare both profiles](angles.html#left~right) · [Check the jacket](angles.html#whole-front~whole-rear) · [Download the studio pack](Cody-Studio.zip) · [Read the index](angles.json)
+
+## How to match a shot
+
+1. Pick the picture with the nearest camera angle. Keep a second view open for identity. Use the front and the back together when blocking a turn.
+2. In the viewer, pin one picture and choose another from the sheet. Zoom and drag either picture to inspect both. The link in the address bar remembers the pair. Print to take a contact sheet to the shoot.
+3. Use the caption for the chosen photograph. Add a single action, a location and the light. Ask for the same actor and change only the elements your scene needs. For a long sequence, check the last image against the original portrait each time.
+4. Watch the near eye, lower cheek, hairline and free edge of the hood. If the paint crosses to the other side, go back to the correct profile. Never flip the photograph.
+
+## Left belongs to Cody
+
+| Cue | Cody’s left | Cody’s right |
+| --- | --- | --- |
+| Front portrait | Viewer’s right | Viewer’s left |
+| Profile | Nose to frame left | Nose to frame right |
+| Hair | Short blue temple | Long platinum lock |
+| Pigment | Angular red line around the eye and a separate cheek slash | Short under-eye brushstroke, faint jaw line |
+| From behind | A hint of blue on frame left | The longer lock on frame right |
+
+The silver discs hang inside a thin outer ring. They can swing or turn edge-on. A washed work jacket sits over a dark petrol hoodie with its hood down. Keep the hem of the sweatshirt visible below the jacket. The scuff on the left shoulder can disappear behind a fold.
+
+## Try a shot
+
+*Use adult Cody’s left profile and the straight-on portrait. At a vending machine after the last train, Cody presses one palm to the glass. A packet of chips hangs by a single corner. The cold light from the machine catches the edge of one silver disc. Keep the red zigzag on the near eye, the cropped blue temple and the chipped red pigment. Shoot from the packet’s height. Stay on the face long enough to see Cody try diplomacy.*
+
+## Files
+
+The archive contains one full-resolution WebP and one plain text caption per view, an index and a credit note. The index uses unique keys. The optional view number walks around the performer from the front towards Cody’s left. The quarter turns and camera elevations are approximate. These images are artist references. They have no camera calibration, measured depth or exact 3D registration. Small differences in paint edges, flyaways, folds and proportions remain between views.
+
+The images were made with OpenAI image generation and individually reviewed. Silicon Chimp’s credits and use terms apply. See [Credits and use](CREDITS.md).

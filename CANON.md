@@ -40,6 +40,10 @@ In this story they can choose any age and look like anyone. A different age chan
 
 The adult performance guide uses a late-twenties look. In an invented appearance keep one trace of a previous encounter, such as a pocket full of sugar, a red thumbprint on a cup or the way Cody offers the warmer seat. A stranger should learn who it is a moment before the other character says the name.
 
+## The adult studio sitting
+
+[Compare the two profiles](angles.html#left~right) and [walk around the costume](angles.html#whole-front~whole-rear). The [reference guide](STUDIO.md) gives side-specific paint cues and a caption for a first test. The front of a person and the back of a person put the long fringe on opposite sides of the picture.
+
 ## Matching a particular scene
 
 ![Cody under warm and cool light](cody-face-sheet.png)

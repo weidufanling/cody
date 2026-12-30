@@ -357,5 +357,29 @@ class Protocol(unittest.TestCase):
         self.assertEqual(replies[7]["result"], {})
 
 
+
+class StudioTests(unittest.TestCase):
+    def test_studio_assets(self):
+        import hashlib
+        from pathlib import Path
+        root = Path(__file__).parent
+        studio = cody.read_json("angles.json")
+        self.assertTrue({"left","right","front","rear","whole-front","whole-left","whole-right","whole-rear"} <= {p["id"] for p in studio})
+        self.assertEqual({p['file'] for p in studio},{p['file'] for p in cody.read_json('gallery.json') if p['category']=='Studio'})
+        self.assertEqual(len(studio),len({p['sha256'] for p in studio}))
+        for p in studio:
+            self.assertEqual(hashlib.sha256((root / p['file']).read_bytes()).hexdigest(),p['sha256'])
+
+    def test_studio_caption_files(self):
+        import zipfile
+        from pathlib import Path
+        root = Path(__file__).parent
+        with zipfile.ZipFile(root/'Cody-Studio.zip') as z:
+            self.assertIsNone(z.testzip())
+            self.assertEqual(z.read('angles.json'),(root/'angles.json').read_bytes())
+            for p in cody.read_json('angles.json'):
+                self.assertEqual(z.read(p['file']),(root/p['file']).read_bytes())
+                self.assertEqual(z.read(p['file'].replace('.webp','.txt')).decode().strip(),p['caption'])
+
 if __name__ == "__main__":
     unittest.main()
