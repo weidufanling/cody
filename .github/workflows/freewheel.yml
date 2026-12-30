@@ -1,0 +1,75 @@
+name: Import Freewheel
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/freewheel.yml]
+permissions:
+  contents: read
+jobs:
+  release:
+    if: github.repository == 'weidufanling/cody' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+      - name: Verify the old kit and import the exact reviewed edition
+        shell: python
+        run: |
+          import concurrent.futures, hashlib, json, re, subprocess
+          from pathlib import Path
+
+          site = 'https://weidu-cody.gzed9.chatgpt.site/'
+          prior = '2ab8dc9b3a421ea029889b426e7c3a25087824021ae999c3972bacaf79581c26'
+          release = 'c13748d4f3939abe37bb9b63a709d0db0f4188051ccaf247db3b4ea5c275ca4d'
+          manifest = Path('manifest.json')
+
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+
+          def read(name):
+              return subprocess.check_output([
+                  'curl', '--proto', '=https', '--http1.1', '--max-filesize', '12000000',
+                  '--retry', '3', '--max-time', '55', '-fsSL', site + name])
+
+          assert sha(manifest.read_bytes()) == prior, 'Expected unchanged 1.4.0'
+          old = json.loads(manifest.read_bytes())
+          raw = read('manifest.json')
+          assert sha(raw) == release, 'Incorrect release manifest'
+          files = json.loads(raw)
+          assert len(files) == 297 and set(old) <= set(files)
+
+          def copy(name):
+              assert re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]+', name)
+              p = Path(name)
+              assert not p.is_symlink()
+              if name in old:
+                  assert sha(p.read_bytes()) == old[name], name
+                  if old[name] == files[name]:
+                      return
+              else:
+                  assert not p.exists()
+              data = read(name)
+              if name.endswith('.html') and sha(data) != files[name]:
+                  end = data.rindex(b'</body>')
+                  start = data.rindex(b'<script>', 0, end)
+                  data = data[:start] + data[end:]
+              assert sha(data) == files[name], name
+              p.write_bytes(data)
+              print(name, flush=True)
+
+          with concurrent.futures.ThreadPoolExecutor(5) as pool:
+              list(pool.map(copy, files))
+          manifest.write_bytes(raw)
+          print('Verified all 297 files.')
+      - name: Test the kit and confirm file count
+        run: |
+          python3 -B cody.py --check
+          python3 -B -m unittest test_cody
+          git add -- *
+          test "$(git diff --cached --name-only | wc -l)" = 52
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Cody 1.5.0 - Freewheel, 18 portraits and scenes, compare Cody at 28 and 70'
+          git push origin HEAD:main
