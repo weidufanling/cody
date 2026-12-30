@@ -1,0 +1,71 @@
+name: Import Cody studio references
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/studio-plates.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verified-edition:
+    if: github.repository == 'weidufanling/cody' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+      - name: Check both studio manifests and verify every file
+        shell: python
+        run: |
+          import concurrent.futures, hashlib, json, re, subprocess
+          from pathlib import Path
+
+          site = 'https://weidu-cody.gzed9.chatgpt.site/'
+          prior = '8be8ddab4363691cb7bf73a997097e4d2eba0ccebb5354707ad128ac853f0e44'
+          release = '927666c712a7d13fc04370ca7c2f43bf79d4509f724733e7bb51a61cd3479701'
+          manifest = Path('manifest.json')
+
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+
+          def read(name):
+              return subprocess.check_output([
+                  'curl', '--proto', '=https', '--http1.1', '--max-filesize', '12000000',
+                  '--retry', '3', '--max-time', '55', '-fsSL', site + name])
+
+          assert sha(manifest.read_bytes()) == prior, 'Expected unchanged 1.2'
+          old = json.loads(manifest.read_bytes())
+          raw = read('manifest.json')
+          assert sha(raw) == release, 'Incorrect release manifest'
+          files = json.loads(raw)
+          assert len(files) == 246 and set(old) <= set(files)
+
+          def copy(name):
+              assert re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]+', name)
+              p = Path(name)
+              assert not p.is_symlink()
+              if name in old:
+                  assert sha(p.read_bytes()) == old[name], name
+                  if old[name] == files[name]:
+                      return
+              else:
+                  assert not p.exists()
+              data = read(name)
+              if name.endswith('.html') and sha(data) != files[name]:
+                  end = data.rindex(b'</body>')
+                  start = data.rindex(b'<script>', 0, end)
+                  data = data[:start] + data[end:]
+              assert sha(data) == files[name], name
+              p.write_bytes(data)
+              print(name, flush=True)
+
+          with concurrent.futures.ThreadPoolExecutor(5) as pool:
+              list(pool.map(copy, files))
+          manifest.write_bytes(raw)
+          print('Verified all 246 files.')
+      - name: Commit the verified edition
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- *
+          git commit -m 'Cody 1.3 - 18 captioned photos and a side-by-side reference viewer'
+          git push origin HEAD:main
