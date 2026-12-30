@@ -1,0 +1,15 @@
+// Thumbnail packs are loaded once, only when a shelf, tile or tool needs them.
+const codyPreviews=Object.create(null), codyPacks=new Map(), codyImages=new WeakMap();
+function smallPicture(el,file){
+  codyImages.set(el,file);
+  const group=previewFiles[file];
+  if(!group||codyPreviews[file]){el.src=codyPreviews[file]||file;return}
+  if(!codyPacks.has(group)){
+    codyPacks.set(group,new Promise(done=>{
+      const script=document.createElement('script');
+      script.onload=script.onerror=()=>{script.remove();done()};
+      script.src=group;document.head.appendChild(script);
+    }));
+  }
+  codyPacks.get(group).then(()=>{if(codyImages.get(el)===file)el.src=codyPreviews[file]||file});
+}

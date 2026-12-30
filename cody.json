@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "1.1.0",
+  "version": "1.2.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -52,6 +52,16 @@
     "reference": "reunion-close.png",
     "frame": 5595,
     "illustrations": "thunder",
-    "note": "Cody is trans. The boy in the reunion is the studio’s starting point. Kit and the thunder sheet are original fiction."
+    "note": "Cody is trans. The boy in the reunion is the studio’s starting point. Kit and the thunder sheet are original fiction.",
+    "rink": {
+      "title": "One Pair",
+      "story": "PAIR.md",
+      "illustrations": "pair",
+      "age": 10,
+      "cast": "Cody from Australia and Claudia, an African American girl from Chicago, become friends at the shared bend of their local roller rinks.",
+      "mark": "A wet re-entry stamp transfers to the left eye. Cody draws the turns back in later with theatre paint.",
+      "scope": "Silicon Chimp fiction. The children are peers in a parallel world. The diner is a separate first meeting.",
+      "camera": "RINK.md"
+    }
   }
 }

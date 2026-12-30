@@ -94,4 +94,4 @@ Outside, the first fat drops of a summer storm hit the roof. They listened to it
 
 **A note from the studio.** In [*So Clean* at 03:06](https://www.youtube.com/watch?v=4QfNaCCgq20&t=186s), look for the pale fringe, the gold hood and the red running down one cheek. Silicon Chimp remembers that figure as Cody in boyhood. That’s the image we started with. Kit, the hall, the age of nine and everything that happened to the moon belong to this new story. The two taps turn up again in [A table for two, ninety seconds apart](STORY.md).
 
-[The other picture stories](https://weidu-cody.gzed9.chatgpt.site/books.html) · [Credits and use](CREDITS.md)
+[The next year at the roller rink](PAIR.md) · [The other picture stories](https://weidu-cody.gzed9.chatgpt.site/books.html) · [Credits and use](CREDITS.md)

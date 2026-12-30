@@ -1,14 +1,21 @@
 <section class="splash">
-<img src="dream.jpeg" alt="Cody with scarlet paint, a pale blue temple and silver drop earrings." fetchpriority="high">
+<img src="pair-04.webp" alt="Claudia and Cody skate arm in arm between Chicago snow and Australian summer, one red skate each." fetchpriority="high">
 <div class="wrap intro">
 <div class="kicker">A character by Silicon Chimp</div>
 <h1>Cody</h1>
-<p>How do you recognise someone who can look like anyone?</p>
-<div class="actions"><a class="btn" href="STORY.html">How they met &nbsp;</a><a href="books.html">Picture stories</a><a href="#gallery">Gallery</a></div>
-</div><span class="identify kicker">Performance study</span>
+<p>Two kids. One pair of skates.<br>Who let go first?</p>
+<div class="actions"><a class="btn" href="PAIR.html">Read One Pair</a><a href="books.html">Picture stories</a><a href="#gallery">Gallery</a></div>
+</div><span class="identify kicker">One Pair · Silicon Chimp</span>
 </section>
 <main class="wrap" id="main">
-<div class="line row"><a href="CANON.html">He/him &amp; she/her</a><a href="#gallery"><strong>108</strong> selected images</a><a href="motion.html"><strong>5,121</strong> film frames</a><a href="books.html"><strong>9</strong> picture stories</a></div>
+<div class="line row"><a href="CANON.html">He/him &amp; she/her</a><a href="#gallery"><strong>GALLERY_COUNT</strong> selected images</a><a href="motion.html"><strong>5,121</strong> film frames</a><a href="books.html"><strong>BOOK_COUNT</strong> picture stories</a></div>
+<section class="bend" aria-labelledby="bend-title">
+<div class="bend-lede"><p class="kicker">Cody &amp; Claudia · The shared bend</p>
+<h2 id="bend-title">Where the <br>red came from.</h2>
+<p>It washed off on his pillow. The next Saturday he drew it back on.</p>
+<div class="actions"><a class="btn" href="books.html#pair-01">Turn the pages</a><a href="PAIR.html#rink">Play the rink sounds</a></div></div>
+<div class="diptych"><a href="books.html#pair-01"><img src="pair-01.webp" alt="Young Claudia calls a race on the rink microphone" loading="lazy"><span>Claudia on air</span></a><a href="books.html#pair-09"><img src="pair-09.webp" alt="Cody with the smudged red star on his left cheek" loading="lazy"><span>The return stamp</span></a></div>
+</section>
 <section class="section storygrid" id="story">
 <div><p class="eyebrow">01 &nbsp; / &nbsp; Before We Had Names</p>
 <h2>Two taps.<br>Ninety seconds.</h2>
@@ -20,10 +27,17 @@
 </section>
 <section id="gallery" class="section">
 <p class="eyebrow">02 &nbsp; / &nbsp; The picture library</p><h2>Find a face.</h2>
-<p class="sub"><a href="books.html">Read the picture stories</a> with 72 new illustrations. Or browse the whole collection, including the <a href="PROMPTS.html">first eight experiments</a>, four studies and 24 film stills.</p>
-<div class="filters"><button aria-pressed="true">All</button><button aria-pressed="false">Stories</button><button aria-pressed="false">New worlds</button><button aria-pressed="false">Studies</button><button aria-pressed="false">Duet</button><button aria-pressed="false">So Clean</button><input type="search" id="search" aria-label="Search gallery" placeholder="Try ‘coat’ or ‘diner’"></div>
-<small id="count" aria-live="polite"></small>
-<div class="photos" id="photos"></div><button class="more" id="more">More pictures</button>
+<p class="sub"><a href="books.html">Read the picture stories</a> with STORY_ART_COUNT original illustrations. Or browse the whole collection, including the <a href="PROMPTS.html">first eight experiments</a>, four studies and 24 film stills.</p>
+<div class="filters" role="group" aria-label="Picture collections">
+  <button aria-pressed="true">All</button><button aria-pressed="false">Stories</button><button aria-pressed="false">New worlds</button><button aria-pressed="false">Studies</button><button aria-pressed="false">Duet</button><button aria-pressed="false">So Clean</button>
+  <button id="favourites" aria-pressed="false">Favourites <span id="total">0</span></button>
+  <input type="search" id="search" aria-label="Search pictures" placeholder="Try ‘skates’ or ‘diner’">
+</div>
+<div class="results"><small id="count" role="status"></small><button id="reset" hidden>Clear filters</button></div>
+<p id="favourite-note" hidden></p>
+<div class="photos" id="photos"></div>
+<button class="more" id="more" aria-controls="photos">More pictures</button>
+<template id="heart"><svg class="heart" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 21C9 18.42 2 13.53 2 8.4a5.45 5.45 0 0 1 10-3 5.45 5.45 0 0 1 10 3c0 5.13-7 10.02-10 12.6Z"/></svg></template>
 <div class="reel"><img loading="lazy" src="walk.jpg" alt="Cody and Claudia in the white city"><div><p class="eyebrow">14 reels · 63 passages</p><h3>Catch the turn.</h3><p>Step through 5,121 frames. Save a still or send someone the exact moment the paint changes.</p><a class="btn" href="motion.html#reel=change.mp4&amp;frame=207">Explore the motion archive</a></div></div>
 </section>
 <section id="make" class="section maker">
@@ -40,12 +54,33 @@
 <div class="result"><img loading="lazy" id="sheet" src="diner.jpg" alt=""><div class="paper"><p class="eyebrow">Your shot brief</p><p id="brief"></p><div class="fine" id="refs"></div><div class="actions"><button class="btn" id="copy">Copy brief</button><button id="save">Save text</button></div><div role="status" id="copied" class="fine"></div></div></div>
 </section>
 <section class="section" id="library"><p class="eyebrow">04 &nbsp; / &nbsp; Field guide</p><h2>Inside the studio.</h2>
-<div class="links"><a href="CANON.html">What makes Cody, Cody?</a><a href="CHANGELOG.html">How Cody evolves</a><a href="MAKING.html">How we cut the film</a><a href="frame-guide.html">Where the frames come from</a><a href="SCENES.html">Nine ways into a scene</a><a href="PROMPTS.html">Image prompts</a><a href="TOOLS.html">Python &amp; MCP tools</a><a href="CREDITS.html">Credits &amp; use</a></div>
+<div class="links"><a href="PAIR.html">One Pair · The short story</a><a href="RINK.html">Under the wheels · Film notes</a><a href="CANON.html">What makes Cody, Cody?</a><a href="CHANGELOG.html">How Cody evolves</a><a href="MAKING.html">How we cut the film</a><a href="frame-guide.html">Where the frames come from</a><a href="SCENES.html">Nine ways into a scene</a><a href="PROMPTS.html">Image prompts</a><a href="TOOLS.html">Python &amp; MCP tools</a><a href="CREDITS.html">Credits &amp; use</a></div>
 <div class="actions"><a href="https://github.com/weidufanling/cody/archive/refs/heads/main.zip" class="btn">Download the kit</a> <a href="https://github.com/weidufanling/cody">GitHub</a> <a href="llms.txt">Agent index</a></div>
 </section>
 <section class="section storygrid"><img loading="lazy" src="third-knock.png" alt="Claudia and Cody freeze on the stairs below a red door."><div><p class="eyebrow">05 &nbsp; / &nbsp; Your turn</p><h2>Who made the third knock?</h2><p class="prose" style="margin-top:1em">The pair of them have gone out for chips. The room is yours.</p><div class="actions"><a class="btn" href="https://jam.weidufanling.au/">Play with the mix</a><a href="CONTRIBUTING.html">Bring an idea</a></div><p class="fine">If we’d like to put your contribution in a future episode, we’ll ask first and agree on a credit with you.</p></div></section>
 </main>
-<dialog id="viewer" aria-labelledby="name"><div class="bottom"><h3 id="name"></h3><button id="close">Close ×</button></div><img id="large" alt=""><small id="ref"></small><p id="detail"></p><a class="gold" id="readbook" hidden>Read the story &amp; get the prompt</a><div class="bottom"><a id="download" download>Save picture</a><button id="share">Copy link</button><button id="prev" aria-label="Previous picture">Prev</button><button id="next" aria-label="Next picture">Next</button></div></dialog>
+<dialog id="viewer" aria-labelledby="name">
+  <div class="viewer-head">
+    <h3 id="name" aria-live="polite"></h3>
+    <button id="keep" aria-label="Favourite" aria-pressed="false"></button>
+    <button id="close" autofocus>Close ×</button>
+  </div>
+  <a id="original" target="_blank" rel="noopener" title="Open full-size picture in a new tab"><img id="large" alt=""></a>
+  <div class="viewer-nav">
+    <button id="prev" aria-keyshortcuts="ArrowLeft" aria-label="Previous picture">Prev</button>
+    <span id="position"></span>
+    <button id="next" aria-keyshortcuts="ArrowRight" aria-label="Next picture">Next</button>
+  </div>
+  <small id="ref"></small>
+  <p id="detail"></p>
+  <div class="viewer-links">
+    <a class="gold" id="readbook" hidden>Story &amp; prompt</a>
+    <a id="download" download>Save picture</a>
+    <button id="share" aria-live="polite">Copy link</button>
+  </div>
+  <input id="manual-link" aria-label="Select and copy this public link" readonly hidden>
+  <p id="viewer-note" role="status"></p>
+</dialog>
 <noscript><div class="wrap">For interactive controls, enable JavaScript. The <a href="STORY.html">story</a>, <a href="CANON.html">visual guide</a> and <a href="GALLERY.html">full picture index</a> are also available as ordinary pages.</div></noscript>
 <script type="application/json" id="data">GALLERY_DATA</script>
 <script src="site.js" defer></script>

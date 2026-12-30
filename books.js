@@ -29,7 +29,7 @@
     preview.loading = 'lazy';
     preview.decoding = 'async';
     preview.fetchPriority = 'low';
-    preview.src = page.file;
+    smallPicture(preview, page.file);
     a.append(preview);
     return a;
   }
@@ -87,7 +87,8 @@
       el('title').textContent = book.title;
       el('childhood').hidden=book.id!=='thunder';
       el('origin').hidden=book.id!=='thunder';
-      el('references').hidden=book.id==='thunder';
+      el('rink').hidden=!['pair','lap','return'].includes(book.id);
+      el('references').hidden=book.id==='thunder'||!!book.refs;
       showStrip(book);
     }
     document.title = page.title + ' · ' + book.title + ' · Cody by Silicon Chimp';
@@ -99,6 +100,13 @@
     el('page').textContent = 'Page ' + pad(number + 1) + ' of ' + pad(book.pages.length);
     el('page-title').textContent = page.title;
     el('line').textContent = page.line;
+    const original=el('originals'), refs=page.refs || book.refs || [];
+    original.hidden=!refs.length;
+    original.replaceChildren('References ');
+    refs.forEach((src,n)=>{
+      if(!/^[a-z0-9-]+\.(png|webp|jpe?g)$/i.test(src))return;
+      const a=element('a',src);a.href=src;if(n)original.append(' · ');original.append(a);
+    });
     el('prompt').textContent = page.prompt;
     el('details').open = false;
     el('prev').disabled = i === 0;

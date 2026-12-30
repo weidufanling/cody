@@ -1,5 +1,287 @@
 [
   {
+    "id": "pair",
+    "title": "One Pair",
+    "refs": [
+      "reunion.png",
+      "reunion-close.png"
+    ],
+    "pages": [
+      {
+        "id": "pair-01",
+        "title": "The upstairs tap",
+        "line": "Claudia, ten, Chicago. “He’s going back to the van for a bigger wrench. Oh, folks. He’s locked himself out of the building.”",
+        "alt": "A grinning girl with a high ponytail of braids and a star clip calls into the rink microphone, holding a headphone to one ear.",
+        "prompt": "Produce a SINGLE entirely new illustration for the print series 'One Pair'. Reference images from So Clean inform colour and hair only, reimagine them as ordinary ten year old children in this world. When depicted, Claudia is an African American girl of ten, dark brown skin, ponytail of swinging dark braids with orange star clip, cream jacket over turquoise overalls. Cody, if in the shot, is a pale ten year old boy with a platinum blunt fringe, ochre knit hood and teal coat. No writing or watermark or frame. Create a most extraordinary playful portrait of the little Black African American girl Claudia ALONE as the rink's self-appointed sporting commentator, in a tiny circular sound booth above a huge busy American roller rink. She is announcing something utterly hilarious and very important into a chunky old chrome PA mic. One battered half of huge green headphones held up to her ear, one braid curling around the cable. Cream windbreaker, sky teal dungarees, shining brown eyes, tiny tangerine star hair clip. A slanted tooth. Yellow star earrings. Telephoto, face front and centre, fill the entire picture with character and physical detail. Behind her through glass glints luminous lakeside Chicago in snow. 3:2, exquisite hand painted 1970s airbrush and toothy pastel strokes, analog rich sapphire shadows and pools of golden translucent light. No boy in this shot.",
+        "file": "pair-01.webp"
+      },
+      {
+        "id": "pair-02",
+        "title": "The favourite",
+        "line": "Claudia called the race between a wind-up tortoise and a chip. Cody did eleven thousand people cheering. Then one bloke who’d backed the chip.",
+        "alt": "In the middle of an oval rink Claudia leans over a toy tortoise. A blond boy leaps up to cheer.",
+        "prompt": "Create a single original art print for 'One Pair', a beautifully art-directed story about two ordinary ten-year-old best friends at a roller rink that touches two universes. The supplied So Clean pictures are references for colours, hairstyle and identity only. Redraw them as distinct ten year old CHILDREN in the indicated medium. Young Claudia is an African American girl with deep brown skin, wiry high swinging ponytail of dark braids, one tiny orange star hairclip, loose ivory hooded jacket over turquoise dungarees, striped socks and worn cream-and-green high tops. Young Cody is a pale ten-year-old boy with a blunt mop of platinum white hair, grey blue eyes, knitted golden ochre hood and teal jacket, loose dark trousers, yellow sneakers. There is only ONE pair of vintage cherry red quad roller skates with honey-coloured wheels between them. Exuberant, specific and unsentimental, distinctly childlike proportions, candid emotions, playful friendship. No text, no watermarks, no titles, no borders, no panels. Full bleed. Horizontal 3:2. Exquisite mid-century full-bleed editorial lithograph. Strong giant concentric ovals of glossy indigo and pink roller rink track, seen from very high above. At centre of the rink a tiny self-appointed announcer Claudia at a wooden folding table holds a silver corded microphone in one hand while frowning at a very small windup mechanical tortoise crawling across the table. On the other side of the oval, Cody with CLEAN face jumps up with his hands cupped over his mouth cheering at the top of his lungs as if a crowd of one thousand. Scattered groups of other kids on skates in motion. Fluorescent tangerine ball light overhead. Capture diagonals, shadows spilling across the track, bold negative space and coarse screen printing imperfections. No lettering anywhere.",
+        "file": "pair-02.webp"
+      },
+      {
+        "id": "pair-03",
+        "title": "Four feet",
+        "line": "“You’ve only paid for one pair.” Claudia had already started on the laces.",
+        "alt": "Claudia undoes the first red lace while Cody counts on his fingers at the skate counter.",
+        "prompt": "Create a single original art print for 'One Pair', a beautifully art-directed story about two ordinary ten-year-old best friends at a roller rink that touches two universes. The supplied So Clean pictures are references for colours, hairstyle and identity only. Redraw them as distinct ten year old CHILDREN in the indicated medium. Young Claudia is an African American girl with deep brown skin, wiry high swinging ponytail of dark braids, one tiny orange star hairclip, loose ivory hooded jacket over turquoise dungarees, striped socks and worn cream-and-green high tops. Young Cody is a pale ten-year-old boy with a blunt mop of platinum white hair, grey blue eyes, knitted golden ochre hood and teal jacket, loose dark trousers, yellow sneakers. There is only ONE pair of vintage cherry red quad roller skates with honey-coloured wheels between them. Exuberant, specific and unsentimental, distinctly childlike proportions, candid emotions, playful friendship. No text, no watermarks, no titles, no borders, no panels. Full bleed. Horizontal 3:2 intimate hand-painted animated film still. Horizontal oak roller skate rental counter in an old-fashioned Art Deco skating hall, an impossibly tall wall of empty little bottle-green wooden cubbies behind. Opposite faces in profile nearly at counter level with the big red pair of old quad skates plonked in the middle like a roast dinner. Claudia on the left is sly and already unlacing one boot. Cody on the right with clean unmarked face is counting the boots and feet with a look of tremendous ten-year-old seriousness. Wonderful funny pause. Backlit warm afternoon, vintage teal, deep umber, citron sliver of light catching dust and woodgrain, soft pastel and opaque layered gouache, visible brushwork. Close, compelling animated feature design. No face paint yet.",
+        "file": "pair-03.webp"
+      },
+      {
+        "id": "pair-04",
+        "title": "The shared bend",
+        "line": "Her left foot. His right. Elbows hooked. One wheel went through Chicago slush and came out the other side in an Australian summer.",
+        "alt": "Each wearing a skate and a sneaker, the friends speed between a snowy train line and gum trees.",
+        "prompt": "Create a single original art print for 'One Pair', a beautifully art-directed story about two ordinary ten-year-old best friends at a roller rink that touches two universes. The supplied So Clean pictures are references for colours, hairstyle and identity only. Redraw them as distinct ten year old CHILDREN in the indicated medium. Young Claudia is an African American girl with deep brown skin, wiry high swinging ponytail of dark braids, one tiny orange star hairclip, loose ivory hooded jacket over turquoise dungarees, striped socks and worn cream-and-green high tops. Young Cody is a pale ten-year-old boy with a blunt mop of platinum white hair, grey blue eyes, knitted golden ochre hood and teal jacket, loose dark trousers, yellow sneakers. There is only ONE pair of vintage cherry red quad roller skates with honey-coloured wheels between them. Exuberant, specific and unsentimental, distinctly childlike proportions, candid emotions, playful friendship. No text, no watermarks, no titles, no borders, no panels. Full bleed. Wide cinematic 3:2 luminous analog gouache painted on dark board, clear bold silhouettes, hand cut shapes and loose grainy strokes, cobalt evening, burnt apricot and fluorescent mint. A once-in-a-lifetime image in a gently surreal American roller rink at night. Low dynamic wide view across the polished maple boards reflecting rows of elliptical lights. Both children in full figure skate side by side at wild speed, holding each other by the elbows and laughing their heads off in disbelief. Each wears exactly ONE of those red roller skates on the INSIDE foot and ONE ordinary sneaker on the outside foot, pushing like scooters. Display those four feet clearly. A vertical seam of light runs between the children. Behind Claudia the rink opens onto a Chicago el train passing brick buildings in deep snow and behind Cody onto the hot red earth of a gum tree studded Australian summer. Cody's face is clean before the stamp. Make it a remarkable theatrical film poster, delighted rather than sentimental.",
+        "file": "pair-04.webp"
+      },
+      {
+        "id": "pair-05",
+        "title": "The inside lane",
+        "line": "Claudia let go to grab the mic. “He’s taking the inside lane, taking the outside lane, taking the entire contents of the popcorn stand.”",
+        "alt": "A popcorn carton flies into the air. A single kernel sits on Cody’s nose as Claudia looks up from the microphone.",
+        "prompt": "A single completely original 3:2 landscape illustration. Match these fictional best friends from the reference paintings: ten-year-old African American girl Claudia with dark brown skin, high braided ponytail with an orange star clip, cream jacket and turquoise overalls, and ten-year-old boy Cody with pale blunt fringe, ochre gold knit hood, dark teal jacket, at their extraordinary roller rink where Chicago meets Australia. Keep them children. Preserve their distinct faces and body language. Use new compositions, no text or watermark. The gag. A single full-bleed 3:2 hand-painted vintage comic action illustration with exquisite gouache over inked lines, electric mint and fuchsia and oily shadows. Cody, face clean before the stamp, has just sailed into a concession stand, still sitting upright with one red quad skate and one yellow sneaker sticking out. An open tray of popcorn has burst like an enormous golden firework above him. A lone popcorn kernel is stuck to his nose. He is utterly unimpressed. In the middle distance a shocked Claudia in one red roller skate has just realised into her beloved chrome microphone that the joke landed badly. Preserve humour and warmth, ordinary real roller rink. No injuries, no pain, no letters, no words, no type, no brands.",
+        "file": "pair-05.webp",
+        "refs": [
+          "pair-04.webp",
+          "pair-09.webp"
+        ]
+      },
+      {
+        "id": "pair-06",
+        "title": "Pass out",
+        "line": "Everybody laughed. Cody picked up his shoes. “Give me your hand,” she said. “If you do come back, they won’t charge you twice.”",
+        "alt": "A wooden stamp leaves a scarlet star on the back of a small hand. A loose wheel sits beside the stamp.",
+        "prompt": "Produce a SINGLE entirely new illustration for the print series 'One Pair'. Reference images from So Clean inform colour and hair only, reimagine them as ordinary ten year old children in this world. When depicted, Claudia is an African American girl of ten, dark brown skin, ponytail of swinging dark braids with orange star clip, cream jacket over turquoise overalls. Cody, if in the shot, is a pale ten year old boy with a platinum blunt fringe, ochre knit hood and teal coat. No writing or watermark or frame. A full bleed landscape fine art print, 3:2 picture book. Intimate macro of the ORIGINAL STAMP at the vintage skate rental window. Young Black girl Claudia's dexterous hand in a cream cuff lifts a worn square wooden handled rubber stamp. A large imperfect, juicy bright vermilion eight-pointed STAR printed on the BACK of Cody's small LEFT hand, gold knit cuff. On the green linoleum counter, a small open rectangular ink pad, the chrome service bell, one loose red roller skate wheel, fingerprints. Camera straight down, prints and scratches. Large graphic composition with isolated bold shapes. No faces, only these two hands. Children's book gouache with bold Prussian blue chinagraph edges and subtle overprinted halftones, vivid rich pigments.",
+        "file": "pair-06.webp"
+      },
+      {
+        "id": "pair-07",
+        "title": "Downpour",
+        "line": "He went out for his thunder sheet. It was bucketing down. He wiped his eyes on the back of his hand.",
+        "alt": "Cody races through the summer rain with one hand at his forehead and rippling tin trailing behind.",
+        "prompt": "Produce a SINGLE entirely new illustration for the print series 'One Pair'. Reference images from So Clean inform colour and hair only, reimagine them as ordinary ten year old children in this world. When depicted, Claudia is an African American girl of ten, dark brown skin, ponytail of swinging dark braids with orange star clip, cream jacket over turquoise overalls. Cody, if in the shot, is a pale ten year old boy with a platinum blunt fringe, ochre knit hood and teal coat. No writing or watermark or frame. 3:2 widescreen action print. A ten year old boy Cody ALONE in a gold knitted hood over his blunt white fringe, bright teal windcheater, running flat out under a very localised completely improbable torrential summer downpour, in front of dusty red earth and sunlit gumtrees. He has a glimpse of a scarlet stamp on one hand which he is raising up to wipe his brow, no paint on his face yet. Long dynamic legs in sneakers sprinting midair. In his other hand a large rectangular wobbly sheet of silver tin used for theatrical thunder, it flies out behind him like a huge reflective wing. Forced diagonal perspective, child's urgent determined grin, towering peppermint blue daytime sky, sharp diagonal lines of white rain. Ochre, indigo and hot orange. Ravishing midcentury woodblock and gouache illustration. No lettering, no other people.",
+        "file": "pair-07.webp"
+      },
+      {
+        "id": "pair-08",
+        "title": "Off air",
+        "line": "Claudia had six good things to say about the man with the broom. She left the microphone off.",
+        "alt": "Claudia hunches on the bench, the abandoned skate in front of her. Snow falls beyond the windows.",
+        "prompt": "Produce a SINGLE entirely new illustration for the print series 'One Pair'. Reference images from So Clean inform colour and hair only, reimagine them as ordinary ten year old children in this world. When depicted, Claudia is an African American girl of ten, dark brown skin, ponytail of swinging dark braids with orange star clip, cream jacket over turquoise overalls. Cody, if in the shot, is a pale ten year old boy with a platinum blunt fringe, ochre knit hood and teal coat. No writing or watermark or frame. Wide luminous night scene 3:2. One very lonely, golden-lit timber rink, littered with a few paper cups. Seen from the dark end of the floor almost at floor level. Large foreground left a red quad skate lying abandoned on its side, laces loose on the glowing parquet. Far backwards at the very limit of the rink, on a chipped curved bench looking straight across the wood is Claudia, a ten-year-old kid in her single remaining red skate with an ivory sneaker on the other foot. She is furious, elbows on knees, mic unplugged on the bench, braids and star. Nobody else, no boy, a vast space to her right. An illuminated icy cobalt winter city through tall windows. Long reflections. Painterly analog cel animation matte painting in indigo, petrol, electric orange and lilac scumbled gouache. A tense pause.",
+        "file": "pair-08.webp"
+      },
+      {
+        "id": "pair-09",
+        "title": "Readmission",
+        "line": "“Stamp, please.” Cody presented his face. “That’ll get your head in. What about the rest of you?” Claudia piped up. “I’m with him.”",
+        "alt": "A wet star has run over Cody’s left eye. The two try to keep straight faces.",
+        "prompt": "Create a single original art print for 'One Pair', a beautifully art-directed story about two ordinary ten-year-old best friends at a roller rink that touches two universes. The supplied So Clean pictures are references for colours, hairstyle and identity only. Redraw them as distinct ten year old CHILDREN in the indicated medium. Young Claudia is an African American girl with deep brown skin, wiry high swinging ponytail of dark braids, one tiny orange star hairclip, loose ivory hooded jacket over turquoise dungarees, striped socks and worn cream-and-green high tops. Young Cody is a pale ten-year-old boy with a blunt mop of platinum white hair, grey blue eyes, knitted golden ochre hood and teal jacket, loose dark trousers, yellow sneakers. There is only ONE pair of vintage cherry red quad roller skates with honey-coloured wheels between them. Exuberant, specific and unsentimental, distinctly childlike proportions, candid emotions, playful friendship. No text, no watermarks, no titles, no borders, no panels. Full bleed. A gorgeous cinematic close portrait of Cody, front view, child in gold knitted hood with his pale straight fringe falling over it. THIS IS THE FIRST MARK. His skin bears an obviously playful vermilion face PAINT print of a smudged red eight-pointed star at his anatomical LEFT eye (the viewer's RIGHT only), three graceful irregular red ink trails running down that cheek like the film reference. Harmless bright roller rink stamp ink with a stray fleck of gold glitter. Smudge on the back of his lowered left hand. His other eye is clean. He is trying desperately not to laugh, a tooth gap visible. Out of focus on the far left Claudia in profile mirrors his struggle. A rain-streaked window, tungsten fairground bulbs bokeh, cinematic 35mm film grain, vivid blue shadows, pre-digital sense of wonder. Horizontal 3:2, tightly framed hand rendered fine oil pastel and gouache with thick broken colour, gorgeous meticulous skin tone and expression. No cuts, no wounds, no blood, no injuries.",
+        "file": "pair-09.webp"
+      },
+      {
+        "id": "pair-10",
+        "title": "A double bow",
+        "line": "“I’m sorry I let go.” She took off her skate, put it on his other foot and tied both bows twice.",
+        "alt": "Cody sits in two red skates. Claudia knots the laces beside the discarded mic.",
+        "prompt": "A single completely original 3:2 landscape illustration. Match these fictional best friends from the reference paintings: ten-year-old African American girl Claudia with dark brown skin, high braided ponytail with an orange star clip, cream jacket and turquoise overalls, and ten-year-old boy Cody with pale blunt fringe, ochre gold knit hood, dark teal jacket, at their extraordinary roller rink where Chicago meets Australia. Keep them children. Preserve their distinct faces and body language. Use new compositions, no text or watermark. The apology. Cinematic 3:2 low angle tightly framed on children’s everyday kindness. Wood skating rink bench. Close-up of young Claudia intent on tying the laces of her scuffed red roller skate onto seated young Cody's OTHER foot. He now wears BOTH cherry red old quad skates with honey wheels. Claudia is sitting in her striped socks and has the laces in her hands. A battered silver microphone lying forgotten on the bench. Her high ponytail is backlit. Children, innocent matter-of-fact friends. His hood gold and his own LEFT eye has the little vermilion paint star. Afternoon window light on a honey-toned wooden floor. Painterly copper leaf, oil pastel with dark violet shadows and great negative space. Hand-illustrated, excellent anatomy.",
+        "file": "pair-10.webp",
+        "refs": [
+          "pair-04.webp",
+          "pair-09.webp"
+        ]
+      },
+      {
+        "id": "pair-11",
+        "title": "The weather report",
+        "line": "She shook his thunder sheet. Flup. “Localised flup,” Cody announced. She tried again. “Flup spreading inland.”",
+        "alt": "Claudia shakes a sheet of tin in striped socks. Cody doubles over on his skates.",
+        "prompt": "A single completely original 3:2 landscape illustration. Match these fictional best friends from the reference paintings: ten-year-old African American girl Claudia with dark brown skin, high braided ponytail with an orange star clip, cream jacket and turquoise overalls, and ten-year-old boy Cody with pale blunt fringe, ochre gold knit hood, dark teal jacket, at their extraordinary roller rink where Chicago meets Australia. Keep them children. Preserve their distinct faces and body language. Use new compositions, no text or watermark. Wholly new wide gorgeous whimsical hand-painted gouache picture seen from outside the oval roller rink. On the left, ten-year-old Claudia sliding across the maple floor in her long striped SOCKS is vigorously shaking a huge wobbly silver rectangular sheet of thin metal, the prop for making theatre thunder. Ripples, reflections, flex and passion in her wildly determined gesture. On right young Cody, wearing both red quad skates and a star of face paint smudged round his left eye, is helpless with laughter and clutching his ribs. Friends goofing off after closing. The same cream and gold outfits. Big circular lamps are reflected in the tin like little planets, deep rich inky teal world, sunset aged maple, translucent brights, editorial art with handwork and visible bristle marks. No other people, no text.",
+        "file": "pair-11.webp",
+        "refs": [
+          "pair-04.webp",
+          "pair-09.webp"
+        ]
+      },
+      {
+        "id": "pair-12",
+        "title": "On the house",
+        "line": "Next Saturday there were two pairs waiting for them, free of charge. They thanked the woman very much and gave one back.",
+        "alt": "Two pairs of spare skates sit under the bench. In sunlight the friends set off with elbows linked.",
+        "prompt": "A single completely original 3:2 landscape illustration. Match these fictional best friends from the reference paintings: ten-year-old African American girl Claudia with dark brown skin, high braided ponytail with an orange star clip, cream jacket and turquoise overalls, and ten-year-old boy Cody with pale blunt fringe, ochre gold knit hood, dark teal jacket, at their extraordinary roller rink where Chicago meets Australia. Keep them children. Preserve their distinct faces and body language. Use new compositions, no text or watermark. Closing shot. Meticulous atmospheric watercolour cinema concept art of an empty skating rink at sunrise, warm low winter sun slanting through steel windows from the right. Strong quiet thoughtful composition. Focus at the bottom left on two pairs of old quad roller skates lined up beneath a chipped wooden bench. Of the four boots, two are cherry red, two are turquoise. In the distance on the upper right, tiny silhouettes of the two children are skating away into the pool of light, their elbows hooked, moving as one. They deliberately have only one skate on apiece even though there are plenty available. Back view. Widely spaced monumental architecture half crystal, half wood. Intimate and radiant. One picture. Gold and pools of deep indigo shadow. Beautiful visual storytelling. No writing.",
+        "file": "pair-12.webp",
+        "refs": [
+          "pair-04.webp",
+          "pair-09.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lap",
+    "title": "The Longest Lap",
+    "refs": [
+      "pair-04.webp",
+      "pair-09.webp"
+    ],
+    "pages": [
+      {
+        "id": "lap-01",
+        "title": "Last one in",
+        "line": "The prize for coming last was another hour at the rink. Claudia picked up two marbles. “Best of eleven?”",
+        "alt": "Two glowing marbles rest on the starting line as the friends peer over them.",
+        "prompt": "Reimagine the young friends in the reference image as tactile marionettes carved into painted wood, a theatrical miniature. Make a NEW independent single original 3:2 horizontal scene. Magical close up in low light of two particular glowing cats-eye glass marbles rolling across the white starting tape on a deeply scuffed varnished maple roller rink floor. One marble clearly holds a miniature snowy Chicago skyline, the other marble holds a tiny sunlit eucalyptus tree beside a skate wheel. Behind them, just two faces peek over the edge of the playing surface in beautiful soft focus, full of comic anticipation, visible only from their chins up. A dark brown skinned African American girl age 10 with star clip and swinging braids, and a boy age 10 with white gold straight fringe and a splash of bright red greasepaint at his own left eye. No hands or feet in shot. No other people. Stunning craftsmanship with aged brass and turquoise shadows, limited depth of field, a slice of late afternoon sun. No letters, no captions.",
+        "file": "lap-01.webp",
+        "refs": [
+          "pair-04.webp"
+        ]
+      },
+      {
+        "id": "lap-02",
+        "title": "A good start",
+        "line": "Cody dropped anchor. Claudia caught a fish, asked where it lived and insisted on taking it all the way home.",
+        "alt": "In a carved print of curling blue waves, the friends fish from a red skate with a sail.",
+        "prompt": "Create a distinctive standalone collectible art print in landscape 3:2, one image, edge to edge, no type or borders or symbols of a real franchise. A chapter of an original multiverse friendship titled The Longest Lap. In an impossible slow race the friends reappear in new handmade worlds with a different age and body, always gifting each other a way to go SLOWER. Reference is only to recognise the two fictional friends and colour palette, reinvent everything according to each brief. Where human, Claudia is an African American girl with a high swinging ponytail of braids with one small orange star and a cream coat, and Cody a pale ten-year-old boy with platinum fringe, a playful vermilion smudge of face paint over his own left eye and gold hood. Platonic and candid. The scuffed red skate with four honey wheels is their baton. Spectacular old Japanese indigo wave woodcut with saffron sky, flecks of vermilion, fine handcarved lines and rice-paper grit. Two best friends now small expert boat captains dressed in cream and ochre at opposite ends of a single enormous floating red roller skate serving as a fishing boat. Claudia at the bow has unfurled a lace as a fishing line. Cody in a floppy yellow rain hat at the stern is very carefully lowering a comically enormous anchor. Dryly funny, side-on graphic clarity in the boat, leaping silver fish, tinier spectator fleet far away.",
+        "file": "lap-02.webp"
+      },
+      {
+        "id": "lap-03",
+        "title": "Home advantage",
+        "line": "They tried being snails. Two hours gone and neither of them had got a foot in.",
+        "alt": "Two snails in shells painted with a star and a bolt of lightning inspect a tiny skate in the dew.",
+        "prompt": "Create a distinctive standalone collectible art print in landscape 3:2, one image, edge to edge, no type or borders or symbols of a real franchise. A chapter of an original multiverse friendship titled The Longest Lap. In an impossible slow race the friends reappear in new handmade worlds with a different age and body, always gifting each other a way to go SLOWER. Reference is only to recognise the two fictional friends and colour palette, reinvent everything according to each brief. Where human, Claudia is an African American girl with a high swinging ponytail of braids with one small orange star and a cream coat, and Cody a pale ten-year-old boy with platinum fringe, a playful vermilion smudge of face paint over his own left eye and gold hood. Platonic and candid. The scuffed red skate with four honey wheels is their baton. A single exquisite surreal night-time wildlife photograph in the style of practical miniature effects on the forest floor. The two friends have become two lifelike garden SNAILS in a race with no humans present. One has a beautifully smooth turquoise shell with an orange star and ivory flecks. Its friend has a luminous ochre spiral shell with a playful vermilion lightning stroke. Two curious pairs of eye stalks turned to each other, enormous dewdrops all around them. A red roller skate wheel embossed as the rising moon low behind the moss. Ethereal glints of gold, deep green bokeh, physical textures and humour. No faces or people.",
+        "file": "lap-03.webp"
+      },
+      {
+        "id": "lap-04",
+        "title": "Lunch",
+        "line": "By the time they’d agreed where to have the picnic they were eighty-three. “Still no rush,” said Claudia.",
+        "alt": "As folded paper elders they stretch a checked cloth across cracked ice. Origami birds cross the sky.",
+        "prompt": "Create a distinctive standalone collectible art print in landscape 3:2, one image, edge to edge, no type or borders or symbols of a real franchise. A chapter of an original multiverse friendship titled The Longest Lap. In an impossible slow race the friends reappear in new handmade worlds with a different age and body, always gifting each other a way to go SLOWER. Reference is only to recognise the two fictional friends and colour palette, reinvent everything according to each brief. Where human, Claudia is an African American girl with a high swinging ponytail of braids with one small orange star and a cream coat, and Cody a pale ten-year-old boy with platinum fringe, a playful vermilion smudge of face paint over his own left eye and gold hood. Platonic and candid. The scuffed red skate with four honey wheels is their baton. Compose an aerial photographic masterwork of dimensional, meticulously cut folded paper sculpture, side-lit, curled edges and expressive real shadows in peach, ice-blue, midnight, brick red. On an incredible swirling glacial spiral ice rink a girl and a boy are now two elderly best friends, a regal older African American lady with silver braids wound up and orange star brooch in an elegant ivory coat, and a fine featured white haired old gentleman with a yellow scarf and tiny red painted star beside his left eye. The elderly pair are painstakingly laying a red checked picnic cloth across a crack in the ice. Two tiny red roller skates used as picnic weights. Distant blue mountains. A flock of paper cranes. No youngsters in this image. The scene fills the whole frame.",
+        "file": "lap-04.webp"
+      },
+      {
+        "id": "lap-05",
+        "title": "Five to",
+        "line": "They hung on to five to six until their arms ached. At four to six, the clock had a word.",
+        "alt": "Wooden puppet friends cling to a long brass clock hand before a smiling moon.",
+        "prompt": "A single collectible standalone artwork for the silent visual picture story The Longest Lap. Original, landscape 3:2, edge to edge. The friends reappear in new handmade worlds with a different age and body, always gifting each other a way to go SLOWER. Reference is only to recognise the two fictional friends, reinvent everything according to each brief. Where human, Claudia is an African American girl with a high swinging ponytail of braids with one small orange star and a cream coat, and Cody a pale ten-year-old boy with platinum fringe, a playful vermilion smudge of face paint over his own left eye and gold hood. Platonic and candid. No lettering, captions, type or watermark. Photographic scene of a fantastical old automaton clockwork theatre, all parts visible, a starry sky above a gigantic bicycle wheel on its side serving as a planetary roller track. Rich Chiaroscuro on brass and blue enamel. Two intricate tiny clockwork mechanical marionettes play Cody in gold hood with red enamel over his left eye, and Claudia in ivory with brown carved wooden face, wire braids and orange star. They are trying to slow the clock by dangling from its enormous brass minute hand. Gravity tugs their colourful clothes down. Painted crescent moon, a long red skate lace hanging off one shoe. Charming tactile craftsmanship and fantastical toy shop miniature photography. No legible numerals.",
+        "file": "lap-05.webp"
+      },
+      {
+        "id": "lap-06",
+        "title": "A small nap",
+        "line": "They slept on the job. An entire cycling club went by. Nobody heard the little tick under the bed.",
+        "alt": "Two sleeping giants touch shoes on a cloud above a winding line of racers in a wool tapestry.",
+        "prompt": "A single collectible standalone artwork for the silent visual picture story The Longest Lap. Original, landscape 3:2, edge to edge. The friends reappear in new handmade worlds with a different age and body, always gifting each other a way to go SLOWER. Reference is only to recognise the two fictional friends, reinvent everything according to each brief. Where human, Claudia is an African American girl with a high swinging ponytail of braids with one small orange star and a cream coat, and Cody a pale ten-year-old boy with platinum fringe, a playful vermilion smudge of face paint over his own left eye and gold hood. Platonic and candid. No lettering, captions, type or watermark. Eccentric hand woven giant wall tapestry, threads, knots, appliqué, uneven wool loop stitches, Scandinavian tapestry aesthetic of cutout shapes. Above the slopes of a tiny mossy green mountain a long cloud floats, where two enormous friends as peaceful sleeping giants, children Cody and Claudia, curl at either end, their feet touching, gold hood against dark braids with an orange star. Below them a queue of very tiny racing skaters in a long line as if in a medieval illuminated procession is winding up the path. A giant abandoned red skate turned upside down becomes a mountain cabin with a light on and smoke coming out of a wheel. Shot straight on, richly saturated petrol blue, cream, moss and tangerine. No frame.",
+        "file": "lap-06.webp"
+      },
+      {
+        "id": "lap-07",
+        "title": "The count",
+        "line": "They counted the people who’d finished. They counted the medals. “Who’s still out there?”",
+        "alt": "Dark silhouettes lean over the rail. Each friend holds a skate, with a train on one side and an Australian rainstorm on the other.",
+        "prompt": "A single collectible standalone artwork for the silent visual picture story The Longest Lap. Original, landscape 3:2, edge to edge. The friends reappear in new handmade worlds with a different age and body, always gifting each other a way to go SLOWER. Reference is only to recognise the two fictional friends, reinvent everything according to each brief. Where human, Claudia is an African American girl with a high swinging ponytail of braids with one small orange star and a cream coat, and Cody a pale ten-year-old boy with platinum fringe, a playful vermilion smudge of face paint over his own left eye and gold hood. Platonic and candid. No lettering, captions, type or watermark. A panoramic, highly graphical linoleum relief print, ONLY four flat pigments on black paper, flame-orange red, pale butter yellow, turquoise and dark ultramarine. A huge arc of light streaming through the oval half-open door of the rink, on one side a snow-covered Chicago train, on other side a vertical Australian summer rain shower. The roller race has finished, every racer is leaving. Only two small friends remain, dark silhouettes, their backs to us, resting on their elbows at the wood rail looking out into the golden light, high braids and white fringe, sharing the last spot of light like children often do. Each holds a single cherry red skate by its lace behind their back. Distinctly visible incisions with carved broken texture, precise shapes. Emotional, quiet and bold, a treasured authentic print.",
+        "file": "lap-07.webp"
+      },
+      {
+        "id": "lap-08",
+        "title": "Photo finish",
+        "line": "The tortoise came last by the length of a front toe. “Another hour!” called Claudia. “He’s asked us both to stay and wind him up.”",
+        "alt": "Two children in a puppet theatre watch a small brass wind-up tortoise cross the line beside two medals.",
+        "prompt": "A single collectible standalone artwork for the silent visual picture story The Longest Lap. Original, landscape 3:2, edge to edge. The friends reappear in new handmade worlds with a different age and body, always gifting each other a way to go SLOWER. Reference is only to recognise the two fictional friends, reinvent everything according to each brief. Where human, Claudia is an African American girl with a high swinging ponytail of braids with one small orange star and a cream coat, and Cody a pale ten-year-old boy with platinum fringe, a playful vermilion smudge of face paint over his own left eye and gold hood. Platonic and candid. No lettering, captions, type or watermark. Return to a miniature tactile stop-motion film set with child marionettes built from hand painted papier-mache, velvet and balsa, cinematic shallow focus. Scuffed polished maple floor at midnight, a finish line made of white tape. Extreme low angle macro shot of a TINY BRASS WIND-UP TORTOISE toy crossing it, medals made of a crushed pie tin, one honey coloured roller skate wheel in bokeh. A huge curly key stands on its back. Behind the tortoise, both ten-year-old friends are on their stomachs at floor level, Cody in knitted ochre hood with a little vermilion star on his own left brow and Claudia with star hairclip in a cream jacket at a chrome microphone, holding their breath inches from the floor to watch it finish. Tactile charmingly messy puppetry, vivid midnight turquoise and vibrant golden lights. The joke of the race.",
+        "file": "lap-08.webp"
+      }
+    ]
+  },
+  {
+    "id": "return",
+    "title": "Two Points",
+    "refs": [
+      "laugh.jpg",
+      "hood.png"
+    ],
+    "pages": [
+      {
+        "id": "return-01",
+        "title": "The long way round",
+        "line": "Cody had a dressing room of her own now. She could paint the old bend with either hand.",
+        "alt": "Cody in silver drops paints a red zigzag onto her left brow. A wheel, a stamp and a pot of colour sit on the sill.",
+        "prompt": "Make a single original 3:2 horizontal fine art film photograph for 'Two points', a story about the memory of an old roller rink manifesting in another universe. Adults in their late twenties. The fictional platonic friends in the supplied references are Cody (androgynous face, choppy platinum hair, icy temple, asymmetrical red theatre paint over the anatomical left eye, silver hoop drop earrings, teal and dark distressed work jacket) and Claudia (jaw-length straight black bob with one orange streak, orange star clip, headset and tailored grey jacket, unless the shot specifies the alternate version of her). Respect character continuity. Expressive true old 35mm colour negative, richly tactile, beautifully art directed, no captions or letters or collage. One luminous shot. Cody is alone in an old dressing room. Face straight towards us as if we are a makeup mirror, calm and concentrated, consciously repainting a broken lightning mark over the LEFT brow (viewer’s RIGHT) with a stubby theatre makeup brush. A partial scarlet cheek swipe and an icy blue temple. Traces of red greasepaint on the fingertips clearly cosmetic. A worn-out wooden star-shaped roller rink rubber stamp sits on the mirror shelf beside an open pot of scarlet paint and an old cherry red skate wheel. Dewy pale skin, strong amber lightbulbs, intense shallow focus, soft film halation, tender detail, shot through a slightly streaked mirror. No wounds, no blood. Visually striking intimate portrait. Claudia out of frame.",
+        "file": "return-01.webp"
+      },
+      {
+        "id": "return-02",
+        "title": "A caller on line two",
+        "line": "“You won’t believe what’s just turned up in lost property.” Claudia rolled up her sleeve. Two little red stars.",
+        "alt": "In the studio, two stars show at Claudia’s wrist as she lifts the microphone.",
+        "prompt": "Make a single original 3:2 horizontal fine art film photograph for 'Two points', a story about the memory of an old roller rink manifesting in another universe. Adults in their late twenties. The fictional platonic friends in the supplied references are Cody (androgynous face, choppy platinum hair, icy temple, asymmetrical red theatre paint over the anatomical left eye, silver hoop drop earrings, teal and dark distressed work jacket) and Claudia (jaw-length straight black bob with one orange streak, orange star clip, headset and tailored grey jacket, unless the shot specifies the alternate version of her). Respect character continuity. Expressive true old 35mm colour negative, richly tactile, beautifully art directed, no captions or letters or collage. A side-on candid of adult Claudia only, close overhead view of a worn studio mixing console with exactly four big sliders as she reaches up to fix a chrome radio microphone. Three quarter profile, black bob orange star clip and one orange streak. Focus on her expressive face and her rolled-up jacket sleeve. Inside the wrist, TWO FAINT faded red star points are visible, like a partially transferred broken re-entry stamp. A small personal discovery, an echo of a friend in another universe. Amber studio shade, navy shadows, glowing red desk bulb and blurred white lights. Cinematic and mischievous. No Cody on screen, no legible text.",
+        "file": "return-02.webp"
+      },
+      {
+        "id": "return-03",
+        "title": "The reconstruction",
+        "line": "In another universe it took the two of them most of a basket of chips to agree where the popcorn had been.",
+        "alt": "Seen through rain on glass, two friends in a diner build a track out of hot chips and two red bottle tops.",
+        "prompt": "Make a single original 3:2 horizontal fine art film photograph for 'Two points', a story about the memory of an old roller rink manifesting in another universe. Adults in their late twenties. The fictional platonic friends in the supplied references are Cody (androgynous face, choppy platinum hair, icy temple, asymmetrical red theatre paint over the anatomical left eye, silver hoop drop earrings, teal and dark distressed work jacket) and Claudia (jaw-length straight black bob with one orange streak, orange star clip, headset and tailored grey jacket, unless the shot specifies the alternate version of her). Respect character continuity. Expressive true old 35mm colour negative, richly tactile, beautifully art directed, no captions or letters or collage. An unusual high angle overhead shot at 3 am through rain-streaked diner skylight. Two friends in their late twenties folded up on opposite red booth seats, Cody in petrol hoodie and silver drops, Claudia with star hairclip and black bob, arguing playfully with their hands. They are building a little roller rink on the ice-blue Formica out of two rows of hot chips, circling two red bottle caps like skates. Empty mugs, a wonky salt shaker, little brass age dial. Pool of light, midnight teal and crimson geometric composition. Human scale, perfect narrative instant. We see the whole of the little table. No floating props. No text.",
+        "file": "return-03.webp"
+      },
+      {
+        "id": "return-04",
+        "title": "Left at the desk",
+        "line": "Back in Chicago they finally found out who’d been paying for the spare hour. He’d been pawning the medals.",
+        "alt": "Adult Claudia in braids and Cody with the red mark laugh over a brass tortoise with a very large gold medal.",
+        "prompt": "Make a single original 3:2 horizontal fine art film photograph for 'Two points', a story about the memory of an old roller rink manifesting in another universe. Adults in their late twenties. The fictional platonic friends in the supplied references are Cody (androgynous face, choppy platinum hair, icy temple, asymmetrical red theatre paint over the anatomical left eye, silver hoop drop earrings, teal and dark distressed work jacket) and Claudia (jaw-length straight black bob with one orange streak, orange star clip, headset and tailored grey jacket, unless the shot specifies the alternate version of her). Respect character continuity. Expressive true old 35mm colour negative, richly tactile, beautifully art directed, no captions or letters or collage. Big landscape film portrait of Claudia and Cody ALL GROWN UP in an alternate Chicago universe. This time adult Claudia is a Black American woman with deep rich brown skin in her late 20s, playful high long braids and a tiny orange star hairclip, creamy canvas bomber jacket. Cody stands opposite with cropped pale fringe, asymmetric red theatre makeup and silver drop earrings. The two best friends are behind a cluttered theatre prop workbench, shoulders almost touching, grinning at each other in exhausted disbelief. On the table is a real brass windup tortoise wearing an absurdly large gold medal. Behind, evening lake light through high arched windows. Pair of dangling cherry red quads, bright large roll of tin foil in the corner. Genuine lived-in friendly moment, no posing, air full of dust, amber sun lens flare and sharp focus on faces.",
+        "file": "return-04.webp"
+      }
+    ]
+  },
+  {
+    "id": "tin",
+    "title": "An Audience of One",
+    "refs": [
+      "pair-03.webp"
+    ],
+    "pages": [
+      {
+        "id": "tin-01",
+        "title": "The first review",
+        "line": "At seven Cody played the saucepan. His audience had a particular way of letting him know when the concert was over.",
+        "alt": "By lantern light, Cody conducts an orchestra of shadows. A tabby covers its ears.",
+        "prompt": "New original horizontal 3:2 full bleed picturebook print. Reference is Cody's identity only. Show him younger, aged SEVEN, before meeting Claudia at the rink. Pale face clean and unpainted, neat white-blond fringe, boy in an ochre knitted hood and blue short overalls, vivid childlike features, active and mischievous. No other child. No border, writing, words, watermarks or lettering. Cody is seven. His first instrument. Inside a scruffy, ordinary, small-town Australian kitchen, in a summer power cut, he's seated on a stool playing an upturned enamel saucepan with one wooden spoon. His shadow on the wall looks like a conductor before a huge orchestra because of one little battery camping lamp. A very patient fat tabby cat has put both paws over its ears. Perspective low like a child at the table. Tooth gap and wild delight, fine luminous ochre tempera paint over dark loose pencil. Jewel-like dark greens and amber. Humorous quiet literary picture book atmosphere. No roller skates in this earlier time. Cody alone with the cat.",
+        "file": "tin-01.webp"
+      },
+      {
+        "id": "tin-02",
+        "title": "Next door",
+        "line": "“Do you know anything quieter?” asked the woman next door. Cody shook his head. “Good. Give us a hand.”",
+        "alt": "A neighbour holds up a sheet of tin. Cody takes the other side. Their faces bend in the reflection.",
+        "prompt": "New original horizontal 3:2 full bleed picturebook print. Reference is Cody's identity only. Show him younger, aged SEVEN, before meeting Claudia at the rink. Pale face clean and unpainted, neat white-blond fringe, boy in an ochre knitted hood and blue short overalls, vivid childlike features, active and mischievous. No other child. No border, writing, words, watermarks or lettering. A highly observant intimate illustration of a seven-year-old boy and his adult next door neighbour, a tall woman in overalls, in a dusty Australian shed. A large piece of silver flexible sheet metal sags like a smile between them, as each holds one blunt rolled edge and shakes it. Their surprised faces are joyously distorted in its surface. Camera at boy's eye level. Light comes in green through the hanging leaves of a gumtree. Amber-orange beam of low sun across turquoise evening, precise shapes, bold charcoal crosshatching, textured bright wax pastel and linseed oil painting. No skates. No tools wielded.",
+        "file": "tin-02.webp"
+      },
+      {
+        "id": "tin-03",
+        "title": "The first drop",
+        "line": "She showed him how to put a storm in a piece of tin. He spent all afternoon listening for a way to get it out.",
+        "alt": "Cody holds his ear to the silver sheet while an ant climbs his hat and a magpie watches a single drop of rain.",
+        "prompt": "New original horizontal 3:2 full bleed picturebook print. Reference is Cody's identity only. Show him younger, aged SEVEN, before meeting Claudia at the rink. Pale face clean and unpainted, neat white-blond fringe, boy in an ochre knitted hood and blue short overalls, vivid childlike features, active and mischievous. No other child. No border, writing, words, watermarks or lettering. A square-ish landscape 3:2 midcentury three-colour screenprint of seven-year-old Cody alone, lying completely flat in the long dry tangerine Australian grass listening with his ear on a shiny sheet of metal, trying to hear the first drop of rain. His enormous friendly face in profile, closed eyes, yellow knitted hood and blunt fringe with one black ant exploring it. One impossibly large raindrop suspended in bold negative space. Magpie waiting at a battered blue hubcap. Beautiful, restrained, human. Turquoise dark sky. A tactile bright museum print. No skate, no instrument but the metal sheet.",
+        "file": "tin-03.webp"
+      },
+      {
+        "id": "tin-04",
+        "title": "A full house",
+        "line": "That night he played a storm so far away the sheets barely moved. For the very first time his audience stayed for the bow.",
+        "alt": "A cat sits beneath the washing line. Cody takes a small bow beside a huge magpie shadow.",
+        "prompt": "New original horizontal 3:2 full bleed picturebook print. Reference is Cody's identity only. Show him younger, aged SEVEN, before meeting Claudia at the rink. Pale face clean and unpainted, neat white-blond fringe, boy in an ochre knitted hood and blue short overalls, vivid childlike features, active and mischievous. No other child. No border, writing, words, watermarks or lettering. Seven-year-old Cody, small at the centre of a wide landscape in a dreamy rural Australian backyard. At a row of sagging washing lines he holds open the hem of a large silver-grey bedsheet like a theatre curtain. On it a camping lamp behind projects the beautiful giant silhouette of a long-beaked magpie high on one end. A single friendly tabby cat is his entire seated audience, seen from behind. Cody is bowing with a dead-serious showman's face as if in front of the world. Dramatic fallen eucalyptus leaves, pink sky, deep cobalt and ochre, lovingly handcrafted layered textured paper theatre with visible cut edges, dimensional shadows and paper creases, dramatic low runway light. No other people or skates.",
+        "file": "tin-04.webp"
+      }
+    ]
+  },
+  {
     "id": "thunder",
     "title": "The Boy Who Sold Thunder",
     "pages": [

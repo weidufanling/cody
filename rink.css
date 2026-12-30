@@ -1,0 +1,87 @@
+/* The skating rink PA. Keep the book’s typography and scope the desk to this scene. */
+#rink {
+  margin: 2.2rem 0;
+  padding: clamp(16px, 4vw, 32px);
+  border: 1px solid #3f615e;
+  border-top: 3px solid var(--gold);
+  border-radius: 5px;
+  background: linear-gradient(135deg, #19383a, #0e2427);
+  color: var(--ink);
+  font: 1rem/1.45 "Helvetica Neue", Arial, sans-serif;
+}
+#rink .rink-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .8rem;
+}
+#rink .rink-head span {
+  flex: 1;
+  height: 26px;
+  max-width: 125px;
+  background: radial-gradient(circle, #070f10 1.7px, transparent 2px) 0 0 / 7px 7px;
+}
+#rink h2 { margin: 0; font: 400 clamp(1.7rem,4vw,2.05rem)/1.1 var(--ser); letter-spacing: -.035em }
+#rink p { margin: .65rem 0 1rem; max-width: 52ch; line-height: 1.45; color: #ccddd9 }
+#rink button { min-height: 44px; color: inherit; font: 600 .91rem/1.2 "Helvetica Neue", Arial, sans-serif; touch-action: manipulation }
+#rink button:disabled { cursor: default; color: #8da39f }
+#rink .rink-pads { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px }
+#rink .rink-pads button {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: .45rem;
+  position: relative;
+  min-height: 96px;
+  padding: 10px 3px;
+  background: #0b1d21;
+  border: 1px solid #4c6a69;
+  border-radius: 5px;
+  box-shadow: 0 3px 0 #061719;
+}
+#rink .rink-pads svg { display: block; color: var(--gold) }
+#rink kbd { position: absolute; right: 8px; top: 7px; color: var(--muted); font: .8rem ui-monospace, monospace }
+#rink .rink-pads button:enabled:hover { border-color: var(--gold) }
+#rink .rink-pads button.lit, #rink .rink-pads button:enabled:active {
+  transform: translateY(2px);
+  box-shadow: none;
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #081619;
+}
+#rink .lit svg, #rink .lit kbd, #rink .rink-pads button:enabled:active > * { color: #081619 }
+#rink .rink-strip {
+  height: 24px;
+  margin: 1rem 0 .8rem;
+  position: relative;
+  background: repeating-linear-gradient(90deg, #53706a 0 1px, transparent 1px calc(100% / 12)) left bottom / 100% 7px no-repeat;
+  border-bottom: 1px solid #59817a;
+  border-right: 1px solid transparent;
+}
+#rink .rink-strip b, #rink .rink-strip i { position: absolute; bottom: 0; width: 3px; margin-left: -1px; background: var(--gold) }
+#rink .rink-strip i { height: 100%; left: 0; background: #ff856e; display: none }
+#rink:is([data-mode="play"],[data-mode="record"]) .rink-strip i { display: block }
+#rink .rink-transport { display: flex; align-items: center; flex-wrap: wrap; gap: 6px }
+#rink .rink-transport button { padding: 10px 15px; border: 1px solid #537572; border-radius: 3px }
+#rink .rink-transport button:enabled:hover { border-color: var(--gold); color: var(--gold) }
+#rink .rink-record::before {
+  display: inline-block;
+  width: .56rem;
+  height: .56rem;
+  margin-right: .42rem;
+  content: "";
+  background: #ff856e;
+  border-radius: 50%;
+}
+#rink .rink-transport span { font: .85rem/1.3 ui-monospace, monospace; margin-left: auto; color: var(--muted) }
+#rink:is([data-mode="armed"],[data-mode="record"],[data-mode="error"]) .rink-transport span { color: #ffab98 }
+@media (max-width: 670px) {
+  #rink .rink-pads { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #rink .rink-pads button { min-height: 84px }
+  #rink .rink-transport span { flex-basis: 100%; padding-top: .4rem }
+  #rink .rink-transport button { flex: 1 auto; padding: 8px 6px }
+}
+@media (pointer: coarse) { #rink kbd { display: none } }
+@media (prefers-reduced-motion: reduce) {
+  #rink .rink-pads button.lit, #rink .rink-pads button:enabled:active { transform: none }
+}

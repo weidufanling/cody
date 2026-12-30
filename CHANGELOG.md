@@ -20,6 +20,12 @@ The studio added [9 illustrated stories](https://weidu-cody.gzed9.chatgpt.site/b
 
 Every page now has a shareable address, caption, full-size artwork, original image prompt and an entry in [books.json](books.json). Both the command line and local MCP tools can look up a single page.
 
+## 1.2.0 · One Pair · 30 December 2026
+
+Silicon Chimp reads the two young people at the end of *So Clean* as Cody and Claudia in one of their shared realities. [One Pair](PAIR.md) gives the mark a first afternoon, an accident and a reason to repeat it. [Under the wheels](RINK.md) follows the scene through the eyes of a camera. The earlier diner meeting remains intact. Kit and Cody still share the two taps first.
+
+The new illustrated stories include a childhood before the rink, a race that lasts across realities and the echo of the stamp in adult life. The gallery now supports local favourites. A sound-effects desk lets visitors call a race without giving the site access to a microphone.
+
 ## When the next scene arrives
 
 A proposal begins with the [contributor](CONTRIBUTING.md). For each accepted change record the date, source, author’s agreed credit, what changed and one example of what still holds. Give an alternate interpretation its own name before changing shared details. Keep prior references available and link the entry that replaces them. Record corrections separately from changes to the story.

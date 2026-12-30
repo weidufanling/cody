@@ -4,13 +4,22 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
-![Cody in the Birthday Diner, testing whether Claudia will still be funny at eighty-three](eighty-three.png)
+[![Cody and Claudia skate arm in arm from a Chicago winter to an Australian summer, one skate apiece.](pair-04.webp)](PAIR.md)
 
-Cody chose eighty-three. She wanted to know if she’d still find Claudia funny when she knew all the jokes.
+## One Pair
 
-“Well?”
+“The woman at Skate Hire wanted to know which one of them would be skating.”
 
-“It’s worse,” said Cody. “I know you’re about to tell one.”
+Claudia has all the sports commentary a city could want, and no listeners. Cody can do a crowd of eleven thousand with his hands. They have enough money for one pair of skates. Then somebody leaves the microphone unattended.
+
+[**Read their story**](PAIR.md) · [Turn the twelve pages](https://weidu-cody.gzed9.chatgpt.site/books.html#pair-01) · [Play the sound effects](https://weidu-cody.gzed9.chatgpt.site/PAIR#rink) · [Look behind the camera](RINK.md)
+
+| At seven | At ten | Years later |
+| --- | --- | --- |
+| [![An audience of one](tin-01.webp)](https://weidu-cody.gzed9.chatgpt.site/books.html#tin-01) | [![A re-entry stamp in the rain](pair-09.webp)](PAIR.md#pass-out) | [![Drawing the bend from memory](return-01.webp)](https://weidu-cody.gzed9.chatgpt.site/books.html#return-01) |
+| A saucepan and a critical cat | Why the red went there | Why Cody puts it back |
+
+In the Chicago branch, Cody and Claudia know each other from the rink. In the diner branch they get the pleasure of making friends all over again.
 
 ## They were in the same film, ninety seconds apart
 
@@ -28,9 +37,17 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 ## [Read the picture stories](https://weidu-cody.gzed9.chatgpt.site/books.html)
 
-72 new illustrations in 9 short stories. Pick a page, open the prompt or save a picture. Each is a different telling of Cody. Try changing the face, keeping the gesture and seeing who answers.
+100 illustrations in 13 picture stories. Pick a page, open the prompt or save a picture. Each is a different telling of Cody. Try changing the face, keeping the gesture and seeing who answers.
 
 ![Cody shakes a sheet of tin in front of a queue of children with cones of chips.](thunder-01.webp)
+
+[An Audience of One](https://weidu-cody.gzed9.chatgpt.site/books.html#tin-01) · Cody has just discovered percussion. The cat has a complaint.
+
+[One Pair](https://weidu-cody.gzed9.chatgpt.site/books.html#pair-01) · The first time Claudia lets go.
+
+[The Longest Lap](https://weidu-cody.gzed9.chatgpt.site/books.html#lap-01) · Coming last buys them an extra hour. Eight different worlds in one lap.
+
+[Two Points](https://weidu-cody.gzed9.chatgpt.site/books.html#return-01) · A grown-up race enquiry, conducted over hot chips.
 
 [The Boy Who Sold Thunder](https://weidu-cody.gzed9.chatgpt.site/books.html#thunder-01) · At nine, Cody sold thunder behind the hall. Six chips for a storm. Salt and vinegar cost extra.
 
@@ -56,14 +73,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [108 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [136 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The picture gallery counts 80 separately generated works, four studio studies and 24 stills. It counts no frame exports.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The picture gallery counts 108 separately generated works, four studio studies and 24 stills. It counts no frame exports.
 
 ## Run it at home
 
@@ -74,7 +91,8 @@ For the command line, use Python 3.9 or later. No installs or API keys are requi
 ```sh
 python3 -B cody.py --duo --place diner --age 83 "Cody checks for monsters under the table."
 python3 -B cody.py --motion "change.mp4:207"
-python3 -B cody.py --book thunder-01
+python3 -B cody.py --book pair-09
+python3 -B cody.py --context pair --section "The bend"
 python3 -B cody.py --check
 python3 -B -m unittest test_cody
 ```
@@ -83,6 +101,6 @@ python3 -B -m unittest test_cody
 
 ## Who made the third knock?
 
-Draw it, film it, write it or just tell us. [Leave an idea](https://github.com/weidufanling/cody/issues/new). If we’d like to take it into a future episode we’ll ask first and agree on a credit with you.
+Draw it, film it, write it or just tell us. [Leave an idea](https://github.com/weidufanling/cody/issues/new). If we’d like to take it into a published work we’ll ask first and agree on a credit with you.
 
 Cody and *So Clean* by Silicon Chimp. Claudia is an open character by anabology ([claudia.gallery](https://claudia.gallery/)). Independent, AI-assisted work. See [credits and use](CREDITS.md).

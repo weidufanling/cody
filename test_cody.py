@@ -14,6 +14,31 @@ import cody_mcp as mcp
 
 
 class Kit(unittest.TestCase):
+    def test_shared_bend(self):
+        self.assertIn("popcorn", cody.context("pair", "The bend")["markdown"])
+        self.assertIn("wheel", cody.context("rink")["markdown"])
+        self.assertEqual(cody.DATA["history"]["rink"]["age"], 10)
+        self.assertEqual(mcp.RESOURCES["cody://kit/PAIR.md"], "PAIR.md")
+        self.assertEqual(mcp.RESOURCES["cody://kit/RINK.md"], "RINK.md")
+        self.assertIn("pair-09.webp", {p["file"] for p in cody.gallery("readmission")["matches"]})
+
+    def test_picture_references_and_previews(self):
+        gallery = {p["file"] for p in cody.read_json("gallery.json")}
+        lookup = json.loads(cody.local_file("previews.js").read_text(encoding="utf8").splitlines()[0].split("=",1)[1].rstrip(";"))
+        self.assertEqual(set(lookup),gallery)
+        groups = {name: cody.local_file(name).read_text(encoding="utf8") for name in set(lookup.values())}
+        for name, group in lookup.items():
+            self.assertIn(json.dumps(name),groups[group])
+        for book in cody.read_books():
+            for page in book["pages"]:
+                for ref in page.get("refs",book.get("refs",[])):
+                    self.assertIn(ref,gallery)
+
+    def test_no_repeated_images(self):
+        gallery = cody.read_json("gallery.json")
+        manifest = cody.read_json("manifest.json")
+        self.assertEqual(len(gallery),len({manifest[p["file"]] for p in gallery}))
+
     def test_boyhood(self):
         self.assertIn("cupboard", cody.context("thunder")["markdown"].lower())
         self.assertIn("Kit", cody.context("thunder", "same hall")["markdown"])

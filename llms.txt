@@ -6,7 +6,9 @@
 
 - [Character](CANON.md)
 - [Cody’s boyhood and Kit](THUNDER.md)
-- [Meeting](STORY.md)
+- [Cody and Claudia as kids, the stamp and the shared bend](PAIR.md)
+- [Camera notes for One Pair](RINK.md)
+- [Their first meeting in the diner branch](STORY.md)
 - [Scenes](SCENES.md)
 - [Making the film](MAKING.md)
 - [Image prompts](PROMPTS.md)

@@ -24,6 +24,7 @@
         <p id="book-line"></p>
       </div>
       <p id="book-childhood" hidden><a class="gold" href="THUNDER.html">Read the full short story</a> · <a href="The-Boy-Who-Sold-Thunder.pdf">PDF</a></p>
+      <p id="book-rink" hidden><a class="gold" href="PAIR.html">Read One Pair</a> · <a href="PAIR.html#rink">Play the rink sounds</a></p>
       <div class="book-turns" role="group" aria-label="Turn the page">
         <button id="book-prev" type="button" aria-keyshortcuts="ArrowLeft" title="Previous page (left arrow)"><span aria-hidden="true"></span> <span id="book-back-label">Previous</span></button>
         <button class="btn" id="book-next" type="button" aria-keyshortcuts="ArrowRight" title="Next page (right arrow)"><span id="book-next-label">Next page</span> <span id="book-next-arrow" aria-hidden="true"></span></button>
@@ -41,6 +42,7 @@
         <button id="book-copy-prompt" type="button">Copy prompt</button>
         <p class="book-note" role="status" id="book-prompt-status"></p>
         <textarea id="book-prompt-manual" aria-label="Image prompt for copying" rows="4" readonly hidden></textarea>
+        <p class="book-references" hidden id="book-originals"></p>
         <p class="book-references" id="book-origin" hidden>Reference from <a href="reunion-close.png">So Clean · 03:06.5</a></p>
         <p class="book-references" id="book-references">Reference pictures &nbsp; <a href="dream.jpeg">Cody</a> · <a href="laugh.jpg">Claudia &amp; Cody</a></p>
       </details>
@@ -60,4 +62,5 @@
   </dialog>
 </main>
 <script type="application/json" id="book-data">BOOKSDATA</script>
+<script src="previews.js" defer></script>
 <script src="books.js" defer></script>

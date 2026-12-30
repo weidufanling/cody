@@ -12,7 +12,7 @@ MAX_REQUEST = 65536
 # Requests only select an exact key. No URI is ever converted into a path.
 RESOURCES = {
     "cody://kit/" + name: name for name in (
-        "THUNDER.md", "STORY.md", "CANON.md", "MAKING.md", "CREDITS.md", "CONTRIBUTING.md",
+        "PAIR.md", "RINK.md", "THUNDER.md", "STORY.md", "CANON.md", "MAKING.md", "CREDITS.md", "CONTRIBUTING.md",
         "CHANGELOG.md", "TOOLS.md", "cody.json", "gallery.json", "books.json",
         "cody-face-sheet.png", "cody-full-length-study.png", "front.png",
         "hood.png", "turn.png", "crystal-back.png", "reunion.png",

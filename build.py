@@ -2,6 +2,7 @@
 import json, hashlib, subprocess, html, os, base64, re
 from pathlib import Path
 import markdown
+import cody
 root=Path(__file__).resolve().parent
 os.chdir(root)
 def get(name):
@@ -12,16 +13,36 @@ nav='''<a class="skip" href="#main">Skip to content</a><header class="wrap"><a c
 foot='''<footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer>'''
 def page(name,title,body,art='dream.jpeg'):
  header=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081619"><title>{html.escape(title)} · Cody by Silicon Chimp</title><meta name="description" content="Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own."><meta property="og:image" content="https://weidu-cody.gzed9.chatgpt.site/{art}"><link rel="stylesheet" href="site.css"></head>'''
+ if name=='PAIR.html':
+  header=header.replace('</head>', '<link rel="stylesheet" href="rink.css"><script defer src="rink.js"></script></head>')
+  body=body.replace('<main class="page"', '<main class="page rink-story"').replace('<h2 id="the-bend">','<div id="rink" hidden></div><h2 id="the-bend">')
+  assert body.count('id="rink"')==1
  put(name,header+'<body>'+nav+body+foot+'</body></html>\n')
 gallery=json.loads(get('gallery.json'))
-previews={}
+books=cody.read_books()
+# Keep initial loading independent of the number of full-size artworks.
+# A preview bundle is a small local script so it also works in an offline copy.
+groups={}
+for book in books:
+ for i,item in enumerate(book["pages"]):
+  groups[item["file"]]=book["id"]+"-"+str(i//12)
+paths={}
 for g in gallery:
- data=subprocess.check_output([os.environ.get('FF','ffmpeg'),'-v','error','-i',g['file'],'-vf','scale=480:-2','-frames:v','1','-quality','76','-c:v','libwebp','-f','webp','-'])
- previews[g['file']]='data:image/webp;base64,'+base64.b64encode(data).decode()
-put('previews.js','const previews='+json.dumps(previews)+';\n')
+ key=groups.get(g["file"],"library")
+ paths.setdefault("proof-"+key+".js",[]).append(g["file"])
+lookup={}
+for chunk,files in paths.items():
+ previews={}
+ for file in files:
+  cody.local_file(file)
+  data=subprocess.check_output([os.environ.get("FF","ffmpeg"),"-v","error","-i",file,"-vf","scale=448:-2","-frames:v","1","-quality","75","-c:v","libwebp","-f","webp","-"])
+  previews[file]="data:image/webp;base64,"+base64.b64encode(data).decode()
+  lookup[file]=chunk
+ put(chunk,'Object.assign(codyPreviews,'+json.dumps(previews)+');\n')
+put("previews.js","const previewFiles="+json.dumps(lookup)+";\n"+get("preview-loader.in"))
 home=get('home.in').replace('GALLERY_DATA',json.dumps(gallery,ensure_ascii=False).replace('<','\\u003c')).replace('<script src="site.js"','<script src="previews.js" defer></script><script src="site.js"')
-page('index.html','The character, the story and the pictures',home)
-books=json.loads(get('books.json'))
+home=home.replace("GALLERY_COUNT",str(len(gallery))).replace("BOOK_COUNT",str(len(books))).replace("STORY_ART_COUNT",str(len(groups)))
+page("index.html","The character, the story and the pictures",home,"pair-04.webp")
 page('books.html','Picture stories',get('books.in').replace('BOOKSDATA',json.dumps(books,ensure_ascii=False).replace('<','\\u003c')),books[0]['pages'][0]['file'])
 page('GALLERY.html','Picture index','<main class="page" id="main"><h1>Picture index</h1><ol>'+''.join('<li><a href="'+g['file']+'">'+html.escape(g['title'])+'</a> · '+html.escape(g['alt'])+'</li>' for g in gallery)+'</ol></main>')
 for file in sorted(root.glob('*.md')):
@@ -32,8 +53,8 @@ for file in sorted(root.glob('*.md')):
  doc=doc.replace('https://weidu-cody.gzed9.chatgpt.site/books.html','books.html')
  doc=doc.replace('MOTION.html','frame-guide.html').replace('README.html','index.html').replace('<img ','<img loading="lazy" ')
  title=raw.splitlines()[0].lstrip('# ').replace('*','')
- if file.name=='STORY.md':doc=doc.replace('<p>','<p class="read">')
- page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>','laugh.jpg')
+ if file.name in ('STORY.md','PAIR.md'):doc=doc.replace('<p>','<p class="read">')
+ page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
 assets={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in sorted(root.iterdir()) if f.is_file() and not f.name.startswith('.') and f.name!='manifest.json'}
 put('manifest.json',json.dumps(assets,indent=2)+'\n')
 print(len(assets)+1,'kit files')

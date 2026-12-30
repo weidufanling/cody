@@ -2,6 +2,8 @@
 
 *Before We Had Names · A story by Silicon Chimp*
 
+In this world they meet as adults. At the bend in [One Pair](PAIR.md), two ten-year-olds have already borrowed each other’s shoes.
+
 ## The Four Windows
 
 The first thing Claudia ever said to Cody was “That’s my chip.”

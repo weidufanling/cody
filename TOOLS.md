@@ -18,6 +18,9 @@ Use the short list to pick a story. Ask for a whole chapter or a single image an
 
 ```sh
 python3 cody.py --book
+python3 cody.py --book pair
+python3 cody.py --context pair --section "the bend"
+python3 cody.py --context rink
 python3 cody.py --book thunder
 python3 cody.py --book thunder-01
 ```
