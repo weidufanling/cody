@@ -16,3 +16,5 @@ Verify the desired face, paint orientation, wardrobe, eyeline and movement at th
 For adult turnaround work, read STUDIO.md and angles.json. Use the nearest profile plus the front portrait. Keep Cody’s left and right consistent.
 
 For adult location work, read AFTER.md and editorial.json. Follow the public references in order and check the actual photograph before using its caption. Use the neutral studio sitting for strict continuity and the separate illustrated references for childhood.
+
+For Cody at seventy, open FREEWHEEL.md and freewheel.json. Use wheel-seventy.webp as the age reference. Use the matching studio view for the direction of the hair and paint.

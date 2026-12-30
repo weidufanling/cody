@@ -8,7 +8,7 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
-GUIDES = {"after": "AFTER.md", "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
+GUIDES = {"freewheel": "FREEWHEEL.md", "after": "AFTER.md", "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
           "motion": "MOTION.md", "scenes": "SCENES.md", "making": "MAKING.md"}
 TAPS = re.compile(r"\b(two (?:little )?(?:taps|knocks)|(?:taps|knocks) twice)\b", re.I)
 WAIT = re.compile(r"\b(pause[sd]?|wait(?:s|ed|ing)?|reply|answer|silence|empty beat)\b", re.I)
@@ -102,12 +102,21 @@ def book(query="list"):
 
 def editorial():
     """Location photographs, with one public WebP per reviewed record."""
-    path = ROOT / "editorial.json"
+    return _photographs("editorial.json", "after-")
+
+
+def freewheel():
+    """Adult Cody at seventy, separate from the original studio references."""
+    return _photographs("freewheel.json", "wheel-")
+
+
+def _photographs(filename, prefix):
+    path = ROOT / filename
     if not path.exists() and not path.is_symlink():
         return {}
-    photos = read_json("editorial.json")
+    photos = read_json(filename)
     if not isinstance(photos, list):
-        raise ValueError("Expected an array in editorial.json.")
+        raise ValueError(f"Expected an array in {filename}.")
     records = {}
     for photo in photos:
         if not isinstance(photo, dict) or not all(
@@ -115,7 +124,7 @@ def editorial():
                 ("id", "file", "caption", "prompt", "title", "alt", "group", "origin", "angle")):
             raise ValueError("Missing photograph metadata.")
         name = photo["file"]
-        if (not re.fullmatch(r"after-[a-z0-9][a-z0-9_-]*", photo["id"])
+        if (not re.fullmatch(re.escape(prefix) + r"[a-z0-9][a-z0-9_-]*", photo["id"])
                 or name != photo["id"] + ".webp" or name in records):
             raise ValueError("Invalid or duplicate editorial ID.")
         records[name] = photo
@@ -127,7 +136,7 @@ def gallery(query):
     words = _text(query, "query", 200).casefold().split()
     pages = {p["file"]: (b, p) for b in read_books() for p in b["pages"]}
     matches = []
-    photos = editorial()
+    photos = {**editorial(), **freewheel()}
     for item in read_json("gallery.json"):
         haystack = " ".join(str(item[k]) for k in
                             ("title", "alt", "category", "file", "source")).casefold()
@@ -334,6 +343,21 @@ def check():
             if (photo.get("sha256") != manifest.get(name)
                     or not photo.get("refs") or not set(photo["refs"]) <= public):
                 raise ValueError(f"Check editorial references for {name}.")
+    later = freewheel()
+    if list(later) != [item["file"] for item in items if item.get("category") == "Freewheel"]:
+        raise ValueError("Freewheel must match the gallery and its order.")
+    if later:
+        names.update({"freewheel.json", "FREEWHEEL.md", "FREEWHEEL.html", "Cody-Freewheel.zip"})
+        studio = {p["file"] for p in items if p.get("category") == "Studio"}
+        if next(iter(later)) != "wheel-seventy.webp":
+            raise ValueError("Freewheel must start with the new portrait.")
+        for name, photo in later.items():
+            refs = photo.get("refs")
+            if (photo.get("sha256") != manifest.get(name) or photo.get("age") != 70
+                    or not isinstance(refs, list) or not refs or name in refs
+                    or not all(isinstance(f, str) and (f in studio or f in later) for f in refs)
+                    or (name != "wheel-seventy.webp" and not set(refs).intersection(later))):
+                raise ValueError(f"Check Freewheel references for {name}.")
     for item in items:
         for key in ("file", "title", "alt", "category", "source"):
             if not item.get(key):

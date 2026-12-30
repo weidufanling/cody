@@ -8,6 +8,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 [After the show](AFTER.md) is a collection of AI-generated editorial photographs by Silicon Chimp with OpenAI image generation. Claude Fable proposed the vending machine in *One corner*. Gemini suggested the lighting and setting for *The loading dock*. Those two photographs used private camera studies made with FLUX.2 klein 4B on Kaggle. The finished pictures use the adult studio portraits for continuity.
 
+[Freewheel](FREEWHEEL.md) is Silicon Chimp’s fictional visit to Cody at seventy. Silicon Chimp used OpenAI image generation to make a new portrait from the adult studio views and to photograph the imagined visit. Claudia was created by anabology.
+
 ## Make something
 
 Use this guide as a reference to draw, write, rehearse and plan your own Cody scenes. Try the tools locally. Share your own work under your own name. We’d love a link back to the guide. A suggested credit is “Cody by Silicon Chimp · weidu-cody.gzed9.chatgpt.site”. Credit Claudia separately when she appears. Say what was AI-assisted.

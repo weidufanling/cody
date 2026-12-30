@@ -36,3 +36,7 @@ The images were made with OpenAI image generation and individually reviewed. Sil
 ## Taking the camera outside
 
 [After the show](AFTER.md) puts the same face in light from a loading bay and a vending machine. Trace each angle back to its studio references. Use the neutral pack to check which side the colour belongs on.
+
+## Forty-two years later
+
+Compare [the front portrait](angle-front.webp) with [the new sitting](wheel-seventy.webp) in [Freewheel](FREEWHEEL.md). Follow a line of red paint across the brow. Watch what happens to the edge of the paint when the skin creases.

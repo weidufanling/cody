@@ -107,12 +107,15 @@ function choose(button){
  for(const b of filters)b.setAttribute('aria-pressed',b===filter);
  draw();
 }
+const collections=[$('after'),$('freewheel')];
+const namedFilter=()=>collections.find(b=>'#'+b.id===location.hash);
+const collectionFor=p=>collections.find(b=>b.textContent.trim()===p.category);
 for(const b of filters)b.onclick=()=>{
  choose(b);
- if(b===$('after'))setHash('#after');
- else if(location.hash==='#after')setHash('#gallery');
+ if(collections.includes(b))setHash('#'+b.id);
+ else if(namedFilter())setHash('#gallery');
 };
-$('reset').onclick=()=>{if(location.hash==='#after')setHash('#gallery');$('search').value='';choose(filters[0]);$('search').focus()};
+$('reset').onclick=()=>{if(namedFilter())setHash('#gallery');$('search').value='';choose(filters[0]);$('search').focus()};
 $('search').oninput=()=>draw();
 $('more').onclick=()=>{
  const first=photos.childElementCount;
@@ -132,11 +135,11 @@ function openPic(index){
  $('large').alt=p.alt;$('large').src=p.file;
  $('original').href=p.file;$('original').setAttribute('aria-label','Open full size in a new tab · '+p.title);
  $('ref').textContent=p.source;$('detail').textContent=p.line||p.alt;
- const studio=p.category==='Studio',after=p.category==='After the show';
+ const studio=p.category==='Studio',after=!!collectionFor(p);
  $('readbook').hidden=!story&&!studio&&!after;
  $('readbook').textContent=studio?'Compare in studio':after?'Photo & prompt':'Story & prompt';
  if(story)$('readbook').href='books.html#'+p.file.replace(/\.webp$/,'');
- else if(after)$('readbook').href='AFTER.html#'+p.file.slice(0,-5);
+ else if(after)$('readbook').href=collectionFor(p).id.toUpperCase()+'.html#'+p.file.slice(0,-5);
  else if(studio)$('readbook').href='angles.html#'+p.file.slice(6,-5);
  else $('readbook').removeAttribute('href');
  $('download').href=p.file;
@@ -149,9 +152,9 @@ function openPic(index){
 }
 viewer.onclose=()=>{
  if(viewer.open)return;
- if(location.hash.startsWith('#picture='))setHash(filter===$('after')?'#after':'#gallery');
+ if(location.hash.startsWith('#picture='))setHash(collections.includes(filter)?'#'+filter.id:'#gallery');
  if(refreshFavourites){refreshFavourites=false;refreshList(n)}
- if(fromLink&&['#after','#gallery'].includes(location.hash))$('gallery').scrollIntoView();
+ if(fromLink&&(namedFilter()||location.hash==='#gallery'))$('gallery').scrollIntoView();
  fromLink=false;
 };
 viewer.onkeydown=e=>{
@@ -195,21 +198,25 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(draft());$('
 $('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([draft()],{type:'text/plain'}));a.download='Cody-scene.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
 brief();
 function pictureFromURL(){
- if(location.hash==='#after'){
+ if(namedFilter()){
   if(viewer.open)viewer.close();
   $('search').value='';
-  choose($('after'));
+  choose(namedFilter());
   $('gallery').scrollIntoView();
   return;
  }
  const p=location.hash.startsWith('#picture=')&&find(location.hash.slice(9));
  if(!p){
   if(viewer.open)viewer.close();
+  if(location.hash==='#gallery'&&collections.includes(filter)){
+   $('search').value='';
+   choose(filters[0]);
+  }
   return;
  }
  if(viewer.open&&items[n]===p)return;
  $('search').value='';
- choose(p.category==='After the show'?$('after'):filters[0]);
+ choose(collectionFor(p)||filters[0]);
  fromLink=true;
  openPic(items.indexOf(p));
 }

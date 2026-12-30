@@ -1,0 +1,15 @@
+#age-views { margin:3rem 0 2rem; padding:1.35rem 0 1.7rem; border-block:1px solid var(--line); scroll-margin-top:1rem; }
+#age-views h2 { font:normal clamp(1.75rem,5vw,2.6rem)/1.08 Georgia,serif; letter-spacing:-.025em; margin:.3rem 0 1.2rem }
+#age-views .view-choices {display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:1rem}
+#age-views button {font:inherit;min-height:44px;min-width:0;border:1px solid var(--line);background:#102729;color:#faf3de;border-radius:6px;cursor:pointer;padding:.2rem}
+#age-views button:hover{border-color:var(--gold)}
+#age-views button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#061618;font-weight:650}
+#age-views :is(button,a):focus-visible {outline:3px solid #fff;outline-offset:2px}
+#age-views .sitting-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,2vw,15px)}
+#age-views figure {margin:0;min-width:0}
+#age-views figure>a{display:block;cursor:zoom-in}
+#age-views img {display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;margin:0;background:#14282a;max-height:65vh;border-radius:6px}
+#age-views figcaption{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:.9em}
+#age-views figcaption a {display:inline-flex;align-items:center;min-height:44px}
+#age-views p{margin:0 0 .55em;line-height:1.5}
+#age-views small{display:block;color:var(--muted);line-height:1.4}

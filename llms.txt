@@ -26,6 +26,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [Cody at seventy](FREEWHEEL.md)
+- [Freewheel photographs and prompts](freewheel.json)
 - [After the show](AFTER.md)
 - [Editorial photographs and prompts](editorial.json)
 - [Reels and segments](motion.json)

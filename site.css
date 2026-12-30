@@ -101,3 +101,9 @@
 .shot-prompt button{border:1px solid var(--gold);border-radius:2rem;padding:.65em 1em;color:var(--gold);min-height:44px;margin:.2rem .5rem .4rem 0}
 .shot-prompt small{color:var(--muted)}
 .page:has(span[id^="after-"]) p{overflow-wrap:anywhere}
+
+#freewheel{scroll-margin-top:8rem}
+.page span[id^="wheel-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="wheel-"]) + h2{margin-top:.5em}
+.page img[src^="wheel-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="wheel-"]) p{overflow-wrap:anywhere}

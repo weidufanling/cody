@@ -6,7 +6,7 @@
     "he/him",
     "she/her"
   ],
-  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine.",
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Freewheel imagines Cody at seventy.",
   "identity": {
     "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
     "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "1.2.0",
+  "version": "1.5.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -62,6 +62,15 @@
       "mark": "A wet re-entry stamp transfers to the left eye. Cody draws the turns back in later with theatre paint.",
       "scope": "Silicon Chimp fiction. The children are peers in a parallel world. The diner is a separate first meeting.",
       "camera": "RINK.md"
+    },
+    "freewheel": {
+      "title": "The second bell",
+      "story": "FREEWHEEL.md",
+      "age": 70,
+      "scope": "In the rink branch, Cody and Claudia go looking for a sound on an old tape.",
+      "portrait": "wheel-seventy.webp",
+      "photographs": "freewheel.json",
+      "pack": "Cody-Freewheel.zip"
     }
   }
 }

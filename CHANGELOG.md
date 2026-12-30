@@ -39,3 +39,7 @@ A proposal begins with the [contributor](CONTRIBUTING.md). For each accepted cha
 [After the show](AFTER.md) takes the adult performer out on location. The 18 new photographs include captions, prompts, camera angles and reference links. The gallery now holds 144 standalone works and 28 studies and stills. The [18 studio photographs](STUDIO.md) and their captioned archive are unchanged.
 
 Select **After the show** in the gallery or search the [local kit](TOOLS.md) for a moment, angle or lighting cue.
+
+## 1.5.0 · Freewheel · 30 December 2026
+
+[Freewheel](FREEWHEEL.md) meets Cody at seventy. Claudia is recording a bicycle shop. The new [captioned pack](Cody-Freewheel.zip) includes 18 photographs, each with a prompt and links to its references in [the index](freewheel.json). The earlier [neutral portraits](STUDIO.md) and [After the show](AFTER.md) remain separate. The gallery now holds 162 standalone pictures, four studies and 24 film stills.

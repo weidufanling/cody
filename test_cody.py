@@ -358,6 +358,55 @@ class Protocol(unittest.TestCase):
 
 
 
+class FreewheelTests(unittest.TestCase):
+    def test_freewheel(self):
+        photos = cody.freewheel()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "Freewheel"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertEqual(next(iter(photos)), cody.DATA["history"]["freewheel"]["portrait"])
+        self.assertEqual(cody.DATA["history"]["freewheel"]["age"], 70)
+        guide = cody.local_file("FREEWHEEL.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertEqual(photo["age"], 70)
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_freewheel_context(self):
+        shots = cody.gallery("freewheel seventy")["matches"]
+        age = next(p for p in shots if p.get("id") == "wheel-seventy")
+        self.assertIn("angle-front.webp", age["refs"])
+        self.assertIn(age["file"], cody.context("freewheel", "Photographing Cody")["markdown"])
+        for name in ("freewheel.json", "FREEWHEEL.md", age["file"]):
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+
+    def test_freewheel_pack(self):
+        from zipfile import ZipFile
+        with ZipFile(cody.local_file("Cody-Freewheel.zip")) as pack:
+            self.assertEqual(json.loads(pack.read("freewheel.json")), cody.read_json("freewheel.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.freewheel().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
+
+    def test_freewheel_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("wheel-../private", "wheel-/tmp/test", "after-dock", "wheel-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="Freewheel")
+                for index in ("gallery.json", "freewheel.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.freewheel()
+                self.assertEqual(mcp.freewheel_resources(), {})
+
+
 class EditorialTests(unittest.TestCase):
     def test_location_set(self):
         photos = cody.editorial()
