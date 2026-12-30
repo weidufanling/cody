@@ -12,7 +12,7 @@ MAX_REQUEST = 65536
 # Requests only select an exact key. No URI is ever converted into a path.
 RESOURCES = {
     "cody://kit/" + name: name for name in (
-        "STUDIO.md", "AFTER.md", "editorial.json", "FREEWHEEL.md", "freewheel.json",
+        "STUDIO.md",
         "angles.json",
         "angle-front.webp",
         "angle-left-turn.webp",
@@ -59,27 +59,31 @@ def story_resources():
         return {}  # Broken or incomplete indexes cannot grant additional file access.
 
 
-def editorial_resources():
-    """Only expose valid editorial image names included in both public indexes."""
+def photo_resources(topic):
+    """Only expose image names included in both validated public indexes."""
+    if topic not in cody.PHOTO_SETS:
+        return {}
     try:
-        listed = {p["file"] for p in cody.read_json("gallery.json") if p["category"] == "After the show"}
-        return {"cody://kit/" + name: name for name in cody.editorial() if name in listed}
+        category = cody.PHOTO_SETS[topic]["category"]
+        listed = {p["file"] for p in cody.read_json("gallery.json") if p["category"] == category}
+        return {"cody://kit/" + name: name for name in cody.photographs(topic) if name in listed}
     except (KeyError, TypeError, ValueError, OSError):
         return {}
+
+
+def editorial_resources():
+    return photo_resources("after")
 
 
 def freewheel_resources():
-    """Only expose valid freewheel image names included in both public indexes."""
-    try:
-        listed = {p["file"] for p in cody.read_json("gallery.json") if p["category"] == "Freewheel"}
-        return {"cody://kit/" + name: name for name in cody.freewheel() if name in listed}
-    except (KeyError, TypeError, ValueError, OSError):
-        return {}
+    return photo_resources("freewheel")
 
 
 RESOURCES.update(story_resources())
-RESOURCES.update(editorial_resources())
-RESOURCES.update(freewheel_resources())
+for topic, group in cody.PHOTO_SETS.items():
+    for name in (cody.GUIDES[topic], group["index"]):
+        RESOURCES["cody://kit/" + name] = name
+    RESOURCES.update(photo_resources(topic))
 MIME = {"md": "text/markdown", "json": "application/json", "png": "image/png",
         "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp"}
 ANNOTATIONS = {"readOnlyHint": True, "destructiveHint": False,

@@ -8,7 +8,13 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
-GUIDES = {"freewheel": "FREEWHEEL.md", "after": "AFTER.md", "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
+# Keep the file and topic allowlist in code. Public index data cannot add paths.
+PHOTO_SETS = {
+    "bird": dict(category="Bird fare", prefix="bird", index="bird.json", age=28),
+    "freewheel": dict(category="Freewheel", prefix="wheel", index="freewheel.json", age=70),
+    "after": dict(category="After the show", prefix="after", index="editorial.json", age=28),
+}
+GUIDES = {**{key: key.upper() + ".md" for key in PHOTO_SETS}, "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
           "motion": "MOTION.md", "scenes": "SCENES.md", "making": "MAKING.md"}
 TAPS = re.compile(r"\b(two (?:little )?(?:taps|knocks)|(?:taps|knocks) twice)\b", re.I)
 WAIT = re.compile(r"\b(pause[sd]?|wait(?:s|ed|ing)?|reply|answer|silence|empty beat)\b", re.I)
@@ -102,12 +108,24 @@ def book(query="list"):
 
 def editorial():
     """Location photographs, with one public WebP per reviewed record."""
-    return _photographs("editorial.json", "after-")
+    return photographs("after")
 
 
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
-    return _photographs("freewheel.json", "wheel-")
+    return photographs("freewheel")
+
+
+def bird():
+    """Bird fare at twenty-eight."""
+    return photographs("bird")
+
+
+def photographs(topic):
+    if topic not in PHOTO_SETS:
+        raise ValueError("Unknown photograph collection.")
+    group = PHOTO_SETS[topic]
+    return _photographs(group["index"], group["prefix"] + "-")
 
 
 def _photographs(filename, prefix):
@@ -136,7 +154,7 @@ def gallery(query):
     words = _text(query, "query", 200).casefold().split()
     pages = {p["file"]: (b, p) for b in read_books() for p in b["pages"]}
     matches = []
-    photos = {**editorial(), **freewheel()}
+    photos = {name: p for key in PHOTO_SETS for name, p in photographs(key).items()}
     for item in read_json("gallery.json"):
         haystack = " ".join(str(item[k]) for k in
                             ("title", "alt", "category", "file", "source")).casefold()
@@ -316,6 +334,32 @@ def shot(action, look="performance", framing="close", duo=False, *,
     }
 
 
+def check_location(key, items, manifest):
+    """Verify each newer location shoot and trace all references to the studio."""
+    info = PHOTO_SETS[key]
+    batch = photographs(key)
+    filenames = [p["file"] for p in items if p.get("category") == info["category"]]
+    if not batch and not filenames and info["index"] not in manifest:
+        return set()  # Older or minimal kits can omit the entire collection.
+    if not batch or list(batch) != filenames:
+        raise ValueError(f"Check the order and contents of {info['index']}.")
+    valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    for name, photo in batch.items():
+        refs = photo.get("refs")
+        if (photo.get("sha256") != manifest.get(name) or photo.get("age") != info["age"]
+                or not isinstance(refs, list) or not refs or name in refs
+                or not all(isinstance(f, str) and (f in valid or f in batch) for f in refs)):
+            raise ValueError(f"Check photograph and references for {name}.")
+    unresolved = set(batch)
+    while unresolved:
+        ready = {name for name in unresolved if set(batch[name]["refs"]) <= valid}
+        if not ready:
+            raise ValueError("Circular photo reference in " + info["index"])
+        valid.update(ready)
+        unresolved.difference_update(ready)
+    return {info["index"], GUIDES[key], key.upper()+".html", DATA["history"][key]["pack"]}
+
+
 def check():
     """Check the distribution and exercise all costume and framing combinations."""
     manifest = read_json("manifest.json")
@@ -358,6 +402,9 @@ def check():
                     or not all(isinstance(f, str) and (f in studio or f in later) for f in refs)
                     or (name != "wheel-seventy.webp" and not set(refs).intersection(later))):
                 raise ValueError(f"Check Freewheel references for {name}.")
+    for key in PHOTO_SETS:
+        if key not in ("freewheel", "after"):
+            names.update(check_location(key, items, manifest))
     for item in items:
         for key in ("file", "title", "alt", "category", "source"):
             if not item.get(key):

@@ -107,3 +107,9 @@
 .page p:has(span[id^="wheel-"]) + h2{margin-top:.5em}
 .page img[src^="wheel-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="wheel-"]) p{overflow-wrap:anywhere}
+
+#bird{scroll-margin-top:8rem}
+.page span[id^="bird-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="bird-"]) + h2{margin-top:.5em}
+.page img[src^="bird-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="bird-"]) p{overflow-wrap:anywhere}

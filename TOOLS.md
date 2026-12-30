@@ -66,7 +66,7 @@ python3 cody.py --search "doors grass"
 python3 cody.py --search "silver"
 ```
 
-Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show and Freewheel, the search includes captions and prompts. The first search finds [The field at dawn](doors.jpg). Each result includes a local filename and alt text. Check [credits and reuse](CREDITS.md) before publishing.
+Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show, Freewheel and Bird fare, the search includes captions and prompts. The first search finds [The field at dawn](doors.jpg). Each result includes a local filename and alt text. Check [credits and reuse](CREDITS.md) before publishing.
 
 ## Find a shot or a single frame
 
@@ -91,7 +91,7 @@ python3 cody.py --context story --section "the coat check"
 python3 cody.py --check-prompt "Close shot. Cody taps twice."
 ```
 
-Choose `freewheel`, `after`, `pair`, `rink`, `thunder`, `canon`, `story`, `motion`, `making`, `scenes` or `prompts`. Omit `--section` for the entire guide and a list of headings. A few words from a unique heading select just that passage. The [production prompts](PROMPTS.md) describe the studio pictures. The [editing guide](MAKING.md) takes you through the decisions behind the music video.
+Choose `bird`, `freewheel`, `after`, `pair`, `rink`, `thunder`, `canon`, `story`, `motion`, `making`, `scenes` or `prompts`. Omit `--section` for the entire guide and a list of headings. A few words from a unique heading select just that passage. The [production prompts](PROMPTS.md) describe the studio pictures. The [editing guide](MAKING.md) takes you through the decisions behind the music video.
 
 The last command asks where the reply goes. Try adding “Cody waits until the kettle stops whistling.” The checker uses English word patterns to flag details such as a missing camera cue, a reversed temple mark or a pause left out of the action. An empty list of notes only means those patterns raised no questions. Watch the performance before deciding whether the shot works.
 
@@ -171,3 +171,14 @@ python3 -B cody.py --context freewheel --section "Photographing Cody"
 ~~~
 
 In MCP, use the topic *freewheel* with cody_context. For images, use cody_gallery or open cody://kit/freewheel.json and cody://kit/wheel-seventy.webp.
+
+## Bird fare
+
+Read [the story](BIRD.md) or use [bird.json](bird.json) for Cody at age 28. Each record includes the angle, dimensions, prompt, references, caption, image description, provenance and a SHA-256 checksum. In the [pack](Cody-Bird.zip), match each WebP to its text file.
+
+~~~sh
+python3 -B cody.py --search "bird fare"
+python3 -B cody.py --context bird --section "Photographing Cody in motion"
+~~~
+
+Use *bird* with cody_context. Search with cody_gallery or open cody://kit/bird.json and cody://kit/bird-company.webp.

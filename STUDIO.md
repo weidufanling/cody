@@ -40,3 +40,7 @@ The images were made with OpenAI image generation and individually reviewed. Sil
 ## Forty-two years later
 
 Compare [the front portrait](angle-front.webp) with [the new sitting](wheel-seventy.webp) in [Freewheel](FREEWHEEL.md). Follow a line of red paint across the brow. Watch what happens to the edge of the paint when the skin creases.
+
+## Catching the ferry
+
+Try [Bird fare](BIRD.md) for Cody in motion at twenty-eight. Choose the nearest studio view for the hair and paint, then check the weight on each boot in the location picture.

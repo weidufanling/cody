@@ -10,6 +10,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 [Freewheel](FREEWHEEL.md) is Silicon Chimp’s fictional visit to Cody at seventy. Silicon Chimp used OpenAI image generation to make a new portrait from the adult studio views and to photograph the imagined visit. Claudia was created by anabology.
 
+[Bird fare](BIRD.md) is Silicon Chimp’s story about Cody and Claudia crossing paths on race day. The photographs were made with OpenAI image generation and the adult Cody references. See the [picture notes](bird.json) for individual credits. Claudia was created by anabology.
+
 ## Make something
 
 Use this guide as a reference to draw, write, rehearse and plan your own Cody scenes. Try the tools locally. Share your own work under your own name. We’d love a link back to the guide. A suggested credit is “Cody by Silicon Chimp · weidu-cody.gzed9.chatgpt.site”. Credit Claudia separately when she appears. Say what was AI-assisted.

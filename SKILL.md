@@ -18,3 +18,5 @@ For adult turnaround work, read STUDIO.md and angles.json. Use the nearest profi
 For adult location work, read AFTER.md and editorial.json. Follow the public references in order and check the actual photograph before using its caption. Use the neutral studio sitting for strict continuity and the separate illustrated references for childhood.
 
 For Cody at seventy, open FREEWHEEL.md and freewheel.json. Use wheel-seventy.webp as the age reference. Use the matching studio view for the direction of the hair and paint.
+
+For Cody in motion at twenty-eight, open BIRD.md and bird.json. Use the nearest adult studio angle and match the clothes to the scene.

@@ -358,6 +358,79 @@ class Protocol(unittest.TestCase):
 
 
 
+class BirdTests(unittest.TestCase):
+    def test_bird(self):
+        photos = cody.bird()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "Bird fare"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["bird"]["cover"], photos)
+        self.assertEqual(cody.DATA["history"]["bird"]["age"], 28)
+        guide = cody.local_file("BIRD.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertEqual(photo["age"], 28)
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_bird_context(self):
+        shots = cody.gallery("bird fare")["matches"]
+        records = cody.bird()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "Bird fare"],list(records))
+        guide = cody.context("bird", "Photographing Cody in motion")["markdown"]
+        self.assertIn("angle", guide)
+        for name in ["bird.json", "BIRD.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_bird_pack(self):
+        from zipfile import ZipFile
+        with ZipFile(cody.local_file("Cody-Bird.zip")) as pack:
+            self.assertEqual(json.loads(pack.read("bird.json")), cody.read_json("bird.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.bird().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
+
+    def test_bird_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("bird-../private", "bird-/tmp/test", "after-dock", "bird-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="Bird fare")
+                for index in ("gallery.json", "bird.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.bird()
+                self.assertEqual(mcp.photo_resources("bird"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_bird_bad_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.bird()
+        manifest = cody.read_json("manifest.json")
+        first = next(iter(batch))
+        with patch.object(cody, "photographs", return_value=batch):
+            for refs in (["wheel-seventy.webp"], [first], [], ["pair-06.webp"]):
+                batch[first]["refs"] = refs
+                with self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("bird", items, manifest)
+            if len(batch)>1:
+                second = list(batch)[1]
+                batch[first]["refs"] = [second]
+                batch[second]["refs"] = [first]
+                with self.assertRaisesRegex(ValueError, "Circular"):
+                    cody.check_location("bird", items, manifest)
+
+
 class FreewheelTests(unittest.TestCase):
     def test_freewheel(self):
         photos = cody.freewheel()
@@ -390,7 +463,7 @@ class FreewheelTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Freewheel.zip")) as pack:
             self.assertEqual(json.loads(pack.read("freewheel.json")), cody.read_json("freewheel.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "7439e25b068ca64dbe04096b75cc01fa1a225b99ab4d26c552c3b3a784802190")  # Freewheel 1.5.0
             for photo in cody.freewheel().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())

@@ -68,7 +68,7 @@ python3 cody.py --book thunder-01
 <pre><code class="language-sh">python3 cody.py --search &quot;doors grass&quot;
 python3 cody.py --search &quot;silver&quot;
 </code></pre>
-<p>Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show and Freewheel, the search includes captions and prompts. The first search finds <a href="doors.jpg">The field at dawn</a>. Each result includes a local filename and alt text. Check <a href="CREDITS.html">credits and reuse</a> before publishing.</p>
+<p>Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show, Freewheel and Bird fare, the search includes captions and prompts. The first search finds <a href="doors.jpg">The field at dawn</a>. Each result includes a local filename and alt text. Check <a href="CREDITS.html">credits and reuse</a> before publishing.</p>
 <h2 id="find-a-shot-or-a-single-frame">Find a shot or a single frame</h2>
 <p>Try to catch the moment the red paint settles. Search the <a href="frame-guide.html">motion index</a> first, then take a closer look fifteen frames into that passage.</p>
 <pre><code class="language-sh">python3 cody.py --motion &quot;silver temple&quot;
@@ -83,7 +83,7 @@ python3 cody.py --context prompts --section &quot;third knock&quot;
 python3 cody.py --context story --section &quot;the coat check&quot;
 python3 cody.py --check-prompt &quot;Close shot. Cody taps twice.&quot;
 </code></pre>
-<p>Choose <code>freewheel</code>, <code>after</code>, <code>pair</code>, <code>rink</code>, <code>thunder</code>, <code>canon</code>, <code>story</code>, <code>motion</code>, <code>making</code>, <code>scenes</code> or <code>prompts</code>. Omit <code>--section</code> for the entire guide and a list of headings. A few words from a unique heading select just that passage. The <a href="PROMPTS.html">production prompts</a> describe the studio pictures. The <a href="MAKING.html">editing guide</a> takes you through the decisions behind the music video.</p>
+<p>Choose <code>bird</code>, <code>freewheel</code>, <code>after</code>, <code>pair</code>, <code>rink</code>, <code>thunder</code>, <code>canon</code>, <code>story</code>, <code>motion</code>, <code>making</code>, <code>scenes</code> or <code>prompts</code>. Omit <code>--section</code> for the entire guide and a list of headings. A few words from a unique heading select just that passage. The <a href="PROMPTS.html">production prompts</a> describe the studio pictures. The <a href="MAKING.html">editing guide</a> takes you through the decisions behind the music video.</p>
 <p>The last command asks where the reply goes. Try adding “Cody waits until the kettle stops whistling.” The checker uses English word patterns to flag details such as a missing camera cue, a reversed temple mark or a pause left out of the action. An empty list of notes only means those patterns raised no questions. Watch the performance before deciding whether the shot works.</p>
 <h2 id="connect-a-local-assistant">Connect a local assistant</h2>
 <p>The included <a href="cody_mcp.py">MCP server</a> runs as a local subprocess. Point a client that supports <a href="https://modelcontextprotocol.io/specification/2025-11-25/basic/transports#stdio">standard input and output</a> to the Python executable and the full path of <code>cody_mcp.py</code>. Find both in a terminal from the kit folder.</p>
@@ -157,4 +157,10 @@ python3 -B cody.py --context after --section &quot;One corner&quot;
 <pre><code class="language-sh">python3 -B cody.py --search &quot;freewheel seventy&quot;
 python3 -B cody.py --context freewheel --section &quot;Photographing Cody&quot;
 </code></pre>
-<p>In MCP, use the topic <em>freewheel</em> with cody_context. For images, use cody_gallery or open cody://kit/freewheel.json and cody://kit/wheel-seventy.webp.</p><hr><a href="index.html#library">All guides</a></main><footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer></body></html>
+<p>In MCP, use the topic <em>freewheel</em> with cody_context. For images, use cody_gallery or open cody://kit/freewheel.json and cody://kit/wheel-seventy.webp.</p>
+<h2 id="bird-fare">Bird fare</h2>
+<p>Read <a href="BIRD.html">the story</a> or use <a href="bird.json">bird.json</a> for Cody at age 28. Each record includes the angle, dimensions, prompt, references, caption, image description, provenance and a SHA-256 checksum. In the <a href="Cody-Bird.zip">pack</a>, match each WebP to its text file.</p>
+<pre><code class="language-sh">python3 -B cody.py --search &quot;bird fare&quot;
+python3 -B cody.py --context bird --section &quot;Photographing Cody in motion&quot;
+</code></pre>
+<p>Use <em>bird</em> with cody_context. Search with cody_gallery or open cody://kit/bird.json and cody://kit/bird-company.webp.</p><hr><a href="index.html#library">All guides</a></main><footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer></body></html>

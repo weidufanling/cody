@@ -43,3 +43,7 @@ Select **After the show** in the gallery or search the [local kit](TOOLS.md) for
 ## 1.5.0 · Freewheel · 30 December 2026
 
 [Freewheel](FREEWHEEL.md) meets Cody at seventy. Claudia is recording a bicycle shop. The new [captioned pack](Cody-Freewheel.zip) includes 18 photographs, each with a prompt and links to its references in [the index](freewheel.json). The earlier [neutral portraits](STUDIO.md) and [After the show](AFTER.md) remain separate. The gallery now holds 162 standalone pictures, four studies and 24 film stills.
+
+## 1.6.0 · Bird fare · 30 December 2026
+
+[The back end of a swan](BIRD.md) follows Cody and Claudia at twenty-eight. The new [captioned pack](Cody-Bird.zip) includes 19 photographs with prompts and ordered references in [the index](bird.json). The gallery now holds 181 standalone pictures, four studies and 24 film stills.

@@ -16,9 +16,11 @@ def page(name,title,body,art='dream.jpeg'):
  if name=='FREEWHEEL.html' and all((root/f).is_file() for f in ('ages.css','ages.js')):
   header=header.replace('Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own.','At seventy, Claudia and Cody go looking for a sound on an old recording. Enter a story in photographs and compare four portraits taken forty-two years apart.')
   header=header.replace('</head>','<link rel="stylesheet" href="ages.css"><script defer src="ages.js"></script></head>')
- if name in ('AFTER.html','FREEWHEEL.html'):
+ if name=='BIRD.html':
+  header=header.replace('Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own.','Cody has a ferry to catch and a two-person black swan to pick up. Claudia has a race to call. A story in photographs with prompts and pose references.')
+ if name in photo_pages:
   header=header.replace('</head>','<script defer src="after.js"></script></head>')
-  for photo in json.loads(get('freewheel.json' if name=='FREEWHEEL.html' else 'editorial.json')):
+  for photo in json.loads(get(photo_pages[name])):
    src='src="'+photo['file']+'"'
    body=body.replace(src,src+' width="%d" height="%d"'%(photo['width'],photo['height']))
  if name=='PAIR.html':
@@ -37,7 +39,8 @@ for book in books:
 paths={}
 for j,item in enumerate(json.loads(get('angles.json'))):
  if item['file'] in groups: raise ValueError(item['file'])
-collections={'After the show':'after','Freewheel':'wheel'}
+photo_pages={key.upper()+'.html':s['index'] for key,s in cody.PHOTO_SETS.items()}
+collections={s['category']:s['prefix'] for s in cody.PHOTO_SETS.values()}
 for category,prefix in collections.items():
  for i,p in enumerate(p for p in gallery if p['category']==category):
   paths.setdefault('proof-'+prefix+'-'+str(i//12)+'.js',[]).append(p['file'])
@@ -69,7 +72,7 @@ for file in sorted(root.glob('*.md')):
  doc=doc.replace('MOTION.html','frame-guide.html').replace('README.html','index.html').replace('<img ','<img loading="lazy" ')
  title=raw.splitlines()[0].lstrip('# ').replace('*','')
  if file.name in ('STORY.md','PAIR.md'):doc=doc.replace('<p>','<p class="read">')
- page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"FREEWHEEL":"wheel-duet.webp", "AFTER":"after-dock.webp", "PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
+ page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"BIRD":"bird-company.webp", "FREEWHEEL":"wheel-duet.webp", "AFTER":"after-dock.webp", "PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
 portraits = json.loads(get('angles.json'))
 assert portraits and len({p['id'] for p in portraits}) == len(portraits)
 assert len({p['file'] for p in portraits}) == len(portraits)

@@ -107,7 +107,7 @@ function choose(button){
  for(const b of filters)b.setAttribute('aria-pressed',b===filter);
  draw();
 }
-const collections=[$('after'),$('freewheel')];
+const collections=filters.filter(b=>b.id && b.id!=='favourites');
 const namedFilter=()=>collections.find(b=>'#'+b.id===location.hash);
 const collectionFor=p=>collections.find(b=>b.textContent.trim()===p.category);
 for(const b of filters)b.onclick=()=>{
