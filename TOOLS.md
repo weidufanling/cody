@@ -149,3 +149,14 @@ The HTML files are ready to read. To change the guide, edit the Markdown sources
 ## Adult reference photos
 
 Open [Cody in detail](angles.html) or load [angles.json](angles.json). The local MCP server exposes the index at `cody://kit/angles.json` and the individual studio images by filename. For example, `cody://kit/angle-left.webp` shows the blue temple. Use [these camera notes](STUDIO.md) when you turn the subject.
+
+## After the show
+
+[Open the photographs and prompts](AFTER.md) or read [editorial.json](editorial.json). Each entry carries a filename, dimensions, SHA-256 checksum, caption, angle, origin, prompt and ordered public image references. The two private camera studies are described in the origin notes.
+
+~~~sh
+python3 -B cody.py --search "vending spiral"
+python3 -B cody.py --context after --section "One corner"
+~~~
+
+In MCP, use the same words with cody_gallery or ask cody_context for the topic *after*. The index is at cody://kit/editorial.json. A result such as cody://kit/after-chips.webp opens the full photograph. Start with the matching image in [angles.json](angles.json) for a strict profile.

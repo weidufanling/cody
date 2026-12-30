@@ -358,6 +358,52 @@ class Protocol(unittest.TestCase):
 
 
 
+class EditorialTests(unittest.TestCase):
+    def test_location_set(self):
+        photos = cody.editorial()
+        old = {p["file"] for p in cody.read_json("angles.json")}
+        self.assertEqual(len(old), 18)
+        self.assertTrue(old.isdisjoint(photos))
+        items = [p for p in cody.read_json("gallery.json") if p["category"] == "After the show"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        guide = cody.local_file("AFTER.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'),len(items))
+        self.assertIn("Claude Fable", guide)
+        self.assertIn("Gemini", guide)
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertGreater(min(photo["width"], photo["height"]), 0)
+            self.assertEqual(guide.count('id="'+photo["id"]+'"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertEqual(cody.read_json("manifest.json")[item["file"]], photo["sha256"])
+
+    def test_location_resources(self):
+        shots = cody.gallery("vending spiral")["matches"]
+        chips = next(p for p in shots if p.get("id") == "after-chips")
+        self.assertIn("crimped", chips["prompt"].lower())
+        self.assertIn("vending", cody.context("after", "One corner")["markdown"].lower())
+        self.assertEqual(chips["refs"], ["angle-front.webp", "angle-left-turn.webp"])
+        self.assertEqual(mcp.RESOURCES[chips["resource"]], chips["file"])
+        self.assertEqual(mcp.RESOURCES["cody://kit/editorial.json"], "editorial.json")
+        self.assertEqual(mcp.RESOURCES["cody://kit/AFTER.md"], "AFTER.md")
+
+    def test_editorial_bad_filenames(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            tmp = Path(tmp)
+            for key in ("after-../private", "after-/tmp/test", "angle-front", "after-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="After the show")
+                for index in ("gallery.json", "editorial.json"):
+                    (tmp / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.editorial()
+                self.assertEqual(mcp.editorial_resources(), {})
+
+
 class StudioTests(unittest.TestCase):
     def test_studio_assets(self):
         import hashlib

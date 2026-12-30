@@ -8,7 +8,7 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
-GUIDES = {"pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
+GUIDES = {"after": "AFTER.md", "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
           "motion": "MOTION.md", "scenes": "SCENES.md", "making": "MAKING.md"}
 TAPS = re.compile(r"\b(two (?:little )?(?:taps|knocks)|(?:taps|knocks) twice)\b", re.I)
 WAIT = re.compile(r"\b(pause[sd]?|wait(?:s|ed|ing)?|reply|answer|silence|empty beat)\b", re.I)
@@ -100,14 +100,42 @@ def book(query="list"):
     raise ValueError("Unknown story or page. Use 'list' to see available story IDs.")
 
 
+def editorial():
+    """Location photographs, with one public WebP per reviewed record."""
+    path = ROOT / "editorial.json"
+    if not path.exists() and not path.is_symlink():
+        return {}
+    photos = read_json("editorial.json")
+    if not isinstance(photos, list):
+        raise ValueError("Expected an array in editorial.json.")
+    records = {}
+    for photo in photos:
+        if not isinstance(photo, dict) or not all(
+                isinstance(photo.get(k), str) and photo[k].strip() for k in
+                ("id", "file", "caption", "prompt", "title", "alt", "group", "origin", "angle")):
+            raise ValueError("Missing photograph metadata.")
+        name = photo["file"]
+        if (not re.fullmatch(r"after-[a-z0-9][a-z0-9_-]*", photo["id"])
+                or name != photo["id"] + ".webp" or name in records):
+            raise ValueError("Invalid or duplicate editorial ID.")
+        records[name] = photo
+    return records
+
+
 def gallery(query):
     """Find gallery captions, story lines and artwork prompts matching all words."""
     words = _text(query, "query", 200).casefold().split()
     pages = {p["file"]: (b, p) for b in read_books() for p in b["pages"]}
     matches = []
+    photos = editorial()
     for item in read_json("gallery.json"):
         haystack = " ".join(str(item[k]) for k in
                             ("title", "alt", "category", "file", "source")).casefold()
+        if item["file"] in photos:
+            photo = photos[item["file"]]
+            haystack += " " + " ".join(photo[k] for k in
+                                        ("group", "angle", "caption", "prompt", "origin")).casefold()
+            item = {**item, **photo, "resource": "cody://kit/" + photo["file"]}
         if item["file"] in pages:
             story, page = pages[item["file"]]
             haystack += " " + " ".join((story["id"], story["title"], page["title"],
@@ -295,6 +323,17 @@ def check():
         raise ValueError("Each story page must appear exactly once in the Stories gallery.")
     if books:
         names.add("books.json")
+    photos = editorial()
+    location = [item["file"] for item in items if item.get("category") == "After the show"]
+    if list(photos) != location:
+        raise ValueError("Editorial index must match the gallery and its order.")
+    if photos:
+        names.update({"editorial.json", "AFTER.md", "AFTER.html"})
+        public = {p["file"] for p in items}
+        for name, photo in photos.items():
+            if (photo.get("sha256") != manifest.get(name)
+                    or not photo.get("refs") or not set(photo["refs"]) <= public):
+                raise ValueError(f"Check editorial references for {name}.")
     for item in items:
         for key in ("file", "title", "alt", "category", "source"):
             if not item.get(key):

@@ -4,6 +4,14 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
+## After the show
+
+[![Cody caught laughing in the light of a loading bay](after-dock.webp)](AFTER.md)
+
+Claudia needs a little quiet for her radio debut. Cody’s packet of chips is hanging by one corner.
+
+[**See all 18 photographs**](https://weidu-cody.gzed9.chatgpt.site/#after) · [Read the scene and try a prompt](AFTER.md) · [Download photos and captions](Cody-After.zip) · [Get the data](editorial.json)
+
 ## Cody in detail
 
 [**Compare the profiles**](https://weidu-cody.gzed9.chatgpt.site/angles#left~right) · [Front and back](https://weidu-cody.gzed9.chatgpt.site/angles#whole-front~whole-rear) · [Download the studio pack](Cody-Studio.zip) · [Shot guide](STUDIO.md) · [Image data](angles.json)
@@ -83,14 +91,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [154 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [172 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The picture gallery counts 108 separately generated works, four studio studies and 24 stills. It counts no frame exports.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **144 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references and 18 editorial photographs. Four studies and 24 film stills bring the gallery to 172. Frame exports are counted separately.
 
 ## Run it at home
 

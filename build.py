@@ -13,6 +13,11 @@ nav='''<a class="skip" href="#main">Skip to content</a><header class="wrap"><a c
 foot='''<footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer>'''
 def page(name,title,body,art='dream.jpeg'):
  header=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081619"><title>{html.escape(title)} · Cody by Silicon Chimp</title><meta name="description" content="Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own."><meta property="og:image" content="https://weidu-cody.gzed9.chatgpt.site/{art}"><link rel="stylesheet" href="site.css"></head>'''
+ if name=='AFTER.html':
+  header=header.replace('</head>','<script defer src="after.js"></script></head>')
+  for photo in json.loads(get('editorial.json')):
+   src='src="'+photo['file']+'"'
+   body=body.replace(src,src+' width="%d" height="%d"'%(photo['width'],photo['height']))
  if name=='PAIR.html':
   header=header.replace('</head>', '<link rel="stylesheet" href="rink.css"><script defer src="rink.js"></script></head>')
   body=body.replace('<main class="page"', '<main class="page rink-story"').replace('<h2 id="the-bend">','<div id="rink" hidden></div><h2 id="the-bend">')
@@ -29,7 +34,10 @@ for book in books:
 paths={}
 for j,item in enumerate(json.loads(get('angles.json'))):
  if item['file'] in groups: raise ValueError(item['file'])
+for i,p in enumerate(p for p in gallery if p['category']=='After the show'):
+ paths.setdefault('proof-after-'+str(i//12)+'.js',[]).append(p['file'])
 for g in gallery:
+ if g['category']=='After the show': continue
  key=groups.get(g["file"],"studio" if g["category"]=="Studio" else "library")
  paths.setdefault("proof-"+key+".js",[]).append(g["file"])
 lookup={}
@@ -56,7 +64,7 @@ for file in sorted(root.glob('*.md')):
  doc=doc.replace('MOTION.html','frame-guide.html').replace('README.html','index.html').replace('<img ','<img loading="lazy" ')
  title=raw.splitlines()[0].lstrip('# ').replace('*','')
  if file.name in ('STORY.md','PAIR.md'):doc=doc.replace('<p>','<p class="read">')
- page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
+ page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"AFTER":"after-dock.webp", "PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
 portraits = json.loads(get('angles.json'))
 assert portraits and len({p['id'] for p in portraits}) == len(portraits)
 assert len({p['file'] for p in portraits}) == len(portraits)

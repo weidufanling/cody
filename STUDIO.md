@@ -32,3 +32,7 @@ The silver discs hang inside a thin outer ring. They can swing or turn edge-on. 
 The archive contains one full-resolution WebP and one plain text caption per view, an index and a credit note. The index uses unique keys. The optional view number walks around the performer from the front towards Cody’s left. The quarter turns and camera elevations are approximate. These images are artist references. They have no camera calibration, measured depth or exact 3D registration. Small differences in paint edges, flyaways, folds and proportions remain between views.
 
 The images were made with OpenAI image generation and individually reviewed. Silicon Chimp’s credits and use terms apply. See [Credits and use](CREDITS.md).
+
+## Taking the camera outside
+
+[After the show](AFTER.md) puts the same face in light from a loading bay and a vending machine. Trace each angle back to its studio references. Use the neutral pack to check which side the colour belongs on.

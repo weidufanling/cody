@@ -14,3 +14,5 @@ Read CANON.md and the relevant scene in STORY.md. Separate the original So Clean
 Verify the desired face, paint orientation, wardrobe, eyeline and movement at the cut. Before documenting a change to shared continuity read CONTRIBUTING.md and CHANGELOG.md.
 
 For adult turnaround work, read STUDIO.md and angles.json. Use the nearest profile plus the front portrait. Keep Cody’s left and right consistent.
+
+For adult location work, read AFTER.md and editorial.json. Follow the public references in order and check the actual photograph before using its caption. Use the neutral studio sitting for strict continuity and the separate illustrated references for childhood.

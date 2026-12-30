@@ -33,3 +33,9 @@ The new [studio viewer](angles.html) has 18 separate photorealistic adult refere
 ## When the next scene arrives
 
 A proposal begins with the [contributor](CONTRIBUTING.md). For each accepted change record the date, source, author’s agreed credit, what changed and one example of what still holds. Give an alternate interpretation its own name before changing shared details. Keep prior references available and link the entry that replaces them. Record corrections separately from changes to the story.
+
+## 1.4.0 · After the show · 30 December 2026
+
+[After the show](AFTER.md) takes the adult performer out on location. The 18 new photographs include captions, prompts, camera angles and reference links. The gallery now holds 144 standalone works and 28 studies and stills. The [18 studio photographs](STUDIO.md) and their captioned archive are unchanged.
+
+Select **After the show** in the gallery or search the [local kit](TOOLS.md) for a moment, angle or lighting cue.

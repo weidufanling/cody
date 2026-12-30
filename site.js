@@ -107,8 +107,12 @@ function choose(button){
  for(const b of filters)b.setAttribute('aria-pressed',b===filter);
  draw();
 }
-for(const b of filters)b.onclick=()=>choose(b);
-$('reset').onclick=()=>{$('search').value='';choose(filters[0]);$('search').focus()};
+for(const b of filters)b.onclick=()=>{
+ choose(b);
+ if(b===$('after'))setHash('#after');
+ else if(location.hash==='#after')setHash('#gallery');
+};
+$('reset').onclick=()=>{if(location.hash==='#after')setHash('#gallery');$('search').value='';choose(filters[0]);$('search').focus()};
 $('search').oninput=()=>draw();
 $('more').onclick=()=>{
  const first=photos.childElementCount;
@@ -128,10 +132,11 @@ function openPic(index){
  $('large').alt=p.alt;$('large').src=p.file;
  $('original').href=p.file;$('original').setAttribute('aria-label','Open full size in a new tab · '+p.title);
  $('ref').textContent=p.source;$('detail').textContent=p.line||p.alt;
- const studio=p.category==='Studio';
- $('readbook').hidden=!story&&!studio;
- $('readbook').textContent=studio?'Compare in studio':'Story & prompt';
+ const studio=p.category==='Studio',after=p.category==='After the show';
+ $('readbook').hidden=!story&&!studio&&!after;
+ $('readbook').textContent=studio?'Compare in studio':after?'Photo & prompt':'Story & prompt';
  if(story)$('readbook').href='books.html#'+p.file.replace(/\.webp$/,'');
+ else if(after)$('readbook').href='AFTER.html#'+p.file.slice(0,-5);
  else if(studio)$('readbook').href='angles.html#'+p.file.slice(6,-5);
  else $('readbook').removeAttribute('href');
  $('download').href=p.file;
@@ -144,9 +149,9 @@ function openPic(index){
 }
 viewer.onclose=()=>{
  if(viewer.open)return;
- if(location.hash.startsWith('#picture='))setHash('#gallery');
+ if(location.hash.startsWith('#picture='))setHash(filter===$('after')?'#after':'#gallery');
  if(refreshFavourites){refreshFavourites=false;refreshList(n)}
- if(fromLink&&location.hash==='#gallery')$('gallery').scrollIntoView();
+ if(fromLink&&['#after','#gallery'].includes(location.hash))$('gallery').scrollIntoView();
  fromLink=false;
 };
 viewer.onkeydown=e=>{
@@ -190,6 +195,13 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(draft());$('
 $('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([draft()],{type:'text/plain'}));a.download='Cody-scene.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
 brief();
 function pictureFromURL(){
+ if(location.hash==='#after'){
+  if(viewer.open)viewer.close();
+  $('search').value='';
+  choose($('after'));
+  $('gallery').scrollIntoView();
+  return;
+ }
  const p=location.hash.startsWith('#picture=')&&find(location.hash.slice(9));
  if(!p){
   if(viewer.open)viewer.close();
@@ -197,7 +209,7 @@ function pictureFromURL(){
  }
  if(viewer.open&&items[n]===p)return;
  $('search').value='';
- choose(filters[0]);
+ choose(p.category==='After the show'?$('after'):filters[0]);
  fromLink=true;
  openPic(items.indexOf(p));
 }

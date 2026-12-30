@@ -12,7 +12,7 @@ MAX_REQUEST = 65536
 # Requests only select an exact key. No URI is ever converted into a path.
 RESOURCES = {
     "cody://kit/" + name: name for name in (
-        "STUDIO.md",
+        "STUDIO.md", "AFTER.md", "editorial.json",
         "angles.json",
         "angle-front.webp",
         "angle-left-turn.webp",
@@ -59,7 +59,17 @@ def story_resources():
         return {}  # Broken or incomplete indexes cannot grant additional file access.
 
 
+def editorial_resources():
+    """Only expose valid editorial image names included in both public indexes."""
+    try:
+        listed = {p["file"] for p in cody.read_json("gallery.json") if p["category"] == "After the show"}
+        return {"cody://kit/" + name: name for name in cody.editorial() if name in listed}
+    except (KeyError, TypeError, ValueError, OSError):
+        return {}
+
+
 RESOURCES.update(story_resources())
+RESOURCES.update(editorial_resources())
 MIME = {"md": "text/markdown", "json": "application/json", "png": "image/png",
         "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp"}
 ANNOTATIONS = {"readOnlyHint": True, "destructiveHint": False,

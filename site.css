@@ -90,3 +90,14 @@
 @media print{.rink-story{color:#111;max-width:90%;margin:0 auto}.rink-story p.read{font-size:12pt}.rink-story img{width:73%;break-inside:avoid}.rink-story h2{break-after:avoid}#rink,body:has(.rink-story) header,body:has(.rink-story) footer{display:none}}
 
 .diptych.portrait-pair a img{object-position:50% 40%;aspect-ratio:2/3}
+
+#after{scroll-margin-top:8rem}
+.page span[id^="after-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="after-"]) + h2{margin-top:.5em}
+.page img[src^="after-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.shot-prompt{padding:.5rem 1rem;background:#11262a;border-left:2px solid var(--gold)}
+.shot-prompt summary{cursor:pointer;padding:.7rem 0;color:var(--gold)}
+.shot-prompt p{white-space:pre-wrap;user-select:all}
+.shot-prompt button{border:1px solid var(--gold);border-radius:2rem;padding:.65em 1em;color:var(--gold);min-height:44px;margin:.2rem .5rem .4rem 0}
+.shot-prompt small{color:var(--muted)}
+.page:has(span[id^="after-"]) p{overflow-wrap:anywhere}
