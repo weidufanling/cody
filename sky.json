@@ -1,0 +1,346 @@
+[
+  {
+    "id": "sky-mid",
+    "file": "sky-mid.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1024,
+    "height": 1536,
+    "title": "Forty-five",
+    "caption": "One loose hair has got into the paint. It’s going to bother him all evening.",
+    "alt": "Cody meets the camera against blue grey paper. Red paint crosses one eye. A long pale lock hangs over the other cheek.",
+    "angle": "Front, eye level",
+    "prompt": "One single breathtakingly lifelike vertical 2:3 head and shoulders studio reference photograph. The first two photos are the same fictional androgynous adult musician Cody, aged 28 in reference 1 and aged 70 in reference 2. Photograph THIS PERSON at age FORTY-FIVE, seventeen years after reference 1. Neither young nor elderly. Preserve the precise identity, bone structure, jaw, eye spacing, nose, hair length, silver discs within fine silver hoop drop earrings, and exact side-specific brush marks. Fine crows feet only, light forehead lines, faint smile lines, slight sun freckling, no deep wrinkles, no beard. Same youthful asymmetric swept silver platinum haircut streaked with ash dark roots beginning to grey, short petrol blue crop at Cody’s own left temple, shaggy long strand on the right. Reference sitting against flat muted blue grey paper seamless, soft large daylight from front right, 85mm lens, no stylisation, honest expression, proud relaxed posture, identical height and crop to first picture, top of hair in frame. This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. Absolutely straight front, nose pointing to lens, grey blue eyes meet ours evenly, trace of hidden smile. Zigzag of brushed red paint around eye on VIEWER RIGHT to nostril, separate red cheek slash on same side as blue temple. On viewer left, short mark under eye and thin red line on jaw with long pale lock. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "angle-front.webp",
+      "wheel-seventy.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "ee6d1df701b558e01f687f44342d588c27c8c7e6c25eeaa72d6284a9117f8249"
+  },
+  {
+    "id": "sky-blue",
+    "file": "sky-blue.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1024,
+    "height": 1536,
+    "title": "The turn",
+    "caption": "Start at the corner of the nose. Follow the red back round the bend at the rink.",
+    "alt": "Cody faces left. The dark blue crop runs behind the zigzag of paint and down to the ear.",
+    "angle": "Left profile, eye level",
+    "prompt": "One single breathtakingly lifelike vertical 2:3 head and shoulders studio reference photograph. The first two photos are the same fictional androgynous adult musician Cody, aged 28 in reference 1 and aged 70 in reference 2. Photograph THIS PERSON at age FORTY-FIVE, seventeen years after reference 1. Neither young nor elderly. Preserve the precise identity, bone structure, jaw, eye spacing, nose, hair length, silver discs within fine silver hoop drop earrings, and exact side-specific brush marks. Fine crows feet only, light forehead lines, faint smile lines, slight sun freckling, no deep wrinkles, no beard. Same youthful asymmetric swept silver platinum haircut streaked with ash dark roots beginning to grey, short petrol blue crop at Cody’s own left temple, shaggy long strand on the right. Reference sitting against flat muted blue grey paper seamless, soft large daylight from front right, 85mm lens, no stylisation, honest expression, proud relaxed posture, identical height and crop to first picture, top of hair in frame. This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. True ninety degree LEFT profile pointing exactly to frame LEFT. Only the near eye visible. Red zigzag around visible eye from brow to nose and long separate bold cheek stripe. Short cropped petrol blue hair between eye and ear. Reference 3 for additional front identity only. Look straight ahead, mouth closed. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "angle-left.webp",
+      "wheel-near.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "f568ba6180c3ca068f8e3c90d636771f9be27f6db66385b42ab361d8990f6338"
+  },
+  {
+    "id": "sky-lock",
+    "file": "sky-lock.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1024,
+    "height": 1536,
+    "title": "The loose end",
+    "caption": "Every time he gets his hair cut there’s a small negotiation about the length of that bit.",
+    "alt": "Facing right, Cody has a wisp of pale hair below the jaw. A short brush mark sits high on this cheek.",
+    "angle": "Right profile, eye level",
+    "prompt": "One single breathtakingly lifelike vertical 2:3 head and shoulders studio reference photograph. The first two photos are the same fictional androgynous adult musician Cody, aged 28 in reference 1 and aged 70 in reference 2. Photograph THIS PERSON at age FORTY-FIVE, seventeen years after reference 1. Neither young nor elderly. Preserve the precise identity, bone structure, jaw, eye spacing, nose, hair length, silver discs within fine silver hoop drop earrings, and exact side-specific brush marks. Fine crows feet only, light forehead lines, faint smile lines, slight sun freckling, no deep wrinkles, no beard. Same youthful asymmetric swept silver platinum haircut streaked with ash dark roots beginning to grey, short petrol blue crop at Cody’s own left temple, shaggy long strand on the right. Reference sitting against flat muted blue grey paper seamless, soft large daylight from front right, 85mm lens, no stylisation, honest expression, proud relaxed posture, identical height and crop to first picture, top of hair in frame. This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. True ninety degree RIGHT profile pointing exactly to frame RIGHT. Only the near eye visible. A single short red brushstroke under the eye and fainter streak tracing the right jawline. Long loose platinum lock drapes down beside the right earring. Other eye, zigzag and blue hair are totally hidden on the far side. Reference 3 for additional identity only. Look straight ahead, mouth closed. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "angle-right.webp",
+      "wheel-far.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "f973086ef9b10d09a049d9720bbb368aeb6b226337d242d872bc9682ca136e3b"
+  },
+  {
+    "id": "sky-neck",
+    "file": "sky-neck.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1024,
+    "height": 1536,
+    "title": "Going grey",
+    "caption": "Claudia found his first grey hair at twenty-six. They’d had to go looking for it.",
+    "alt": "The platinum layers thin at the nape above a rust coloured wool collar. The blue is on our left, the long strand on our right.",
+    "angle": "Rear, eye level",
+    "prompt": "One single breathtakingly lifelike vertical 2:3 head and shoulders studio reference photograph. The first two photos are the same fictional androgynous adult musician Cody, aged 28 in reference 1 and aged 70 in reference 2. Photograph THIS PERSON at age FORTY-FIVE, seventeen years after reference 1. Neither young nor elderly. Preserve the precise identity, bone structure, jaw, eye spacing, nose, hair length, silver discs within fine silver hoop drop earrings, and exact side-specific brush marks. Fine crows feet only, light forehead lines, faint smile lines, slight sun freckling, no deep wrinkles, no beard. Same youthful asymmetric swept silver platinum haircut streaked with ash dark roots beginning to grey, short petrol blue crop at Cody’s own left temple, shaggy long strand on the right. Reference sitting against flat muted blue grey paper seamless, soft large daylight from front right, 85mm lens, no stylisation, honest expression, proud relaxed posture, identical height and crop to first picture, top of hair in frame. This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. Exact rear view of the back of the skull with complete head, nape, ears, earrings and shoulders. No face or red paint visible. From behind the blue temple is slightly visible on the viewer's LEFT, a single distinctive longer platinum lock on viewer's RIGHT as in both samples. Neck and nape of a forty-five year old, no deep wrinkles. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "angle-rear.webp",
+      "wheel-nape.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "b31ad5c6fad290e6989fc0ec703fdf3d24caf3e99b118594934dafa582d4d5db"
+  },
+  {
+    "id": "sky-signal",
+    "file": "sky-signal.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1536,
+    "height": 1024,
+    "title": "Happy birthday",
+    "caption": "He’s spent a month looking forward to the look on her face. He misses it.",
+    "alt": "Cody searches the strip of sky between the iron ribs of the dome. Claudia watches him out of the corner of her eye.",
+    "angle": "Low angle, two faces",
+    "prompt": "One single breathtakingly lifelike horizontal 3:2 editorial location photograph. The androgynous Australian musician Cody, now 45 years old, is the very SAME person from the first reference. Keep the exact identity, age, hair, bone structure, delicate lines about the eyes and silver disc earrings hanging within hoops. Keep the exact sides of the red paint, hand painted zigzag around their LEFT eye to nostril with separate cheek slash on same side as cropped blue temple. One short stroke under their RIGHT eye and faint sweep on jaw below the longer platinum lock.  This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. References 2 and 3 are for Claudia only, the African American woman at the left of each reference, photographed aged 28 then 70. Ignore props and clothes. Photograph that exact Claudia at 45, the same age as Cody, still dark brown high piled loc bun, just a few silver hairs showing at temples, distinctive round wire gold glasses, expressive face, a teal blue diamond quilted bodywarmer over a pale butter yellow cotton work shirt. They are good friends since childhood, here as fully grown adults, the only two in frame. Waist-up cinematic still taken very low looking upwards, just inside an old hilltop observatory at dusk. Cool open twilight sky in a strip overhead between the silhouette of two vast iron curved ribs, softly blurred, defocused hint of telescope hardware lower edge. Cody at frame right in close three quarters to camera gazing intently up with eyes lifted searching for a star, mouth a little open. Claudia a little lower at frame left, sharp, secretly looking sideways at Cody while trying desperately to suppress a knowing smile. A single passing warm light from stairwell catches their faces below the cool blue sky. Natural grain of fast 35mm film, detailed faces, wonderful shadow, joyful conspiracy, no light sources in the shot. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "sky-mid.webp",
+      "bird-company.webp",
+      "wheel-duet.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "7bf3757536ddec67d6d493942a5ccc643797031ab60b7709647d87c050906cbe"
+  },
+  {
+    "id": "sky-tea",
+    "file": "sky-tea.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1536,
+    "height": 1024,
+    "title": "A question of distance",
+    "caption": "She has been told to try to look surprised. She is doing her best.",
+    "alt": "Across the tea room table Claudia cups a mug and Cody sits very straight. The dome is visible through the window between them.",
+    "angle": "Full length seated, left profile",
+    "prompt": "One single breathtakingly lifelike horizontal 3:2 editorial location photograph. The androgynous Australian musician Cody, now 45 years old, is the very SAME person from the first reference. Keep the exact identity, age, hair, bone structure, delicate lines about the eyes and silver disc earrings hanging within hoops. Keep the exact sides of the red paint, hand painted zigzag around their LEFT eye to nostril with separate cheek slash on same side as cropped blue temple. One short stroke under their RIGHT eye and faint sweep on jaw below the longer platinum lock.  This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. Claudia is exactly the Black woman at the left in the second reference. The same high loc bun touched with silver, round gold glasses, teal blue quilted vest and pale butter yellow cotton shirt. Both friends are 45 here, alone together in an Australian observatory high in the bush after dusk. Cody in indigo jeans and worn brown work boots, Claudia in black jeans and sneakers. No extra faces or people. View from a dark hall into the slightly run down staff tea room, with a 40mm film lens. A cinematic medium wide shot in two perfect oppositional profiles separated by a small wooden kitchen table. On the right Cody in exact left profile looking left as in the first reference, seated bolt upright, hands in lap, one skeptical eyebrow lifted, refuses to believe a word. Claudia at frame left leans from the waist towards him, eyes fixed on Cody, smiling with lips parted mid-conversation, sits with her elbows on table and hands wrapped around one white enamel cup. A second white enamel cup, a dented stainless steel thermos and a few round biscuits on the table. Old green walls, a little window looking out at midnight blue and diffuse cold white light from a fluorescent above. Light playing in the steam above their cups. Strong graphic symmetry, animated argument caught unawares. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "sky-blue.webp",
+      "sky-signal.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "3c339dadbfd7150191ae9e603d953e0643a69462b7c85d9dbe4bcfe3756beb1f"
+  },
+  {
+    "id": "sky-field",
+    "file": "sky-field.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1536,
+    "height": 1024,
+    "title": "Two on a bench",
+    "caption": "You can see it from the car park at the rink if you stand on the yellow bump.",
+    "alt": "Claudia and Cody sit with their backs to us between two white gums. A single light hangs above the dark ridge.",
+    "angle": "Rear, wide",
+    "prompt": "One single breathtakingly lifelike horizontal 3:2 editorial location photograph. The androgynous Australian musician Cody, now 45 years old, is the very SAME person from the first reference. Keep the exact identity, age, hair, bone structure, delicate lines about the eyes and silver disc earrings hanging within hoops. Keep the exact sides of the red paint, hand painted zigzag around their LEFT eye to nostril with separate cheek slash on same side as cropped blue temple. One short stroke under their RIGHT eye and faint sweep on jaw below the longer platinum lock.  This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. Claudia is exactly the Black woman at the left in the second reference. The same high loc bun touched with silver, round gold glasses, teal blue quilted vest and pale butter yellow cotton shirt. Both friends are 45 here, alone together in an Australian observatory high in the bush after dusk. Cody in indigo jeans and worn brown work boots, Claudia in black jeans and sneakers. No extra faces or people. View from the back, both sitting shoulder to shoulder at the very bottom of the frame on a weathered wooden bench in the bare grass in the foreground. The photograph is ALL about the landscape, sweeping and wide with frame within frame, pale gum tree trunks like wings. Medium long shot looking directly over both their woolly backs, mid back up. On right of frame Cody from directly behind as in reference one, to the left Claudia back view. No faces. No arms or hands in sight. Hushed vista of vast low dark wooded hills in Western Australia in the last light. Above distant almost black ridge under the indigo sky hangs a single tiny pinprick of warm white light, near centre, like a first evening star. Faint peach band of twilight. No buildings, no streetlights, no moon, no astronomical effects. Subtle moonlit colour in the clothes and hair, utterly real, natural grain, cool late blue hour exposure. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "sky-neck.webp",
+      "sky-signal.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "a57caefef9bc0338806905761eafc15bd636d71b4457da13602c4f49a5059fdc"
+  },
+  {
+    "id": "sky-fit",
+    "file": "sky-fit.webp",
+    "age": 45,
+    "group": "The sitting",
+    "width": 1536,
+    "height": 1024,
+    "title": "Next Saturday",
+    "caption": "Claudia does a very good impression of a man trying to get a queen size mattress through a flyscreen door.",
+    "alt": "Cody doubles over laughing in the doorway. Claudia grins at him under a warm porch light.",
+    "angle": "Right three-quarter, head down",
+    "prompt": "One single breathtakingly lifelike horizontal 3:2 editorial location photograph. The androgynous Australian musician Cody, now 45 years old, is the very SAME person from the first reference. Keep the exact identity, age, hair, bone structure, delicate lines about the eyes and silver disc earrings hanging within hoops. Keep the exact sides of the red paint, hand painted zigzag around their LEFT eye to nostril with separate cheek slash on same side as cropped blue temple. One short stroke under their RIGHT eye and faint sweep on jaw below the longer platinum lock.  This year Cody wears a deep burnt orange rust rib-knit wool fisherman's crewneck pullover with narrow ribbed neck and raglan sleeves, NO coat or hoodie. Claudia is exactly the Black woman at the left in the second reference. The same high loc bun touched with silver, round gold glasses, teal blue quilted vest and pale butter yellow cotton shirt. Both friends are 45 here, alone together in an Australian observatory high in the bush after dusk. Cody in indigo jeans and worn brown work boots, Claudia in black jeans and sneakers. No extra faces or people. Close 50mm stolen candid in the sheltered doorway OUTSIDE at night, two faces at two different heights. Focus on Cody in right three-quarter view to the left foreground, face turned towards the right edge, white long lock hanging down over the visible cheek with the short red brushstroke, fine red jaw sweep. Cody doubled up in explosive laughter, eyes squeezed tightly shut nose wrinkled and wide open mouth laughing, head bowed trying to recover. Further behind to camera right Claudia beams at her friend, face turned slightly to us, a broad smile, her shoulders silhouetted against the old whitewashed building. Keep their two heads separate, just a bit of breathing space. Hands outside frame. Old incandescent porch light just above and out of shot, funny unflattering yet beautiful, ink black night beyond. Warm flyaway highlights and tactile grain. Photographic natural skin and hair texture, actual yarn detail, no glossy retouch or smoothing, do not mirror. No text, border, graphic art, watermark, collage or layout. Full resolution, fill the whole frame.",
+    "refs": [
+      "sky-lock.webp",
+      "sky-signal.webp",
+      "sky-mid.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "6e81bb523344e7df243fcd5c97411195a219571ddf6619d452d112a3eadd4b07"
+  },
+  {
+    "id": "sky-rustcircle",
+    "file": "sky-rustcircle.webp",
+    "age": 45,
+    "group": "The grounds",
+    "width": 1536,
+    "height": 1024,
+    "title": "The spare chair",
+    "caption": "Of all the chairs in the shed, Claudia likes the one with the squeak.",
+    "alt": "Through a round steel opening Cody carries a folded wooden chair across the red gravel towards the camera.",
+    "angle": "Front, walking full length",
+    "prompt": "One original, photorealistic, high resolution colour editorial photograph. The one subject is the same androgynous adult musician Cody aged 45 as in the supplied studio reference. Reference 1 fixes the viewing angle, the exact face and bone structure where visible, asymmetric short tousled platinum hair with darker roots, silver disc earrings hanging inside thin silver hoops, and the deep rust orange ribbed fisherman's wool pullover with raglan sleeves. Keep Cody 45 with fine lines, freckles, no beard, no smoothing. Slim athletic build, faded indigo straight leg jeans and worn brown lace-up work boots. Outdoors, small old community observatory in the West Australian hills. Reference 2 is another angle for identity only. Straight frontal view, short petrol blue crop and heavy red lightning brush zigzag around eye to nostril with separate slash on cheek at viewer RIGHT. At viewer LEFT just the short red stroke beneath the eye, faint line on the jaw and a long white lock. Horizontal 3:2 environmental wide shot with a striking circular foreground frame. The camera looks OUT through the open mouth of a large dismounted metal air vent in the shade. The blurred curved rim cuts across the corners of the photograph catching a glint on its battered edge, framing an entire full length Cody from hair to boots in crisp focus at the centre of the sunlit yard beyond. In mid stride coming towards the camera, Cody carries a single plain folded wooden slatted folding chair vertically in one hand by the side, the folded chair clear of the ground. The other arm swings naturally. Eyes narrowed against the sun. Late afternoon, raking sun from the right paints shafts of silver through rough gum trunks, a glimpse of an old white tin dome above the trees on one side, red gravel and curled leaves underfoot. 40 mm lens, camera at chest height. Cody’s full figure fills about two thirds of frame height. Naturalistic unposed documentary photograph with tactile wool, fine grain, honest colour, exquisite light and shadows. Keep every visible side-specific detail. No mirroring, extra subjects, logos, labels, letters, words, borders, watermark or collage.",
+    "refs": [
+      "sky-mid.webp",
+      "sky-blue.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation. Circular framing suggested by private FLUX.2 klein 4B study 07 on Kaggle.",
+    "sha256": "e02c85377506dae509995c953719268abbd7533470b47028c87c02732168a1c4"
+  },
+  {
+    "id": "sky-leaffall",
+    "file": "sky-leaffall.webp",
+    "age": 45,
+    "group": "The grounds",
+    "width": 1536,
+    "height": 1024,
+    "title": "The understudy",
+    "caption": "One dry leaf can do a very good impression of a rat in the ceiling. Claudia would like to hear neither.",
+    "alt": "Seen from behind, Cody reaches up with a tan work glove to clear a clump of brown leaves from a shallow gutter.",
+    "angle": "Rear, shoulder-height view",
+    "prompt": "One original, photorealistic, high resolution colour editorial photograph. The one subject is the same androgynous adult musician Cody aged 45 as in the supplied studio reference. Reference 1 fixes the viewing angle, the exact face and bone structure where visible, asymmetric short tousled platinum hair with darker roots, silver disc earrings hanging inside thin silver hoops, and the deep rust orange ribbed fisherman's wool pullover with raglan sleeves. Keep Cody 45 with fine lines, freckles, no beard, no smoothing. Slim athletic build, faded indigo straight leg jeans and worn brown lace-up work boots. Outdoors, small old community observatory in the West Australian hills. Rear view only, back of head exactly as in reference. A glimpse of blue above the ear at viewer left, longer white lock on viewer right, both drop earrings. No face visible. Horizontal 3:2 cinematic photograph looking square at the back of Cody at work outside the little weatherboard annexe near a white observatory dome. A close rear view from mid back up to a little above the low roofline, cropped well above the waist. Cody stands on a secure kitchen step OUTSIDE THE FRAME, facing straight toward the eaves, lifting a fistful of brittle curled brown eucalyptus leaves from an old galvanised rain gutter with the right hand in a tan leather gardening glove at head height. Cody's left arm and shoulders remain low. The raised right elbow in the rust pullover is bent. A single leaf is caught in midair, slipping from the glove. Chipped pale blue boards behind. Crisp low amber light from the right throws a large sharply contoured shadow of Cody’s head with dangling earrings on the wall at left. Rich blue sky, soft focus gum trees and the edge of the white observatory dome just visible above a corrugated iron roof. Late afternoon, 60mm lens at shoulder height. Let the ladder, waist and left hand remain entirely below the frame. Naturalistic unposed documentary photograph with tactile wool, fine grain, honest colour, exquisite light and shadows. Keep every visible side-specific detail. No mirroring, extra subjects, logos, labels, letters, words, borders, watermark or collage.",
+    "refs": [
+      "sky-neck.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "ec5c9d915576356b2796d58d11b247774778d3976f9e2ce4038b35242ca01213"
+  },
+  {
+    "id": "sky-spirit",
+    "file": "sky-spirit.webp",
+    "age": 45,
+    "group": "The grounds",
+    "width": 1536,
+    "height": 1024,
+    "title": "Half a bubble",
+    "caption": "Claudia says the sky used to be a bit further left. Best check the chair first.",
+    "alt": "In profile Cody squats on the gravel facing a wooden folding chair. A small yellow spirit level rests on its seat.",
+    "angle": "Right profile, full length in a squat",
+    "prompt": "One original, photorealistic, high resolution colour editorial photograph. The one subject is the same androgynous adult musician Cody aged 45 as in the supplied studio reference. Reference 1 fixes the viewing angle, the exact face and bone structure where visible, asymmetric short tousled platinum hair with darker roots, silver disc earrings hanging inside thin silver hoops, and the deep rust orange ribbed fisherman's wool pullover with raglan sleeves. Keep Cody 45 with fine lines, freckles, no beard, no smoothing. Slim athletic build, faded indigo straight leg jeans and worn brown lace-up work boots. Outdoors, small old community observatory in the West Australian hills. Reference 2 is another angle for identity only. Exact RIGHT profile nose to frame RIGHT, long pale lock by cheek. Short red paint stroke beneath eye and faint line along jaw only, no lightning or blue visible on this side. Horizontal 3:2. Playfully obsessive photograph at 60 cm above a reddish gravel yard, looking across the horizontal seat of a plain open timber folding chair. At frame left Cody has crouched all the way down in a deep squat with one knee up and both elbows resting on bent knees. Wide enough to see the entire crouched figure down to the dusty boots. Chin pushed out, face almost at seat height in strict right profile, one eye squinting across at the bubble of a tiny yellow carpenter’s spirit level lying flat on the seat on the right. Hands clasped loosely at the knee. A fall of silvery hair. View the chair in side elevation, backrest on the far right. Out-of-focus pale curved observatory wall, bush and spindly gum trees behind in late golden light. A shadow creeps up the wall. 50 mm prime, perfectly level horizon, no camera tilt. Naturalistic unposed documentary photograph with tactile wool, fine grain, honest colour, exquisite light and shadows. Keep every visible side-specific detail. No mirroring, extra subjects, logos, labels, letters, words, borders, watermark or collage.",
+    "refs": [
+      "sky-lock.webp",
+      "sky-mid.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "bb0d795bd7b05b65921afc334b3619d3b58f786ae513688b035a835494baca9f"
+  },
+  {
+    "id": "sky-buried",
+    "file": "sky-buried.webp",
+    "age": 45,
+    "group": "The grounds",
+    "width": 1024,
+    "height": 1536,
+    "title": "One for luck",
+    "caption": "Claudia asked for a rug. Cody brought the cupboard.",
+    "alt": "Cody laughs with eyes shut, chin balanced on a stack of dark green blankets.",
+    "angle": "Left profile, laughing",
+    "prompt": "One original, photorealistic, high resolution colour editorial photograph. The one subject is the same androgynous adult musician Cody aged 45 as in the supplied studio reference. Reference 1 fixes the viewing angle, the exact face and bone structure where visible, asymmetric short tousled platinum hair with darker roots, silver disc earrings hanging inside thin silver hoops, and the deep rust orange ribbed fisherman's wool pullover with raglan sleeves. Keep Cody 45 with fine lines, freckles, no beard, no smoothing. Slim athletic build, faded indigo straight leg jeans and worn brown lace-up work boots. Outdoors, small old community observatory in the West Australian hills. Reference 2 is another angle for identity only. Exact LEFT profile nose to frame LEFT. Visible petrol blue temple, painted red zigzag around the eye to the nostril, thick separate red cheek slash, as in first reference. Vertical 2:3 candid close portrait cropped across the chest. On the verge of helpless laughter, eyes just squeezed shut and mouth open in a delighted real laugh. The bottom edge of a bulky stack of folded old forest green picnic blankets with thick cream selvedges escapes the frame. Cody hugs this absurdly tall wobbling pile to the chest with arms below the frame. Cody’s chin is JUST touching the topmost green blanket. A curled brown gum leaf clings to the wool. Wrinkle of laughter precisely at corner of eye. Cleanly separated profile outlined against pale sky, translucent stands of narrow drooping eucalyptus leaves. The last light of the setting sun passes through a fringe of stray platinum hairs. 90mm lens, finely detailed sparkling naturalistic photography and creamy background bokeh. No hands in this tight crop. Naturalistic unposed documentary photograph with tactile wool, fine grain, honest colour, exquisite light and shadows. Keep every visible side-specific detail. No mirroring, extra subjects, logos, labels, letters, words, borders, watermark or collage.",
+    "refs": [
+      "sky-blue.webp",
+      "sky-mid.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "d30f43dd51dab17584e5e36ca8eb0ca633d9946bdc85448be6898caf5209b555"
+  },
+  {
+    "id": "sky-teatest",
+    "file": "sky-teatest.webp",
+    "age": 45,
+    "group": "The grounds",
+    "width": 1024,
+    "height": 1536,
+    "title": "Which one?",
+    "caption": "One tea has three sugars. The other is about to be a dreadful surprise.",
+    "alt": "Outside at dusk, Cody looks down at two white enamel mugs held just below the face.",
+    "angle": "Front, gaze lowered",
+    "prompt": "One original, photorealistic, high resolution colour editorial photograph. The one subject is the same androgynous adult musician Cody aged 45 as in the supplied studio reference. Reference 1 fixes the viewing angle, the exact face and bone structure where visible, asymmetric short tousled platinum hair with darker roots, silver disc earrings hanging inside thin silver hoops, and the deep rust orange ribbed fisherman's wool pullover with raglan sleeves. Keep Cody 45 with fine lines, freckles, no beard, no smoothing. Slim athletic build, faded indigo straight leg jeans and worn brown lace-up work boots. Outdoors, small old community observatory in the West Australian hills. Reference 2 is another angle for identity only. Straight frontal view, short petrol blue crop and heavy red lightning brush zigzag around eye to nostril with separate slash on cheek at viewer RIGHT. At viewer LEFT just the short red stroke beneath the eye, faint line on the jaw and a long white lock. Vertical 2:3 half-length waist-up photograph from just above eye height, looking down a little. In the yard in the very last daylight before dark, on a cool evening, just outside an open kitchen door. Cody is holding a white enamel camping mug with a navy rim by its handle in each hand, two mugs side by side at mid chest height, lifting one subtly closer to the nose to distinguish them by smell. Both eyes looking down between the cups. Wry worried mouth with lips pursed, unposed. Keep the face unobstructed. A wisp of steam rises. Soft warm light spills from the kitchen on one side of the face against the cool violet daylight of the gum trees and distant layers of blue hills on the other side. A long thread of pale peach sunset along the far horizon. Detailed practical hands, simple clean background and muted light, intimate 58mm photograph. Naturalistic unposed documentary photograph with tactile wool, fine grain, honest colour, exquisite light and shadows. Keep every visible side-specific detail. No mirroring, extra subjects, logos, labels, letters, words, borders, watermark or collage.",
+    "refs": [
+      "sky-mid.webp",
+      "sky-lock.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "ed950861cd9911a64dc7fa8ca00f8c9eb8a0d7608a057fb087f3cce7bc0edc5b"
+  },
+  {
+    "id": "sky-bearing",
+    "file": "sky-bearing.webp",
+    "age": 45,
+    "group": "Night shift",
+    "width": 1536,
+    "height": 1024,
+    "title": "Half a turn",
+    "caption": "Half a turn of the wheel and Saturn’s got its hat on.",
+    "alt": "The black rubber rim of an eyepiece meets Cody’s left brow in the dark.",
+    "angle": "Left profile, tight at the eyepiece",
+    "prompt": "Single original high-resolution photorealistic colour photograph at a modest old community observatory in the hills east of Perth, Western Australia. Night. The only person is fictional adult Cody, aged 45. Use the reference photographs as strict identity, age, hair, face paint, silver disc-in-circle drop earrings and rust orange ribbed fisherman’s jumper wardrobe controls. Same facial bone structure, fine lines, realistic age and slight build. Horizontal 3:2. At eye height with a 90mm portrait lens, close side view of the single beautiful instant Cody first looks into the telescope. EXACT left profile, nose pointing to frame left, body on frame right leaning in from the right. The worn black rubber eyecup of a small telescope eyepiece just meets the brow above the open near eye. The optical axis of the narrow black eyepiece points directly at the pupil, allowing clearance for the nose below. Show the rear section of an old ivory-painted telescope entering from frame left, a toothed metal focus wheel and machined silver barrel in shadow. Only the relevant small section, no whole instrument. Cody’s attention is absolute. Preserve the blue cropped temple, rough broken red paint from brow across near eye to nostril, separate diagonal red slash along lower cheek. Strong cool silvery light from the open dome grazes hair and ear. A small red work light well out of focus behind the telescope throws just a little red reflected light across the nose. Quiet deep inky navy background. No hands in this frame. Unposed, beautifully observed available-light documentary photography. Deep shadows, true optical depth, detailed textures in the light and fine photographic grain, natural colour response. No one else. No text, logos, glow effects, montage or border.",
+    "refs": [
+      "sky-blue.webp",
+      "sky-mid.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "5c7dff934558d0d31cd68bd73d762580185c94eeb8964e8d2181261670b066af"
+  },
+  {
+    "id": "sky-grub",
+    "file": "sky-grub.webp",
+    "age": 45,
+    "group": "Night shift",
+    "width": 1536,
+    "height": 1024,
+    "title": "The smaller object",
+    "caption": "We found Saturn in about a minute. We’ve been looking for this screw since half past eight.",
+    "alt": "At floor level, Cody squints into the gap beneath a workbench. A tiny screw glints in a stripe of torchlight.",
+    "angle": "Face at floor level, sideways",
+    "prompt": "Single original high-resolution photorealistic colour photograph at a modest old community observatory in the hills east of Perth, Western Australia. Night. The only person is fictional adult Cody, aged 45. Use the reference photographs as strict identity, age, hair, face paint, silver disc-in-circle drop earrings and rust orange ribbed fisherman’s jumper wardrobe controls. Same facial bone structure, fine lines, realistic age and slight build. Horizontal 3:2 photograph. Put the camera right down on the scuffed concrete floor UNDER the observatory workbench looking out through the shallow gap below its bottom shelf. A dark out-of-focus plank occludes the upper quarter of the image. At the other side of the gap Cody is lying on his side on the floor, head also entirely sideways, left cheek and short blue temple resting on the floor, crown to frame RIGHT and chin pointing LEFT, eyes nearly vertically stacked. Cody’s very human, slightly cross expression, one eye squinting, the other peering intently into the gap just past the lens. One tiny dropped silver screw with round head and threaded shaft lies on its side on the gritty concrete a few inches in front of the face, catching a thin stripe of warm light skimming the ground, the small object of a big search. Keep the side of the face with a white long lock and simple short red mark under eye uppermost. The opposite side down against the ground has the rough broad broken red paint going across the eye to the nostril and a separate slash over the jaw. Gravity in earring and flyaway hair. A shoulder in the orange jumper in the distance, no hands, no other tools. Dust motes, dim workshop in deep shadow beyond, close intimate warm illumination from a torch lying off camera. 45mm lens. Unposed, beautifully observed available-light documentary photography. Deep shadows, true optical depth, detailed textures in the light and fine photographic grain, natural colour response. No one else. No text, logos, glow effects, montage or border.",
+    "refs": [
+      "sky-mid.webp",
+      "sky-lock.webp"
+    ],
+    "origin": "OpenAI image generation. The floor-level framing through a gap comes from private FLUX.2 klein camera study 03 on Kaggle. Only the age-45 plates were used as image references.",
+    "sha256": "8fc843ef3b859ccff63f7d1f85cfb956b5d0d819b4421aca78c9d41c9e80546b"
+  },
+  {
+    "id": "sky-pull",
+    "file": "sky-pull.webp",
+    "age": 45,
+    "group": "Night shift",
+    "width": 1024,
+    "height": 1536,
+    "title": "Opening up",
+    "caption": "The caretaker said the roof was automatic. It is, if you’ve got a caretaker.",
+    "alt": "Seen from behind with one heel raised, Cody hauls on a white rope under a narrow opening in the dome.",
+    "angle": "Full length, rear view from below",
+    "prompt": "Single original high-resolution photorealistic colour photograph at a modest old community observatory in the hills east of Perth, Western Australia. Night. The only person is fictional adult Cody, aged 45. Use the reference photographs as strict identity, age, hair, face paint, silver disc-in-circle drop earrings and rust orange ribbed fisherman’s jumper wardrobe controls. Same facial bone structure, fine lines, realistic age and slight build. Vertical 2:3 wide environmental portrait. A dramatic floor-level 24mm photograph looking up the concave internal wall of a small vintage astronomical observatory dome, its dusty curved pale metal ribs and old mechanical pulley, with a long narrow dark slit of velvety navy sky overhead and a few faint stars showing through. At centre bottom, large enough to read clearly, Cody seen strictly from directly behind, face completely hidden, full figure head to boots, looking up to judge progress opening the shutter. Cody is hauling down on a single length of thick white rope that comes straight down from the pulley high overhead. Both hands in old tan leather work gloves gripping the same taut rope in front and slightly to the figure’s right, right arm extending upward and left arm bent. Weight low and pulling back, feet firmly braced apart and one heel light, rear view of faded indigo straight leg jeans and scuffed brown leather lace-up work boots on the timber boards. Precise reference rear haircut, blue at frame left above ear, loose longer platinum lock on frame right, two silver disc earrings. The cool thin overhead streak of light picks out the edge of the rope and white hair, a dim red lamp at floor height rakes up the rusty sweater and wall. No face. No ladder. Unposed, beautifully observed available-light documentary photography. Deep shadows, true optical depth, detailed textures in the light and fine photographic grain, natural colour response. No one else. No text, logos, glow effects, montage or border.",
+    "refs": [
+      "sky-neck.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "7faa70b07e4ac0ad48a4a630a0d559ad77909c525c15a56764527011566356a0"
+  },
+  {
+    "id": "sky-atlas",
+    "file": "sky-atlas.webp",
+    "age": 45,
+    "group": "Night shift",
+    "width": 1536,
+    "height": 1024,
+    "title": "The bright one",
+    "caption": "Claudia’s directions start with “the bright one” and get a bit vague after that.",
+    "alt": "Cody bends over a star atlas under a red reading lamp, placing one finger on a dot.",
+    "angle": "Right profile from above, seated",
+    "prompt": "Single original high-resolution photorealistic colour photograph at a modest old community observatory in the hills east of Perth, Western Australia. Night. The only person is fictional adult Cody, aged 45. Use the reference photographs as strict identity, age, hair, face paint, silver disc-in-circle drop earrings and rust orange ribbed fisherman’s jumper wardrobe controls. Same facial bone structure, fine lines, realistic age and slight build. Horizontal 3:2. High oblique overhead photograph from high up behind the right shoulder and to the side, looking steeply down on Cody, hunched on a round stool late at night over a big battered open clothbound atlas of the stars on a worn dark timber desk in the observatory map room. Cody’s right profile is clearly visible from above, on the left of the frame looking down and to frame right. Long loose white lock, one short russet brushstroke under the eye and a faint streak along jaw, no blue on this side. The spread occupies much of the right half of the photograph, a rich expanse of ivory paper densely printed with delicate tiny black dots of different sizes and faint cartographic grid arcs, no readable type. His bare right index fingertip rests precisely on one little dot, other fingers loose and naturally curved, cuff of sweater under wrist. The other arm tucked in lap in faded indigo denim. Brilliant pool of deep ruby-red practical light on the paper, cast by a single red-filtered anglepoise reading lamp near a corner. Cooler ambient night shadows on hair and floorboards. Eye and fingertip tell the story. 38mm editorial photograph, off axis with strong diagonals, staged perfection is to be avoided. Unposed, beautifully observed available-light documentary photography. Deep shadows, true optical depth, detailed textures in the light and fine photographic grain, natural colour response. No one else. No text, logos, glow effects, montage or border.",
+    "refs": [
+      "sky-lock.webp",
+      "sky-mid.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "574d63ea4de08956dcfdeeec1295ce33ef0fdda41ee566095d987827f67b2e8b"
+  },
+  {
+    "id": "sky-visitor",
+    "file": "sky-visitor.webp",
+    "age": 45,
+    "group": "Night shift",
+    "width": 1254,
+    "height": 1254,
+    "title": "Local member",
+    "caption": "One member of the astronomy club comes exclusively for the light bulb.",
+    "alt": "A brown moth has landed on the shoulder of Cody’s orange jumper. Cody glances down to see the visitor.",
+    "angle": "Frontal, chest up from outside the doorway",
+    "prompt": "Single original high-resolution photorealistic colour photograph at a modest old community observatory in the hills east of Perth, Western Australia. Night. The only person is fictional adult Cody, aged 45. Use the reference photographs as strict identity, age, hair, face paint, silver disc-in-circle drop earrings and rust orange ribbed fisherman’s jumper wardrobe controls. Same facial bone structure, fine lines, realistic age and slight build. Square 1:1 environmental portrait through the opening of a weathered timber side door on the outside of the small observatory workshop. Spontaneous, funny moment. Cody has just gone still and is looking DOWN in delighted surprise at a single large, exquisitely real tawny brown native moth perched on the wool of the upper sweater on Cody’s right shoulder (frame LEFT). The little moth sits three centimetres from the neckline with folded mottled triangular wings, no bigger than a thumb, scale exact. Head very slightly bowed, eyes cutting down and left in the picture, restrained delighted crooked grin, laughing eyes. Nearly frontal view, chest up, naturally relaxed shoulders. As in reference 1 a short red sweep under eye and white lock at frame left, angular broad dry red stroke across eye to nostril, separate cheek slash and short blue temple at frame right. A pale amber porch bulb rakes across the moth and the amused face, behind a cool dark workshop, weathered grey doorjamb in foreground. No hands in shot. 65mm, keep both face and moth detailed, no magic, no fantasy, no stylisation. Unposed, beautifully observed available-light documentary photography. Deep shadows, true optical depth, detailed textures in the light and fine photographic grain, natural colour response. No one else. No text, logos, glow effects, montage or border.",
+    "refs": [
+      "sky-mid.webp",
+      "sky-blue.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "289aa94ef08b0890372822f39b0c6d66512b9e1d647831f8df1ee4269a241da7"
+  }
+]

@@ -20,3 +20,5 @@ For adult location work, read AFTER.md and editorial.json. Follow the public ref
 For Cody at seventy, open FREEWHEEL.md and freewheel.json. Use wheel-seventy.webp as the age reference. Use the matching studio view for the direction of the hair and paint.
 
 For Cody in motion at twenty-eight, open BIRD.md and bird.json. Use the nearest adult studio angle and match the clothes to the scene.
+
+For Cody at forty-five, open SKY.md and sky.json. Start with the nearest angle from this sitting. The records name the earlier portraits used to carry facial proportions across ages.

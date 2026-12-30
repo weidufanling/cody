@@ -47,3 +47,7 @@ Select **After the show** in the gallery or search the [local kit](TOOLS.md) for
 ## 1.6.0 · Bird fare · 30 December 2026
 
 [The back end of a swan](BIRD.md) follows Cody and Claudia at twenty-eight. The new [captioned pack](Cody-Bird.zip) includes 19 photographs with prompts and ordered references in [the index](bird.json). The gallery now holds 181 standalone pictures, four studies and 24 film stills.
+
+## 1.7.0 · Fixed point · 30 December 2026
+
+[The thing about wishing](SKY.md) follows Cody and Claudia to a community observatory. Compare four angles across three sittings at [28, 45 and 70](SKY.html#three-ages). The [captioned pack](Cody-Sky.zip) includes 18 photographs with prompts and ordered references in [the index](sky.json). The gallery now holds 199 standalone pictures, four studies and 24 film stills.

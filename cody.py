@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 PHOTO_SETS = {
+    "sky": dict(category="Fixed point", prefix="sky", index="sky.json", age=45),
     "bird": dict(category="Bird fare", prefix="bird", index="bird.json", age=28),
     "freewheel": dict(category="Freewheel", prefix="wheel", index="freewheel.json", age=70),
     "after": dict(category="After the show", prefix="after", index="editorial.json", age=28),
@@ -114,6 +115,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def sky():
+    """Fixed point at forty-five."""
+    return photographs("sky")
 
 
 def bird():
@@ -344,6 +350,12 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "sky":
+        # Only named adult views from the two preceding collections can bridge ages.
+        earlier = {"Bird fare": {"bird-company.webp"},
+                   "Freewheel": {"wheel-" + x + ".webp" for x in ("seventy","near","far","nape","duet")}}
+        valid.update(p["file"] for p in items if p["file"] in manifest
+                     and p["file"] in earlier.get(p.get("category"), ()))
     for name, photo in batch.items():
         refs = photo.get("refs")
         if (photo.get("sha256") != manifest.get(name) or photo.get("age") != info["age"]

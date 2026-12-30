@@ -4,6 +4,14 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
+## Fixed point
+
+[![Cody searches the strip of sky between the iron ribs of the dome. Claudia watches him out of the corner of her eye.](sky-signal.webp)](SKY.md)
+
+Claudia has spent thirty-five years wishing on the same star. Cody has borrowed the keys to an observatory.
+
+[**See all 18 photographs**](https://weidu-cody.gzed9.chatgpt.site/#sky) · [Compare 28, 45 and 70](https://weidu-cody.gzed9.chatgpt.site/SKY.html#three-ages) · [12 matched portraits](Cody-Three-Ages.zip) · [Read the story and try a prompt](SKY.md) · [Get the captioned pack](Cody-Sky.zip) · [Image data](sky.json)
+
 ## Bird fare
 
 [![Claudia regards Cody through round gold glasses. The stitched head of a black swan with a chipped red bill sits between them. Cody glances sideways.](bird-company.webp)](BIRD.md)
@@ -107,14 +115,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [209 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [227 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **181 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel and 19 from Bird fare. Four studies and 24 film stills bring the gallery to 209. Frame exports are counted separately.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **199 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare and 18 from Fixed point. Four studies and 24 film stills bring the gallery to 227. Frame exports are counted separately.
 
 ## Run it at home
 
