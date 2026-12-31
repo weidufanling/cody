@@ -51,3 +51,7 @@ Select **After the show** in the gallery or search the [local kit](TOOLS.md) for
 ## 1.7.0 · Fixed point · 30 December 2026
 
 [The thing about wishing](SKY.md) follows Cody and Claudia to a community observatory. Compare four angles across three sittings at [28, 45 and 70](SKY.html#three-ages). The [captioned pack](Cody-Sky.zip) includes 18 photographs with prompts and ordered references in [the index](sky.json). The gallery now holds 199 standalone pictures, four studies and 24 film stills.
+
+## 1.8.0 · Saturday rate · 30 December 2026
+
+[I’ll wear something nice](MOVE.md) picks up the Saturday promised in [Fixed point](SKY.md). [Full-length comparison](fitting.html) pairs the front, back and both profiles. The [captioned pack](Cody-Move.zip) includes 18 photographs. [The index](move.json) gives each picture’s age, camera angle, original prompt and reference links. The gallery now holds 217 standalone pictures, four studies and 24 film stills.

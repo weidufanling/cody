@@ -26,6 +26,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [Saturday rate at forty-five and twenty-eight](MOVE.md)
+- [Saturday rate photographs and prompts](move.json)
 - [Fixed point at forty-five](SKY.md)
 - [Fixed point photographs and prompts](sky.json)
 - [Bird fare at twenty-eight](BIRD.md)

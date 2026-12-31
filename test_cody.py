@@ -358,6 +358,127 @@ class Protocol(unittest.TestCase):
 
 
 
+class MoveTests(unittest.TestCase):
+    def test_move(self):
+        photos = cody.move()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "Saturday rate"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["move"]["cover"], photos)
+        self.assertEqual(cody.DATA["history"]["move"]["ages"], sorted({p["age"] for p in photos.values()}))
+        guide = cody.local_file("MOVE.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertIn(photo["age"], (28, 45))
+            self.assertIn("at " + str(photo["age"]) + " ·", item["source"])
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_move_context(self):
+        shots = cody.gallery("saturday rate")["matches"]
+        records = cody.move()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "Saturday rate"],list(records))
+        guide = cody.context("move", "Choosing a reference")["markdown"]
+        self.assertIn("angle", guide)
+        for name in ["move.json", "MOVE.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_move_pack(self):
+        from zipfile import ZipFile
+        with ZipFile(cody.local_file("Cody-Move.zip")) as pack:
+            self.assertEqual(json.loads(pack.read("move.json")), cody.read_json("move.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.move().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                caption = pack.read(photo["id"] + ".txt").decode()
+                self.assertTrue(caption.startswith("Cody, age " + str(photo["age"]) + "."))
+                self.assertIn(photo["alt"], caption)
+
+    def test_move_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("move-../private", "move-/tmp/test", "after-dock", "move-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="Saturday rate")
+                for index in ("gallery.json", "move.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.move()
+                self.assertEqual(mcp.photo_resources("move"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_move_bad_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.move()
+        manifest = cody.read_json("manifest.json")
+        for name, p in batch.items():
+            with patch.object(cody, "photographs", return_value=batch):
+                old_refs = p["refs"]
+                other = "angle-front.webp" if p["age"] == 45 else "sky-mid.webp"
+                other_moves = [n for n, shot in batch.items() if shot["age"] != p["age"]]
+                for refs in (["wheel-radio.webp"], ["sky-visitor.webp"], [name], [], ["pair-06.webp"],
+                             [other], [*old_refs, other], other_moves):
+                    p["refs"] = refs
+                    with self.assertRaisesRegex(ValueError, "references"):
+                        cody.check_location("move", items, manifest)
+                p["refs"] = old_refs
+                age = p["age"]
+                for bad in (18, 70, str(age), None, 28 if age == 45 else 45):
+                    p["age"] = bad
+                    with self.assertRaisesRegex(ValueError, "references"):
+                        cody.check_location("move", items, manifest)
+                p["age"] = age
+
+    def test_move_circular(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.move()
+        manifest = cody.read_json("manifest.json")
+        for age in (45, 28):
+            same = [n for n, p in batch.items() if p["age"] == age]
+            if len(same) > 1:
+                first, second = same[:2]
+                with patch.object(cody, "photographs", return_value=batch):
+                    batch[first]["refs"] = [second]
+                    batch[second]["refs"] = [first]
+                    with self.assertRaisesRegex(ValueError, "Circular"):
+                        cody.check_location("move", items, manifest)
+                break
+
+    def test_fitting(self):
+        live = "comparison" in cody.DATA["history"]["move"]
+        for suffix in ("html", "js", "css"):
+            self.assertEqual((cody.ROOT / ("fitting." + suffix)).is_file(), live)
+        for name in ("MOVE.html", "index.html", "README.md"):
+            self.assertEqual("fitting.html" in cody.local_file(name).read_text(), live)
+        if live:
+            page = cody.local_file("fitting.html").read_text()
+            for name in ("fitting.css", "fitting.js"):
+                self.assertIn(name, page)
+            from zipfile import ZipFile
+            self.assertIn("Cody-Fitting.zip", page)
+            with ZipFile(cody.local_file("Cody-Fitting.zip")) as pack:
+                index=json.loads(pack.read("index.json"))
+                self.assertEqual(len(index),16)
+                self.assertEqual(len(set(p["sha256"] for p in index)),16)
+                self.assertEqual({p["file"] for p in index},
+                    {f"age-{a}/{frame}/{side}.webp" for a in (28,45)
+                     for frame in ("head","full-length") for side in ("front","left","right","back")})
+                for p in index:
+                    self.assertEqual(pack.read(p["file"]),cody.local_file(p["source"]).read_bytes())
+                    self.assertEqual(pack.read(p["file"][:-5]+".txt").decode().strip(),p["caption"])
+            for pose in ("tall", "port", "starboard", "away"):
+                self.assertEqual(cody.move()["move-" + pose + ".webp"]["age"], 45)
+
+
 class SkyTests(unittest.TestCase):
     def test_sky(self):
         photos = cody.sky()
@@ -394,7 +515,7 @@ class SkyTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Sky.zip")) as pack:
             self.assertEqual(json.loads(pack.read("sky.json")), cody.read_json("sky.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "3f7412f60f96d34e2d5d700bed3540f479ce5ad7287fbe8f14de6609095baf60")  # Fixed point 1.7.0
             for photo in cody.sky().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())

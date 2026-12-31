@@ -1,6 +1,6 @@
 # Eight worlds for Cody
 
-For adult photography, see [Fixed point at forty-five](SKY.md), [Bird fare at twenty-eight](BIRD.md), [Freewheel at seventy](FREEWHEEL.md), [After the show](AFTER.md) and [the studio guide](STUDIO.md).
+For adult photography, see [Saturday rate at forty-five and twenty-eight](MOVE.md), [Fixed point at forty-five](SKY.md), [Bird fare at twenty-eight](BIRD.md), [Freewheel at seventy](FREEWHEEL.md), [After the show](AFTER.md) and [the studio guide](STUDIO.md).
 
 These are the original studio prompts for the first eight story pictures, generated using OpenAI’s built-in image generation with [dream.jpeg](dream.jpeg) and [laugh.jpg](laugh.jpg) as the two reference images. Each image has its own full prompt. The pictures are interpretations. Compare with the source when matching a film shot.
 

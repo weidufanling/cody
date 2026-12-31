@@ -48,3 +48,7 @@ Try [Bird fare](BIRD.md) for Cody in motion at twenty-eight. Choose the nearest 
 ## Cody at forty-five
 
 Find a matching angle for a new shot in [Fixed point](SKY.md#photographing-cody-at-forty-five). Compare four angles across three sittings at [28, 45 and 70](SKY.html#three-ages).
+
+## Standing views at 28 and 45
+
+Use the [photo references in Saturday rate](MOVE.md#choosing-a-reference) to follow the weight on Cody’s feet through a turn. [Full-length comparison](fitting.html) pairs the front, back and both profiles.

@@ -22,3 +22,5 @@ For Cody at seventy, open FREEWHEEL.md and freewheel.json. Use wheel-seventy.web
 For Cody in motion at twenty-eight, open BIRD.md and bird.json. Use the nearest adult studio angle and match the clothes to the scene.
 
 For Cody at forty-five, open SKY.md and sky.json. Start with the nearest angle from this sitting. The records name the earlier portraits used to carry facial proportions across ages.
+
+For Saturday rate use MOVE.md and move.json. Pick 28 or 45 for the scene and use the nearest angle at that age. Keep the age, clothing and viewpoint of each reference clear.

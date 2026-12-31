@@ -9,6 +9,13 @@
 </section>
 <main class="wrap" id="main">
 <div class="line row"><a href="CANON.html">He/him &amp; she/her</a><a href="#gallery"><strong>GALLERY_COUNT</strong> selected images</a><a href="motion.html"><strong>5,121</strong> film frames</a><a href="books.html"><strong>BOOK_COUNT</strong> picture stories</a></div>
+<section class="bend" aria-labelledby="move-title">
+<div class="bend-lede"><p class="kicker">Saturday rate · Cody at 45 and 28</p>
+<h2 id="move-title">I’ll wear something nice</h2>
+<p>Cody needs a hand with a mattress. Claudia arrives in the best suit she owns.</p>
+<div class="actions"><a class="btn" href="MOVE.html">Story &amp; prompts</a><a href="fitting.html">Full-length comparison</a><a href="#move">See 18 photographs</a><a href="Cody-Move.zip" download>Photos &amp; captions</a></div></div>
+<a href="#picture=move-suit.webp"><img src="move-suit.webp" loading="lazy" width="1536" height="1024" style="height:auto" alt="Claudia tips her chin up, hands in the pockets of her teal trouser suit. Cody grins in astonishment under a spray of pink flowers by the white gate."></a>
+</section>
 <section class="bend" aria-labelledby="sky-title">
 <div class="bend-lede"><p class="kicker">Fixed point · Cody at forty-five</p>
 <h2 id="sky-title">The thing about wishing</h2>
@@ -62,9 +69,9 @@
 </section>
 <section id="gallery" class="section">
 <p class="eyebrow">02 &nbsp; / &nbsp; The picture library</p><h2>Find a face.</h2>
-<p class="sub"><a href="books.html">Read the picture stories</a> with STORY_ART_COUNT original illustrations. Or browse the whole collection, including the <a href="PROMPTS.html">first eight experiments</a>, <a href="angles.html">the studio sitting</a>, <a href="AFTER.html">After the show</a>, <a href="FREEWHEEL.html">Freewheel</a>, <a href="BIRD.html">Bird fare</a>, <a href="SKY.html">Fixed point</a>, four studies and 24 film stills.</p>
+<p class="sub"><a href="books.html">Read the picture stories</a> with STORY_ART_COUNT original illustrations. Or browse the whole collection, including the <a href="PROMPTS.html">first eight experiments</a>, <a href="angles.html">the studio sitting</a>, <a href="AFTER.html">After the show</a>, <a href="FREEWHEEL.html">Freewheel</a>, <a href="BIRD.html">Bird fare</a>, <a href="SKY.html">Fixed point</a>, <a href="MOVE.html">Saturday rate</a>, four studies and 24 film stills.</p>
 <div class="filters" role="group" aria-label="Picture collections">
-  <button aria-pressed="true">All</button><button aria-pressed="false" id="sky">Fixed point</button><button aria-pressed="false" id="bird">Bird fare</button><button aria-pressed="false" id="freewheel">Freewheel</button><button aria-pressed="false" id="after">After the show</button><button aria-pressed="false">Studio</button><button aria-pressed="false">Stories</button><button aria-pressed="false">New worlds</button><button aria-pressed="false">Studies</button><button aria-pressed="false">Duet</button><button aria-pressed="false">So Clean</button>
+  <button aria-pressed="true">All</button><button aria-pressed="false" id="move">Saturday rate</button><button aria-pressed="false" id="sky">Fixed point</button><button aria-pressed="false" id="bird">Bird fare</button><button aria-pressed="false" id="freewheel">Freewheel</button><button aria-pressed="false" id="after">After the show</button><button aria-pressed="false">Studio</button><button aria-pressed="false">Stories</button><button aria-pressed="false">New worlds</button><button aria-pressed="false">Studies</button><button aria-pressed="false">Duet</button><button aria-pressed="false">So Clean</button>
   <button id="favourites" aria-pressed="false">Favourites <span id="total">0</span></button>
   <input type="search" id="search" aria-label="Search pictures" placeholder="Try ‘skates’ or ‘diner’">
 </div>
@@ -89,7 +96,7 @@
 <div class="result"><img loading="lazy" id="sheet" src="diner.jpg" alt=""><div class="paper"><p class="eyebrow">Your shot brief</p><p id="brief"></p><div class="fine" id="refs"></div><div class="actions"><button class="btn" id="copy">Copy brief</button><button id="save">Save text</button></div><div role="status" id="copied" class="fine"></div></div></div>
 </section>
 <section class="section" id="library"><p class="eyebrow">04 &nbsp; / &nbsp; Field guide</p><h2>Inside the studio.</h2>
-<div class="links"><a href="PAIR.html">One Pair · The short story</a><a href="RINK.html">Under the wheels · Film notes</a><a href="CANON.html">What makes Cody, Cody?</a><a href="CHANGELOG.html">How Cody evolves</a><a href="MAKING.html">How we cut the film</a><a href="frame-guide.html">Where the frames come from</a><a href="SCENES.html">Nine ways into a scene</a><a href="PROMPTS.html">Image prompts</a><a href="SKY.html">Fixed point · The thing about wishing</a><a href="BIRD.html">Bird fare · The back end of a swan</a><a href="FREEWHEEL.html">Freewheel · The second bell</a><a href="AFTER.html">After the show · Photo guide</a><a href="TOOLS.html">Python &amp; MCP tools</a><a href="CREDITS.html">Credits &amp; use</a></div>
+<div class="links"><a href="PAIR.html">One Pair · The short story</a><a href="RINK.html">Under the wheels · Film notes</a><a href="CANON.html">What makes Cody, Cody?</a><a href="CHANGELOG.html">How Cody evolves</a><a href="MAKING.html">How we cut the film</a><a href="frame-guide.html">Where the frames come from</a><a href="SCENES.html">Nine ways into a scene</a><a href="PROMPTS.html">Image prompts</a><a href="MOVE.html">Saturday rate · I’ll wear something nice</a><a href="fitting.html">Full-length comparison</a><a href="SKY.html">Fixed point · The thing about wishing</a><a href="BIRD.html">Bird fare · The back end of a swan</a><a href="FREEWHEEL.html">Freewheel · The second bell</a><a href="AFTER.html">After the show · Photo guide</a><a href="TOOLS.html">Python &amp; MCP tools</a><a href="CREDITS.html">Credits &amp; use</a></div>
 <div class="actions"><a href="https://github.com/weidufanling/cody/archive/refs/heads/main.zip" class="btn">Download the kit</a> <a href="https://github.com/weidufanling/cody">GitHub</a> <a href="llms.txt">Agent index</a></div>
 </section>
 <section class="section storygrid"><img loading="lazy" src="third-knock.png" alt="Claudia and Cody freeze on the stairs below a red door."><div><p class="eyebrow">05 &nbsp; / &nbsp; Your turn</p><h2>Who made the third knock?</h2><p class="prose" style="margin-top:1em">The pair of them have gone out for chips. The room is yours.</p><div class="actions"><a class="btn" href="https://jam.weidufanling.au/">Play with the mix</a><a href="CONTRIBUTING.html">Bring an idea</a></div><p class="fine">If we’d like to put your contribution in a future episode, we’ll ask first and agree on a credit with you.</p></div></section>

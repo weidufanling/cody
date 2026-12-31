@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 PHOTO_SETS = {
+    "move": dict(category="Saturday rate", prefix="move", index="move.json", ages=(28,45)),
     "sky": dict(category="Fixed point", prefix="sky", index="sky.json", age=45),
     "bird": dict(category="Bird fare", prefix="bird", index="bird.json", age=28),
     "freewheel": dict(category="Freewheel", prefix="wheel", index="freewheel.json", age=70),
@@ -115,6 +116,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def move():
+    """Saturday rate, photographed at twenty-eight and forty-five."""
+    return photographs("move")
 
 
 def sky():
@@ -350,6 +356,23 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "move":
+        # A later scene can echo a memory without drawing on the other sitting.
+        expected = {"The fitting": 45, "Seventeen years earlier": 28, "Saturday morning": 45}
+        earlier = {"Fixed point": set(['sky-blue.webp', 'sky-field.webp', 'sky-fit.webp', 'sky-lock.webp', 'sky-mid.webp', 'sky-neck.webp', 'sky-pull.webp', 'sky-rustcircle.webp', 'sky-signal.webp', 'sky-spirit.webp', 'sky-tea.webp']), "Bird fare": {"bird-company.webp"}}
+        ages = {f:28 for f in valid if f in manifest}
+        ages.update({p["file"]: 45 if p["category"] == "Fixed point" else 28
+                     for p in items if p["file"] in manifest
+                     and p["file"] in earlier.get(p.get("category"), ())})
+        valid = set(ages)
+        ages.update({name: p.get("age") for name, p in batch.items()})
+        for name, photo in batch.items():
+            age = photo.get("age")
+            refs = photo.get("refs")
+            if (type(age) is not int or age not in info["ages"] or expected.get(photo.get("group")) != age
+                    or not isinstance(refs, list)
+                    or not all(isinstance(f, str) and ages.get(f) == age for f in refs)):
+                raise ValueError(f"Check age and references for {name}.")
     if key == "sky":
         # Only named adult views from the two preceding collections can bridge ages.
         earlier = {"Bird fare": {"bird-company.webp"},
@@ -358,7 +381,7 @@ def check_location(key, items, manifest):
                      and p["file"] in earlier.get(p.get("category"), ()))
     for name, photo in batch.items():
         refs = photo.get("refs")
-        if (photo.get("sha256") != manifest.get(name) or photo.get("age") != info["age"]
+        if (photo.get("sha256") != manifest.get(name) or ("age" in info and photo.get("age") != info["age"])
                 or not isinstance(refs, list) or not refs or name in refs
                 or not all(isinstance(f, str) and (f in valid or f in batch) for f in refs)):
             raise ValueError(f"Check photograph and references for {name}.")
