@@ -1,0 +1,80 @@
+name: Import Cody Tide
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/cody-tide.yml]
+permissions:
+  contents: read
+jobs:
+  release:
+    if: github.repository == 'weidufanling/cody' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+      - name: Verify the old kit and import the exact reviewed edition
+        shell: python
+        run: |
+          import concurrent.futures, hashlib, json, re, subprocess
+          from pathlib import Path
+
+          site = 'https://weidu-cody.gzed9.chatgpt.site/'
+          prior = '4e748f4d4bd250af933072fb381e13c460308403dfa44802917541263dfd80e9'
+          release = 'cb98e23f4ddbb591200d43f940c2701eabef4770d2ba19bef4f314687458b167'
+          manifest = Path('manifest.json')
+
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+
+          def read(name):
+              return subprocess.check_output([
+                  'curl', '--proto', '=https', '--http1.1', '--max-filesize', '16000000',
+                  '--retry', '3', '--max-time', '55', '-fsSL', site + name])
+
+          assert sha(manifest.read_bytes()) == prior, 'Expected unchanged 2.0.0'
+          old = json.loads(manifest.read_bytes())
+          raw = read('manifest.json')
+          assert sha(raw) == release, 'Incorrect release manifest'
+          files = json.loads(raw)
+          assert len(files) == 448 and set(old) <= set(files)
+
+          def copy(name):
+              assert re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]+', name)
+              p = Path(name)
+              assert not p.is_symlink()
+              if name in old:
+                  assert p.is_file(), name
+                  assert sha(p.read_bytes()) == old[name], name
+                  if old[name] == files[name]:
+                      return
+              else:
+                  assert not p.exists()
+              data = read(name)
+              if name.endswith('.html'):
+                  data = data.replace(b'href="https://raw.githubusercontent.com/weidufanling/cody/1814e330154425e725d13962a431fd7c31a9b897/Cody-', b'href="Cody-')
+              if name.endswith('.html') and sha(data) != files[name]:
+                  end = data.rindex(b'</body>')
+                  start = data.rindex(b'<script>', 0, end)
+                  data = data[:start] + data[end:]
+              assert sha(data) == files[name], name
+              assert not p.exists() or p.stat().st_nlink == 1, name
+              p.write_bytes(data)
+              print(name, flush=True)
+
+          with concurrent.futures.ThreadPoolExecutor(5) as pool:
+              list(pool.map(copy, files))
+          assert not manifest.is_symlink() and manifest.stat().st_nlink == 1
+          manifest.write_bytes(raw)
+          print('Verified all 448 files.')
+      - name: Test the kit and confirm file count
+        run: |
+          python3 -B cody.py --check
+          python3 -B -m unittest test_cody
+          git add -- *
+          test "$(git diff --cached --name-only | wc -l)" = 52
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Cody 2.1.0 - The high board, 22 photographs and shooting notes'
+          git push origin HEAD:main
