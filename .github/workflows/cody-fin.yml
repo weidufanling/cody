@@ -1,0 +1,107 @@
+name: Import Cody Fin
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/cody-fin.yml]
+permissions:
+  contents: read
+jobs:
+  release:
+    if: github.repository == 'weidufanling/cody' && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+      - name: Verify the old kit and import the exact reviewed edition
+        shell: python
+        run: |
+          import concurrent.futures, hashlib, json, re, subprocess, time
+          from pathlib import Path
+
+          site = 'https://weidu-cody.gzed9.chatgpt.site/'
+          prior = '4388ec8a79e083910841a033ba2db21a612d9b8933d64f6aafebec92cc0bc919'
+          release = '3d971171f40c81045951afb3e275c8161f3168c0984e17de8220a5ac320afa5b'
+          archive = b'https://raw.githubusercontent.com/weidufanling/cody/e2674d47fb3eec6f848ad0fb213e16b3bf16539a/'
+          if not __debug__: raise RuntimeError('Checks disabled')
+          manifest = Path('manifest.json')
+
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+
+          def read(name):
+              return subprocess.check_output([
+                  'curl', '-q', '--proto', '=https', '--http1.1', '--max-filesize', '16000000',
+                  '--retry', '2', '--max-time', '45', '--retry-max-time', '70', '-fsSL', site + name + '?edition=' + release[:16]])
+
+          assert sha(manifest.read_bytes()) == prior, 'Expected unchanged 2.4.0'
+          old = json.loads(manifest.read_bytes())
+          raw = read('manifest.json')
+          assert sha(raw) == release, 'Incorrect release manifest'
+          files = json.loads(raw)
+          assert len(files) == 545 and set(old) <= set(files)
+
+          def payload(name):
+              data = read(name)
+              if name.endswith('.html'):
+                  for attr in (b'href="', b'src="'):
+                      data = data.replace(attr + archive, attr)
+              elif name == 'previews.js':
+                  assert data.startswith(b'const archivedAsset=')
+                  data = data.split(b'\n', 1)[1].replace(b'archivedAsset[file]||file', b'file')
+              elif name == 'site.js':
+                  data = data.split(b'\n// Save the full-size archived picture', 1)[0]
+                  data = data.replace(b'archivedAsset[p.file]||p.file', b'p.file')
+              elif name == 'site.css':
+                  for prefix in (b'after-', b'bird-', b'spin-'):
+                      local = b'[src^="' + prefix + b'"]'
+                      remote = b'[src^="' + archive + prefix + b'"]'
+                      data = data.replace(b'img:is(' + local + b',' + remote + b')', b'img' + local)
+              if name.endswith('.html') and sha(data) != files[name]:
+                  end = data.rfind(b'</body>')
+                  start = data.rfind(b'<script>', 0, end)
+                  if 0 <= start < end:
+                      data = data[:start] + data[end:]
+              assert sha(data) == files[name], name
+              return data
+
+          def copy(name):
+              assert re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]+', name)
+              p = Path(name)
+              assert not p.is_symlink()
+              if name in old:
+                  assert p.is_file(), name
+                  assert sha(p.read_bytes()) == old[name], name
+                  if old[name] == files[name]:
+                      return
+              else:
+                  assert not p.exists()
+              # During propagation a new manifest may briefly lead an older page.
+              for attempt in range(3):
+                  try:
+                      data = payload(name)
+                      break
+                  except (AssertionError, ValueError):
+                      if attempt == 2:
+                          raise
+                      time.sleep(5)
+              assert not p.exists() or p.stat().st_nlink == 1, name
+              p.write_bytes(data)
+              print(name, flush=True)
+
+          with concurrent.futures.ThreadPoolExecutor(5) as pool:
+              list(pool.map(copy, files))
+          assert not manifest.is_symlink() and manifest.stat().st_nlink == 1
+          manifest.write_bytes(raw)
+          print('Verified all 545 files.')
+      - name: Test the kit and confirm file count
+        run: |
+          python3 -B cody.py --check
+          python3 -B -m unittest test_cody
+          git add -- *
+          test "$(git diff --cached --name-only | wc -l)" = 50
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Cody 2.5.0 - Low bridge, 20 photographs and shooting notes'
+          git push origin HEAD:main
