@@ -33,6 +33,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [The back row](AISLE.md)
+- [The back row photographs and prompts](aisle.json)
 - [The high board](TIDE.md)
 - [The high board photographs and prompts](tide.json)
 - [Spin cycle at twenty-eight](SPIN.md)

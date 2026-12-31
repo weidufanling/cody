@@ -442,6 +442,101 @@ def video_permissions(credits):
     return credits[start:credits.index(b"## Where the materials come from", start)].strip()
 
 
+class AisleTests(unittest.TestCase):
+    def test_aisle(self):
+        photos = cody.aisle()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "The back row"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["aisle"]["cover"], photos)
+        ages = sorted({p["age"] for p in photos.values()})
+        self.assertEqual(cody.DATA["history"]["aisle"]["age"], ages[0] if len(ages) == 1 else ages)
+        guide = cody.local_file("AISLE.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for href in ("fitting.html", "angles.html", "index.html#aisle"):
+            self.assertIn('href="' + href + '"', guide)
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertEqual(photo["age"], 28)
+            self.assertIn("at " + str(photo["age"]) + " ·", item["source"])
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_aisle_context(self):
+        shots = cody.gallery("the back row")["matches"]
+        records = cody.aisle()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "The back row"],list(records))
+        guide = cody.context("aisle", "Choosing a reference")["markdown"]
+        self.assertIn("angle", guide)
+        for name in ["aisle.json", "AISLE.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_aisle_pack(self):
+        from zipfile import ZipFile
+        archive = cody.local_file("Cody-Aisle.zip")
+        self.assertLess(archive.stat().st_size, 16_000_000)
+        with ZipFile(archive) as pack:
+            self.assertEqual(len(pack.namelist()), 2 * len(cody.aisle()) + 3)
+            self.assertEqual(json.loads(pack.read("aisle.json")), cody.read_json("aisle.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.aisle().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                caption = pack.read(photo["id"] + ".txt").decode()
+                self.assertTrue(caption.startswith("Cody, age " + str(photo["age"]) + "."))
+                self.assertIn(photo["alt"], caption)
+
+    def test_aisle_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("aisle-../private", "aisle-/tmp/test", "after-dock", "aisle-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="The back row")
+                for index in ("gallery.json", "aisle.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.aisle()
+                self.assertEqual(mcp.photo_resources("aisle"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_aisle_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.aisle()
+        manifest = cody.read_json("manifest.json")
+        name, photo = next(iter(batch.items()))
+        source = photo["refs"][0]
+        wrong_age = "wheel-nape.webp" if photo["age"] != 70 else "angle-left.webp"
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "aisle" else orig(k)):
+            cody.check_location("aisle", items, manifest)
+            for refs in ([wrong_age], [name], [], ["pair-06.webp"], [source, source],
+                         [42], "angle-front.webp", list(batch)[1:2]):
+                with patch.dict(photo, refs=refs), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("aisle", items, manifest)
+            for age in (45, 70, 18, 9, "28", 28.0, None, False):
+                with patch.dict(photo, age=age), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("aisle", items, manifest)
+
+    def test_aisle_mcp(self):
+        import base64
+        result = mcp.call({"name": "cody_context", "arguments": {
+            "topic": "aisle", "section": "Choosing a reference"}})
+        self.assertFalse(result["isError"])
+        self.assertEqual(json.loads(result["content"][0]["text"])["file"], "AISLE.md")
+        index = mcp.resource("cody://kit/aisle.json", read=True)
+        self.assertEqual(json.loads(index["text"]), cody.read_json("aisle.json"))
+        hero = cody.DATA["history"]["aisle"]["cover"]
+        art = mcp.resource("cody://kit/" + hero, read=True)
+        self.assertEqual(art["mimeType"], "image/webp")
+        self.assertEqual(base64.b64decode(art["blob"]), cody.local_file(hero).read_bytes())
+
+
 class TideTests(unittest.TestCase):
     def test_tide(self):
         photos = cody.tide()
@@ -485,7 +580,7 @@ class TideTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.tide()) + 3)
             self.assertEqual(json.loads(pack.read("tide.json")), cody.read_json("tide.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "742a9d6a9cc66d2264d1d736e0eb978d96f588e625f8d54e1ba0aff4e4d79d68")
             for photo in cody.tide().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1032,7 +1127,7 @@ class StudioTests(unittest.TestCase):
         from zipfile import ZipFile
         terms = cody.local_file("CREDITS.md").read_bytes()
         archives = sorted(cody.local_file("manifest.json").parent.glob("Cody-*.zip"))
-        self.assertGreaterEqual(len(archives), 10)
+        self.assertGreaterEqual(len(archives), 11)
         for archive in archives:
             with self.subTest(archive=archive.name), ZipFile(archive) as pack:
                 if archive.name == "Cody-Studio.zip":
@@ -1042,6 +1137,8 @@ class StudioTests(unittest.TestCase):
                     credits = pack.read("CREDITS.md")
                 self.assertEqual(video_permissions(credits), video_permissions(terms))
                 if archive.name == "Cody-Tide.zip":
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "742a9d6a9cc66d2264d1d736e0eb978d96f588e625f8d54e1ba0aff4e4d79d68")
+                elif archive.name == "Cody-Aisle.zip":
                     self.assertEqual(credits, terms)
                 else:
                     self.assertEqual(hashlib.sha256(credits).hexdigest(), "a3d6924ec5192e80c95a892c4c3ba8300572ced8f0c809534d51bc1dbcb385bc")

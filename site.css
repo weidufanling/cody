@@ -137,3 +137,9 @@
 .page p:has(span[id^="tide-"]) + h2{margin-top:.5em}
 .page img[src^="tide-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="tide-"]) p{overflow-wrap:anywhere}
+
+#aisle{scroll-margin-top:8rem}
+.page span[id^="aisle-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="aisle-"]) + h2{margin-top:.5em}
+.page img[src^="aisle-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="aisle-"]) p{overflow-wrap:anywhere}

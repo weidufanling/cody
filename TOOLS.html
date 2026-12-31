@@ -85,7 +85,7 @@ python3 -B cody.py --age 70 --angle rear &quot;Cody waits for the crowd to go qu
 <pre><code class="language-sh">python3 cody.py --search &quot;doors grass&quot;
 python3 cody.py --search &quot;silver&quot;
 </code></pre>
-<p>Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show, Freewheel, Bird fare, Fixed point, Saturday rate, Spin cycle and The high board, the search includes captions and prompts. The first search finds <a href="doors.jpg">The field at dawn</a>. Each result includes a local filename and alt text. Check <a href="CREDITS.html">credits and reuse</a> before publishing.</p>
+<p>Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show, Freewheel, Bird fare, Fixed point, Saturday rate, Spin cycle, The high board and The back row, the search includes captions and prompts. The first search finds <a href="doors.jpg">The field at dawn</a>. Each result includes a local filename and alt text. Check <a href="CREDITS.html">credits and reuse</a> before publishing.</p>
 <h2 id="find-a-shot-or-a-single-frame">Find a shot or a single frame</h2>
 <p>Try to catch the moment the red paint settles. Search the <a href="frame-guide.html">motion index</a> first, then take a closer look fifteen frames into that passage.</p>
 <pre><code class="language-sh">python3 cody.py --motion &quot;silver temple&quot;
@@ -100,7 +100,7 @@ python3 cody.py --context prompts --section &quot;third knock&quot;
 python3 cody.py --context story --section &quot;the coat check&quot;
 python3 cody.py --check-prompt &quot;Close shot. Cody taps twice.&quot;
 </code></pre>
-<p>Choose <code>direct</code>, <code>video</code>, <code>film</code>, <code>credits</code>, <code>tide</code>, <code>spin</code>, <code>move</code>, <code>sky</code>, <code>bird</code>, <code>freewheel</code>, <code>after</code>, <code>pair</code>, <code>rink</code>, <code>thunder</code>, <code>canon</code>, <code>story</code>, <code>motion</code>, <code>making</code>, <code>scenes</code> or <code>prompts</code>. Omit <code>--section</code> for the entire guide and a list of headings. A few words from a unique heading select just that passage. The <a href="PROMPTS.html">production prompts</a> describe the studio pictures. The <a href="MAKING.html">editing guide</a> takes you through the decisions behind the music video.</p>
+<p>Choose <code>direct</code>, <code>video</code>, <code>film</code>, <code>credits</code>, <code>aisle</code>, <code>tide</code>, <code>spin</code>, <code>move</code>, <code>sky</code>, <code>bird</code>, <code>freewheel</code>, <code>after</code>, <code>pair</code>, <code>rink</code>, <code>thunder</code>, <code>canon</code>, <code>story</code>, <code>motion</code>, <code>making</code>, <code>scenes</code> or <code>prompts</code>. Omit <code>--section</code> for the entire guide and a list of headings. A few words from a unique heading select just that passage. The <a href="PROMPTS.html">production prompts</a> describe the studio pictures. The <a href="MAKING.html">editing guide</a> takes you through the decisions behind the music video.</p>
 <p>The last command asks where the reply goes. Try adding “Cody waits until the kettle stops whistling.” The checker uses English word patterns to flag details such as a missing camera cue, a reversed temple mark or a pause left out of the action. An empty list of notes only means those patterns raised no questions. Watch the performance before deciding whether the shot works.</p>
 <h2 id="connect-a-local-assistant">Connect a local assistant</h2>
 <p>The included <a href="cody_mcp.py">MCP server</a> runs as a local subprocess. Point a client that supports <a href="https://modelcontextprotocol.io/specification/2025-11-25/basic/transports#stdio">standard input and output</a> to the Python executable and the full path of <code>cody_mcp.py</code>. Find both in a terminal from the kit folder.</p>
@@ -204,4 +204,10 @@ python3 -B cody.py --context spin --section &quot;Choosing a reference&quot;
 <pre><code class="language-sh">python3 -B cody.py --search &quot;the high board&quot;
 python3 -B cody.py --context tide --section &quot;Choosing a reference&quot;
 </code></pre>
-<p>Use <em>tide</em> with cody_context. Search with cody_gallery or open cody://kit/tide.json and cody://kit/tide-squall.webp.</p><hr><a href="index.html#library">All guides</a></main><footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer></body></html>
+<p>Use <em>tide</em> with cody_context. Search with cody_gallery or open cody://kit/tide.json and cody://kit/tide-squall.webp.</p>
+<h2 id="the-back-row">The back row</h2>
+<p>Read <a href="AISLE.html">Going up</a> and try a prompt. Each entry in <a href="aisle.json">aisle.json</a> includes age, angle, references, prompt, dimensions, description, story caption and SHA-256 checksum. The <a href="Cody-Aisle.zip">pack</a> pairs each WebP with its own text file.</p>
+<pre><code class="language-sh">python3 -B cody.py --search &quot;the back row&quot;
+python3 -B cody.py --context aisle --section &quot;Choosing a reference&quot;
+</code></pre>
+<p>Use <em>aisle</em> with cody_context. Search with cody_gallery or open cody://kit/aisle.json and cody://kit/aisle-pair.webp.</p><hr><a href="index.html#library">All guides</a></main><footer class="wrap"><span>© Silicon Chimp &nbsp; · &nbsp; <a href="CREDITS.html">Credits &amp; use</a> &nbsp; · &nbsp; <a href="https://github.com/weidufanling/cody">GitHub</a></span><span>Claudia by <a href="https://claudia.gallery/">anabology</a> &nbsp; · &nbsp; AI-assisted</span></footer></body></html>

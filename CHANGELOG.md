@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.2.0 · The back row · 31 December 2026
+
+[Going up](AISLE.md) follows Cody at 28. Claudia has come three hundred kilometres to hear a teaspoon. All Cody has to do is keep looking at the screen.
+
+The [captioned pack](Cody-Aisle.zip) contains 16 photographs. The [index](aisle.json) records the original prompt, camera angle and references in order. The gallery now holds 274 standalone works, four studies and 24 film stills.
+
 ## 2.1.0 · The high board · 31 December 2026
 
 [Points for getting there](TIDE.md) follows Cody at 28. The high board is shut. A cormorant enters the competition, and Cody has to explain that nine.

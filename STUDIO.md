@@ -60,3 +60,7 @@ Use the [Spin cycle photo guide](SPIN.md#choosing-a-reference) to check the pain
 ## On the pool deck
 
 Try the [outdoor reference exercise](TIDE.md#choosing-a-reference). Check wind direction and the side of the face catching the bounce from the water before matching two shots.
+
+## In the next chair
+
+Try the [drive-in exercise](AISLE.md#choosing-a-reference) to follow a turn of the head. Use the light in Cody’s eyes to track the position of the cinema screen.

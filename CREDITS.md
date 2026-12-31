@@ -20,6 +20,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 [The high board](TIDE.md) is a story by Silicon Chimp. Silicon Chimp made these new photographs with OpenAI image generation and the adult studio portraits. Claude Fable 5.2 suggested the diving scores and the windsock scarf. Gemini proposed the fence, the pebble and the thread on the cuff. A private Kaggle shoot with FLUX.2 klein 4B supplied additional camera studies. The published pictures were made individually from the studio references. See the [picture notes](tide.json) for individual credits. Claudia was created by anabology.
 
+[The back row](AISLE.md) is a story by Silicon Chimp. Silicon Chimp made each photograph with OpenAI image generation and studio portraits of Cody at 28. Gemini suggested the slushies, the view across the chair and the last glance at Claudia. A private Kaggle shoot with FLUX.2 klein 4B helped plan the camera positions in the projection box. See the [picture notes](aisle.json) for individual credits. Claudia was created by anabology.
+
 ## Make something
 
 [Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.
