@@ -55,3 +55,9 @@ Select **After the show** in the gallery or search the [local kit](TOOLS.md) for
 ## 1.8.0 · Saturday rate · 30 December 2026
 
 [I’ll wear something nice](MOVE.md) picks up the Saturday promised in [Fixed point](SKY.md). [Full-length comparison](fitting.html) pairs the front, back and both profiles. The [captioned pack](Cody-Move.zip) includes 18 photographs. [The index](move.json) gives each picture’s age, camera angle, original prompt and reference links. The gallery now holds 217 standalone pictures, four studies and 24 film stills.
+
+## 1.9.0 · Spin cycle · 31 December 2026
+
+[One red sock](SPIN.md) follows Cody and Claudia at 28. In a Chicago laundromat Claudia puts two red socks in the dryer. Cody goes to Western Australia to fetch the other one.
+
+Download the [captioned pack](Cody-Spin.zip) for all 19 photographs. The [index](spin.json) records each camera angle, the original prompt and the references in order. The gallery now holds 236 standalone pictures, four studies and 24 film stills.

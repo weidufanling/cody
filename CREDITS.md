@@ -16,6 +16,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 [Saturday rate](MOVE.md) is a story by Silicon Chimp. OpenAI image generation was used with separate adult reference sets at 28 and 45. See the [picture notes](move.json) for each photograph’s source. Claudia was created by anabology.
 
+[Spin cycle](SPIN.md) is a story by Silicon Chimp. The photographs use OpenAI image generation with adult references at 28. See the [picture notes](spin.json) for each photograph’s source. Claudia was created by anabology.
+
 ## Make something
 
 Use this guide as a reference to draw, write, rehearse and plan your own Cody scenes. Try the tools locally. Share your own work under your own name. We’d love a link back to the guide. A suggested credit is “Cody by Silicon Chimp · weidu-cody.gzed9.chatgpt.site”. Credit Claudia separately when she appears. Say what was AI-assisted.

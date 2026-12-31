@@ -358,6 +358,101 @@ class Protocol(unittest.TestCase):
 
 
 
+class SpinTests(unittest.TestCase):
+    def test_spin(self):
+        photos = cody.spin()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "Spin cycle"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["spin"]["cover"], photos)
+        self.assertEqual(cody.DATA["history"]["spin"]["age"], 28)
+        guide = cody.local_file("SPIN.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for href in ("fitting.html", "angles.html", "index.html#spin"):
+            self.assertIn('href="' + href + '"', guide)
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertEqual(photo["age"], 28)
+            self.assertIn("at " + str(photo["age"]) + " ·", item["source"])
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_spin_context(self):
+        shots = cody.gallery("spin cycle")["matches"]
+        records = cody.spin()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "Spin cycle"],list(records))
+        guide = cody.context("spin", "Choosing a reference")["markdown"]
+        self.assertIn("angle", guide)
+        for name in ["spin.json", "SPIN.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_spin_pack(self):
+        from zipfile import ZipFile
+        archive = cody.local_file("Cody-Spin.zip")
+        self.assertLess(archive.stat().st_size, 16_000_000)
+        with ZipFile(archive) as pack:
+            self.assertEqual(len(pack.namelist()), 2 * len(cody.spin()) + 3)
+            self.assertEqual(json.loads(pack.read("spin.json")), cody.read_json("spin.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.spin().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                caption = pack.read(photo["id"] + ".txt").decode()
+                self.assertTrue(caption.startswith("Cody, age " + str(photo["age"]) + "."))
+                self.assertIn(photo["alt"], caption)
+
+    def test_spin_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("spin-../private", "spin-/tmp/test", "after-dock", "spin-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="Spin cycle")
+                for index in ("gallery.json", "spin.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.spin()
+                self.assertEqual(mcp.photo_resources("spin"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_spin_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.spin()
+        manifest = cody.read_json("manifest.json")
+        name, photo = next(iter(batch.items()))
+        allowed = ["angle-front.webp", "move-playback.webp", "bird-company.webp"]
+        with patch.object(cody, "photographs", return_value=batch):
+            with patch.dict(photo, refs=allowed):
+                cody.check_location("spin", items, manifest)
+            for refs in (["wheel-radio.webp"], ["sky-mid.webp"], [name], [], ["pair-06.webp"],
+                         ["move-suit.webp"], [*allowed, "move-rent.webp"], [*allowed, allowed[0]],
+                         [42], "angle-front.webp", list(batch)[1:2]):
+                with patch.dict(photo, refs=refs), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("spin", items, manifest)
+            for age in (18, 70, "28", 28.0, None, 45):
+                with patch.dict(photo, age=age), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("spin", items, manifest)
+
+    def test_spin_mcp(self):
+        import base64
+        result = mcp.call({"name": "cody_context", "arguments": {
+            "topic": "spin", "section": "Choosing a reference"}})
+        self.assertFalse(result["isError"])
+        self.assertEqual(json.loads(result["content"][0]["text"])["file"], "SPIN.md")
+        index = mcp.resource("cody://kit/spin.json", read=True)
+        self.assertEqual(json.loads(index["text"]), cody.read_json("spin.json"))
+        hero = cody.DATA["history"]["spin"]["cover"]
+        art = mcp.resource("cody://kit/" + hero, read=True)
+        self.assertEqual(art["mimeType"], "image/webp")
+        self.assertEqual(base64.b64decode(art["blob"]), cody.local_file(hero).read_bytes())
+
+
 class MoveTests(unittest.TestCase):
     def test_move(self):
         photos = cody.move()
@@ -395,7 +490,7 @@ class MoveTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Move.zip")) as pack:
             self.assertEqual(json.loads(pack.read("move.json")), cody.read_json("move.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "34eb7f8df180883b63cdd0d1e7a0019f465138d43f9d4646a9ca68392ef0feab")  # Saturday rate 1.8.0
             for photo in cody.move().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()

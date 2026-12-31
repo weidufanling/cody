@@ -16,6 +16,8 @@ def page(name,title,body,art='dream.jpeg'):
  if name=='FREEWHEEL.html' and all((root/f).is_file() for f in ('ages.css','ages.js')):
   header=header.replace('Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own.','At seventy, Claudia and Cody go looking for a sound on an old recording. Enter a story in photographs and compare four portraits taken forty-two years apart.')
   header=header.replace('</head>','<link rel="stylesheet" href="ages.css"><script defer src="ages.js"></script></head>')
+ if name=='SPIN.html':
+  header=header.replace('Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own.','In a Chicago laundromat Claudia puts two red socks in the dryer. Cody goes to Western Australia to fetch the other one. A story in photographs with prompts and pose references.')
  if name=='MOVE.html':
   header=header.replace('Meet Cody. Read how Claudia and Cody found each other, step through 14 silent reels and make a scene of your own.','Cody needs a hand with a mattress. Claudia arrives in the best suit she owns. A story in photographs with prompts and pose references.')
  if name=='SKY.html':
@@ -78,7 +80,7 @@ for file in sorted(root.glob('*.md')):
  doc=doc.replace('MOTION.html','frame-guide.html').replace('README.html','index.html').replace('<img ','<img loading="lazy" ')
  title=raw.splitlines()[0].lstrip('# ').replace('*','')
  if file.name in ('STORY.md','PAIR.md'):doc=doc.replace('<p>','<p class="read">')
- page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"MOVE":"move-suit.webp", "SKY":"sky-signal.webp", "BIRD":"bird-company.webp", "FREEWHEEL":"wheel-duet.webp", "AFTER":"after-dock.webp", "PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
+ page(("frame-guide" if file.stem=="MOTION" else file.stem)+'.html',title,'<main class="page" id="main">'+doc+'<hr><a href="index.html#library">All guides</a></main>',{"SPIN":"spin-porthole.webp", "MOVE":"move-suit.webp", "SKY":"sky-signal.webp", "BIRD":"bird-company.webp", "FREEWHEEL":"wheel-duet.webp", "AFTER":"after-dock.webp", "PAIR":"pair-04.webp", "RINK":"pair-06.webp", "THUNDER":"thunder-01.webp"}.get(file.stem,"laugh.jpg"))
 portraits = json.loads(get('angles.json'))
 assert portraits and len({p['id'] for p in portraits}) == len(portraits)
 assert len({p['file'] for p in portraits}) == len(portraits)

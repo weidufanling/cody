@@ -52,3 +52,7 @@ Find a matching angle for a new shot in [Fixed point](SKY.md#photographing-cody-
 ## Standing views at 28 and 45
 
 Use the [photo references in Saturday rate](MOVE.md#choosing-a-reference) to follow the weight on Cody’s feet through a turn. [Full-length comparison](fitting.html) pairs the front, back and both profiles.
+
+## Reflections at 28
+
+Use the [Spin cycle photo guide](SPIN.md#choosing-a-reference) to check the paint in reflective glass. Compare the angle of the near cheek with the [studio sitting](angles.html).

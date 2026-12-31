@@ -1,0 +1,358 @@
+[
+  {
+    "id": "spin-porthole",
+    "file": "spin-porthole.webp",
+    "age": 28,
+    "group": "At the dryer",
+    "width": 1536,
+    "height": 1024,
+    "title": "The view from inside",
+    "caption": "If you stand very still you can hear the magpies.",
+    "alt": "A red sock on the lip of a steel drum. Framed by the opening, Cody leans in, mouth slightly open.",
+    "angle": "Front, bent forward, wide angle",
+    "prompt": "One new exceptionally realistic cinematic colour photograph of Cody, an androgynous 28-year-old indie performer. Same individual as the first photograph, preserve this exact bone structure, age, asymmetrical hand-painted red facial markings, shaggy platinum hair with dark roots, short shaved blue at the LEFT temple, long loose lock on the RIGHT, silver discs suspended in thin silver hoop earrings and clear grey-blue eyes. Change wardrobe completely. A plain, soft pale butter-yellow crew-neck short sleeve cotton T-shirt, loose black work jeans and old black canvas high tops with white soles. Old Chicago coin laundry on a rainy evening, pale duck egg blue enamel walls, yellow moulded chairs, little black and white square tiles, chrome front-loaders. A hero image shot from deep inside the EMPTY, stationary, open chrome drum of an unplugged tumble dryer, the lens looking horizontally OUT through the centered round aperture. Symmetrical, horizontal 3:2. The perforated dark metal interior at the outer corners describes one beautiful silvery halo around Cody's entire head and shoulders. No distortion of face. Outside the opening Cody has bent to look directly at us, one eyebrow just a whisper higher, lips a little parted, startled by the hot Australian sunshine hitting the face from our position at the back of the machine, like the first second of a discovery. Straw-yellow sun flares through the fine hair. Blue Chicago dusk and a streak of soft fluorescent mint behind. One very distinct ribbed poppy-red sock lies abandoned over the bottom of the rim, slightly blurred. No hands in view. Accurate left-eye zigzag to nostril (image right), red slash on the cheek under it, small swatch beneath the other eye and light brush at jaw. Dynamic light. This is a real face framed by a practical machine. Instant of true human observation, tactile light and sparing strong colour, atmosphere of a very good independent feature on 35mm negative, natural optical contrast, genuine skin with pores and fine hair. No text, symbols, logos or visible signs, no borders or montage. Single full-bleed photographic image at native resolution.",
+    "refs": [
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "d0a984729baa795f85480e4b3df3dd7c048e247f37085c0d4090dbdf311f5303"
+  },
+  {
+    "id": "spin-quarter",
+    "file": "spin-quarter.webp",
+    "age": 28,
+    "group": "At the dryer",
+    "width": 1024,
+    "height": 1536,
+    "title": "Small change",
+    "caption": "His record was a minute and a half. Then she learnt to do the voice.",
+    "alt": "Cody balances a silver coin on the end of his nose against a dark teal wall.",
+    "angle": "Right profile, chin raised",
+    "prompt": "One new exceptionally realistic cinematic colour photograph of Cody, an androgynous 28-year-old indie performer. Same individual as the first photograph, preserve this exact bone structure, age, asymmetrical hand-painted red facial markings, shaggy platinum hair with dark roots, short shaved blue at the LEFT temple, long loose lock on the RIGHT, silver discs suspended in thin silver hoop earrings and clear grey-blue eyes. Change wardrobe completely. A plain, soft pale butter-yellow crew-neck short sleeve cotton T-shirt, loose black work jeans and old black canvas high tops with white soles. Old Chicago coin laundry on a rainy evening, pale duck egg blue enamel walls, yellow moulded chairs, little black and white square tiles, chrome front-loaders. Vertical 2:3, at eye level, the same perfect right profile as reference 1 looking RIGHT. Only short red stroke under visible eye, long hair at this temple, thin brush on jaw. Cody with a poker face trying to impress an off camera friend, balancing a single silver quarter flat ON THE VERY TIP OF THE NOSE, chin lifted steeply, pupils looking upward, lips slightly pursed. No hands. Frame his entire head at a jaunty diagonal and his throat, a hint of yellow t-shirt at the bottom, against the deep teal negative space of a textured wall. A coin is one small real thin round coin balanced horizontally almost edge-on on his upturned nose. Funny and delicate like an observed moment on a long wait. Warm sidelight skims metal. Instant of true human observation, tactile light and sparing strong colour, atmosphere of a very good independent feature on 35mm negative, natural optical contrast, genuine skin with pores and fine hair. No text, symbols, logos or visible signs, no borders or montage. Single full-bleed photographic image at native resolution.",
+    "refs": [
+      "angle-right.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "6b1fa6e6a48a5242a31585139e86711a59f88d5f7555ee69a1e0376722bf6bdc"
+  },
+  {
+    "id": "spin-listen",
+    "file": "spin-listen.webp",
+    "age": 28,
+    "group": "At the dryer",
+    "width": 1024,
+    "height": 1536,
+    "title": "Bird call",
+    "caption": "He knows this particular magpie. They’ve shared a sandwich.",
+    "alt": "Leaning against the brushed metal, Cody shuts his eyes. There is a smudge on the tip of his nose.",
+    "angle": "Left profile, eyes shut",
+    "prompt": "One new exceptionally realistic cinematic colour photograph of Cody, an androgynous 28-year-old indie performer. Same individual as the first photograph, preserve this exact bone structure, age, asymmetrical hand-painted red facial markings, shaggy platinum hair with dark roots, short shaved blue at the LEFT temple, long loose lock on the RIGHT, silver discs suspended in thin silver hoop earrings and clear grey-blue eyes. Change wardrobe completely. A plain, soft pale butter-yellow crew-neck short sleeve cotton T-shirt, loose black work jeans and old black canvas high tops with white soles. Old Chicago coin laundry on a rainy evening, pale duck egg blue enamel walls, yellow moulded chairs, little black and white square tiles, chrome front-loaders. Vertical 2:3, intimate observational side portrait. Head and shoulders. Cody in absolute LEFT profile facing left as in reference one, eyes gently shut in concentration, head tipped slightly forwards, ear almost against a tall brushed stainless steel side panel on the right of the frame, trying to locate the faintest possible noise. Keep a small air gap behind the earring. A thin, slanting band of sun grazes the silver earring, blue temple fuzz, powder of hand-brushed zigzag, long eyelashes, fine freckles and a perfectly small dark smear of machine grease on the very tip of the nose. Large pool of deep blue empty space in front of the face. No visible hands. So close we can hear the muffled voice. Instant of true human observation, tactile light and sparing strong colour, atmosphere of a very good independent feature on 35mm negative, natural optical contrast, genuine skin with pores and fine hair. No text, symbols, logos or visible signs, no borders or montage. Single full-bleed photographic image at native resolution.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "87cbeea617023f43164836f000b224b52f1ebb09bec19865e739d8f0f7a9cf1e"
+  },
+  {
+    "id": "spin-thread",
+    "file": "spin-thread.webp",
+    "age": 28,
+    "group": "At the dryer",
+    "width": 1024,
+    "height": 1536,
+    "title": "A loose end",
+    "caption": "Claudia winds it round a finger. Two turns, three, four. Something on the other side gives a little tug.",
+    "alt": "Red yarn hangs from the lower rim of Cody’s silver earring and brushes the collar of his yellow shirt.",
+    "angle": "Rear left three-quarter, ear detail",
+    "prompt": "One new exceptionally realistic cinematic colour photograph of Cody, an androgynous 28-year-old indie performer. Same individual as the first photograph, preserve this exact bone structure, age, asymmetrical hand-painted red facial markings, shaggy platinum hair with dark roots, short shaved blue at the LEFT temple, long loose lock on the RIGHT, silver discs suspended in thin silver hoop earrings and clear grey-blue eyes. Change wardrobe completely. A plain, soft pale butter-yellow crew-neck short sleeve cotton T-shirt, loose black work jeans and old black canvas high tops with white soles. Old Chicago coin laundry on a rainy evening, pale duck egg blue enamel walls, yellow moulded chairs, little black and white square tiles, chrome front-loaders. Strong 2:3 vertical. A luminous sharply detailed close study of the back and LEFT side of Cody's head, the angle of the reference perfectly matched with left temple and disc earring, pale blue crop, cheek paint seen obliquely, side of the neck and round yellow shirt collar against the nape. A single bright red cotton thread is CAUGHT on the very bottom of the small round silver hoop earring, dangling down in one irregular zigzag hairline nearly to the shoulder. Sparkling out of focus droplets on glass behind him. No hands. Sheer tactile beauty. Long lens, focus on real skin, fibres of the red yarn and tiny metal hinge. Instant of true human observation, tactile light and sparing strong colour, atmosphere of a very good independent feature on 35mm negative, natural optical contrast, genuine skin with pores and fine hair. No text, symbols, logos or visible signs, no borders or montage. Single full-bleed photographic image at native resolution.",
+    "refs": [
+      "angle-left-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "d3880d33d83e65181e7e19243d4f3d5877a186df3706b735d28d225411e82433"
+  },
+  {
+    "id": "spin-repair",
+    "file": "spin-repair.webp",
+    "age": 28,
+    "group": "At the dryer",
+    "width": 1536,
+    "height": 1024,
+    "title": "First aid",
+    "caption": "“How did you manage that?” “I put the bloody line at exactly elbow height.”",
+    "alt": "Cody sits on the tiles with a dressing on one elbow. Claudia looks at him over her glasses, a green tin tucked under her arm.",
+    "angle": "Rear right three-quarter over the shoulder",
+    "prompt": "One new exceptionally realistic cinematic colour photograph of Cody, an androgynous 28-year-old indie performer. Same individual as the first photograph, preserve this exact bone structure, age, asymmetrical hand-painted red facial markings, shaggy platinum hair with dark roots, short shaved blue at the LEFT temple, long loose lock on the RIGHT, silver discs suspended in thin silver hoop earrings and clear grey-blue eyes. Change wardrobe completely. A plain, soft pale butter-yellow crew-neck short sleeve cotton T-shirt, loose black work jeans and old black canvas high tops with white soles. Old Chicago coin laundry on a rainy evening, pale duck egg blue enamel walls, yellow moulded chairs, little black and white square tiles, chrome front-loaders. A horizontal 3:2 film still with a surprising point of focus. Cody's RIGHT rear three-quarter view exactly as first photograph, only his nape, pale locks, bare upper arm and back in yellow foreground left. An ordinary little rectangle of white gauze stuck on with two crossed strips of faded tan tape at back of his elbow. In the crisp middle distance, his friend Claudia (the African American woman with round gold glasses and a high bun of dark locs from photo 2) sits sideways in a plastic yellow chair tucking a narrow green lunchbox under her arm. Same plum purple ringer shirt with fine white collar and blue jeans as second image. She is regarding him through the top of her glasses with her eyebrows raised as if ready to ask a very good question. Warm refracted afternoon sunlight in the foreground and cool damp blues behind her. Perspective from a low crouch. Carefully accurate anatomy. Only two people. Show their tender patience. Instant of true human observation, tactile light and sparing strong colour, atmosphere of a very good independent feature on 35mm negative, natural optical contrast, genuine skin with pores and fine hair. No text, symbols, logos or visible signs, no borders or montage. Single full-bleed photographic image at native resolution.",
+    "refs": [
+      "angle-right-rear.webp",
+      "move-playback.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "3b2fbcc995c5a98eac8ed0abc44d8cae7bab0c70d4f545b9ba5959077f583b63"
+  },
+  {
+    "id": "spin-soap",
+    "file": "spin-soap.webp",
+    "age": 28,
+    "group": "At the dryer",
+    "width": 1024,
+    "height": 1536,
+    "title": "A clear day",
+    "caption": "He keeps Chicago in the air for a full eight seconds.",
+    "alt": "Cody purses his lips. The laundry windows and the setting sun are reflected in one big soap bubble.",
+    "angle": "Front, slight low angle",
+    "prompt": "One new exceptionally realistic cinematic colour photograph of Cody, an androgynous 28-year-old indie performer. Same individual as the first photograph, preserve this exact bone structure, age, asymmetrical hand-painted red facial markings, shaggy platinum hair with dark roots, short shaved blue at the LEFT temple, long loose lock on the RIGHT, silver discs suspended in thin silver hoop earrings and clear grey-blue eyes. Change wardrobe completely. A plain, soft pale butter-yellow crew-neck short sleeve cotton T-shirt, loose black work jeans and old black canvas high tops with white soles. Old Chicago coin laundry on a rainy evening, pale duck egg blue enamel walls, yellow moulded chairs, little black and white square tiles, chrome front-loaders. Very tactile and immersive 2:3 vertical substantial head-and-shoulders portrait with the camera slightly below eye level. Cody caught in the act of blowing just ONE large iridescent soap bubble floating a couple of inches in front of his gently pursed lips. Rapt and hopeful, both eyes OPEN, gaze converging naturally on the bubble. No wand, hands out of frame. Both extremely sharp bubble and face, particularly both eyes. Hair in backlight, tiny white specs of foam on his eyelashes and a single delicious orb with a rainbow of the windows and lights reflected in it broad against the dark teal wall. Late sunset pouring in. Hint of a washing machine in background. Portrait of a practical joker who is about to be disappointed. Instant of true human observation, tactile light and sparing strong colour, atmosphere of a very good independent feature on 35mm negative, natural optical contrast, genuine skin with pores and fine hair. No text, symbols, logos or visible signs, no borders or montage. Single full-bleed photographic image at native resolution.",
+    "refs": [
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "b23206a8d95a8ae76e7c97ee574fdb136fe0a11140dfcb487a17d69f374c423c"
+  },
+  {
+    "id": "spin-fold",
+    "file": "spin-fold.webp",
+    "age": 28,
+    "group": "At the dryer",
+    "width": 1536,
+    "height": 1024,
+    "title": "Your end",
+    "caption": "“Come towards me.” Which would have worked if only one of them had said it.",
+    "alt": "Claudia and Cody crouch, laughing, each holding an end of a white sheet that billows up between them.",
+    "angle": "Left profile, two people, floor level",
+    "prompt": "One new exceptionally realistic cinematic colour photograph of Cody, an androgynous 28-year-old indie performer. Same individual as the first photograph, preserve this exact bone structure, age, asymmetrical hand-painted red facial markings, shaggy platinum hair with dark roots, short shaved blue at the LEFT temple, long loose lock on the RIGHT, silver discs suspended in thin silver hoop earrings and clear grey-blue eyes. Change wardrobe completely. A plain, soft pale butter-yellow crew-neck short sleeve cotton T-shirt, loose black work jeans and old black canvas high tops with white soles. Old Chicago coin laundry on a rainy evening, pale duck egg blue enamel walls, yellow moulded chairs, little black and white square tiles, chrome front-loaders. Photojournalism. Camera really low looking up from floor level at two friends on opposite sides of the frame. Cody on the RIGHT in near-perfect left profile with red jagged paint over left eye and broad brush on jaw, his African American friend Claudia on LEFT in purple ringer t shirt and blue jeans, exactly as in second photo with high bun of locs and round gold wire glasses. They are folding a freshly laundered plain white bedsheet together, one at each end. Sheet billows like a breaking wave, plunging towards the lens, a luscious sweep of translucent cotton. Two heads above it, unposed burst of laughter as a corner escapes. At the crest a sliver of evening sky through a high window. Wide 3:2 horizontal, wide angle lens with beautiful soft halation. A moment of pure silly joy. Instant of true human observation, tactile light and sparing strong colour, atmosphere of a very good independent feature on 35mm negative, natural optical contrast, genuine skin with pores and fine hair. No text, symbols, logos or visible signs, no borders or montage. Single full-bleed photographic image at native resolution.",
+    "refs": [
+      "angle-left.webp",
+      "move-playback.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "b29b126600049e7cdd5d418514c92a5c8b905387fe56fb4270a2af0da8de76f9"
+  },
+  {
+    "id": "spin-drizzle",
+    "file": "spin-drizzle.webp",
+    "age": 28,
+    "group": "The laundry",
+    "width": 1536,
+    "height": 1024,
+    "title": "The good towels",
+    "caption": "“You brought the good towels?” “I brought the dry ones. It’s a long way from the rink.”",
+    "alt": "Behind a rain-streaked window Cody strides past a row of yellow chairs with a white basket in both arms. A bright red sock rides on top of the towels.",
+    "angle": "Full length, left profile through wet glass",
+    "prompt": "A brand-new standalone candid colour photograph of the same fictional androgynous performer Cody at age 28. Preserve precise facial proportions, skin texture, blue-grey eyes, the asymmetrical platinum shag with dark roots, long white lock on his own right side, cropped petrol blue ONLY on his own left temple, silver disc in a thin silver hoop on each ear. Match his matte crimson brushwork exactly to reference one. Change costume to plain soft butter yellow cotton short sleeve crew-neck T-shirt, loose black work jeans and high-top black canvas sneakers with white rubber toes and white soles. Nothing else.  Chicago, an old coin laundry with glazed duck egg blue enamel walls, small black and white square checkerboard floor tiles, banks of chrome front-loading washers and dryers, long yellow resin seats. Early evening outside is deep rainy blue. Warm overhead tube light inside. Well-loved surfaces, no legible signage or graphic overlays, never a watermark. Reportage, sensitive and sharply observed humour. Natural colour and skin, rich film grain. True photographic realism. No beauty treatment. One image full bleed at native resolution. Second photo supplies build and body only. A wide landscape 3:2 night street photograph shot from the pavement looking straight through a very large rain-speckled front window. A single warm, detailed figure of Cody in strict LEFT profile, facing frame LEFT. Blue temple, red zigzag round his visible eye, separate flat cheek slash as in photo. He has just slipped through the door at far right and strides quickly to the left, balancing a very large white ventilated rectangular plastic laundry basket of pale towels against his belly with both arms. Walking forward with a determined lean against the weight. One sock is on top, bright scarlet ribbed cotton. See the whole person, boots off, canvas sneakers on, with enough room for him to walk into the frame. The left two fifths of the picture are crossed by the dreamy reflection of pink lights from a passing bus. A dark metal mullion to the right, shiny wet window sill just visible across the lower edge of the frame. Leave a CLEAR gap in the reflections over the eyes and basket. Clean 50mm lens. The only person is Cody, unaware of camera.",
+    "refs": [
+      "angle-left.webp",
+      "angle-whole-left.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "1b0cba40713a2590ecbc7e1ab80790ab86828106b6e479182dd7ce307e7f1702"
+  },
+  {
+    "id": "spin-sift",
+    "file": "spin-sift.webp",
+    "age": 28,
+    "group": "The laundry",
+    "width": 1024,
+    "height": 1536,
+    "title": "Inventory",
+    "caption": "He checks the bottom twice. Once for the sock and once because Claudia is watching.",
+    "alt": "Cody sits hunched over a white basket between his knees, both hands buried in towels. His brows draw together and his lips purse.",
+    "angle": "High angle, front",
+    "prompt": "A brand-new standalone candid colour photograph of the same fictional androgynous performer Cody at age 28. Preserve precise facial proportions, skin texture, blue-grey eyes, the asymmetrical platinum shag with dark roots, long white lock on his own right side, cropped petrol blue ONLY on his own left temple, silver disc in a thin silver hoop on each ear. Match his matte crimson brushwork exactly to reference one. Change costume to plain soft butter yellow cotton short sleeve crew-neck T-shirt, loose black work jeans and high-top black canvas sneakers with white rubber toes and white soles. Nothing else.  Chicago, an old coin laundry with glazed duck egg blue enamel walls, small black and white square checkerboard floor tiles, banks of chrome front-loading washers and dryers, long yellow resin seats. Early evening outside is deep rainy blue. Warm overhead tube light inside. Well-loved surfaces, no legible signage or graphic overlays, never a watermark. Reportage, sensitive and sharply observed humour. Natural colour and skin, rich film grain. True photographic realism. No beauty treatment. One image full bleed at native resolution. Vertical close 2:3 on a 45mm lens at an incisive high angle looking slightly down at Cody's face as he sits on a yellow seat bent forward fishing through a large white plastic ventilated clothes basket between his knees. Cold overhead bounce in the hair and a warm glow from an open laundry machine just out of frame to his left. Cody looks down with heavy brows, the exasperated pursed lips of somebody on a second search through the same towels. His two bare forearms part a pile of rumpled off-white cotton towels and one apricot towel, both hands buried deep in the towels. White basket rim visible. Faint cream lint floating. Camera looking frontally down over the towels. Match the first photograph, his left blue temple and crimson bolt wrapping his left eye to nostril on viewer's RIGHT, long lock and short red cheek brush on viewer's LEFT. Only one person, eyes on the bottom of the basket, keep all the hair and his entire face in frame. Cropped just above the knees. Background occupied entirely by a sweep of warm yellow plastic seat and pools of alternating black and white small square tiles.",
+    "refs": [
+      "angle-above.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "0e8fe1a0140187eeafdbe29c577f59f1b3952a7466756a452f07ef95d53794f3"
+  },
+  {
+    "id": "spin-skirting",
+    "file": "spin-skirting.webp",
+    "age": 28,
+    "group": "The laundry",
+    "width": 1536,
+    "height": 1024,
+    "title": "The witness",
+    "caption": "‘Did you see which way he went?’ The witness moves a little when Cody breathes.",
+    "alt": "Cody rests his chin on the checked tiles, his long white lock touching the floor. A little ball of fluff sits at the dark gap beneath the washer.",
+    "angle": "Floor level, right profile",
+    "prompt": "A brand-new standalone candid colour photograph of the same fictional androgynous performer Cody at age 28. Preserve precise facial proportions, skin texture, blue-grey eyes, the asymmetrical platinum shag with dark roots, long white lock on his own right side, cropped petrol blue ONLY on his own left temple, silver disc in a thin silver hoop on each ear. Match his matte crimson brushwork exactly to reference one. Change costume to plain soft butter yellow cotton short sleeve crew-neck T-shirt, loose black work jeans and high-top black canvas sneakers with white rubber toes and white soles. Nothing else.  Chicago, an old coin laundry with glazed duck egg blue enamel walls, small black and white square checkerboard floor tiles, banks of chrome front-loading washers and dryers, long yellow resin seats. Early evening outside is deep rainy blue. Warm overhead tube light inside. Well-loved surfaces, no legible signage or graphic overlays, never a watermark. Reportage, sensitive and sharply observed humour. Natural colour and skin, rich film grain. True photographic realism. No beauty treatment. One image full bleed at native resolution. A 3:2 horizontal single photograph. The camera is on the tiled floor at exactly 4cm. Ultra low, poignant, tight close side portrait. Cody is sprawled out lying on his front on the laundromat floor to peer at the half inch slot of blackness underneath the very base of one enormous old steel washer, on frame RIGHT. A single small white fluff ball between the gap and his nose. Show the left part of the photograph filled with the head of Cody in RIGHT profile nose pointing RIGHT. His chin almost touching the black and white tiles, head kept level and his eyes narrowing at the mysterious gap. Gravity draws his white hair lock and dangling silver disc toward the floor, subtle mirage of the discs in the glossy tile. Tip of the nose 6 inches from the washer. Copy short red cheek stroke and hair thin line along jaw exactly, NO BLUE visible in this angle. A fleeting speck of warm orange light in the eye. Close crop just part of one yellow shoulder at left edge, no hands visible. A few scratches on the metal. A row of yellow seats recedes into blur in the upper background. No one else.",
+    "refs": [
+      "angle-right.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "a923cea9fb28e90975ad854a7eb23ad4e4b36e4ee97d80170a2d314e77a1aff9"
+  },
+  {
+    "id": "spin-operator",
+    "file": "spin-operator.webp",
+    "age": 28,
+    "group": "The laundry",
+    "width": 1536,
+    "height": 1024,
+    "title": "Person to person",
+    "caption": "‘Yes, I’ve got him right here. He says it’s your turn to come and get him.’",
+    "alt": "Claudia holds a red sock to her ear like a telephone. Across the folding table Cody looks sideways at her and tries to keep a straight face.",
+    "angle": "Two friends at eye level, three-quarter left",
+    "prompt": "A brand-new standalone candid colour photograph of the same fictional androgynous performer Cody at age 28. Preserve precise facial proportions, skin texture, blue-grey eyes, the asymmetrical platinum shag with dark roots, long white lock on his own right side, cropped petrol blue ONLY on his own left temple, silver disc in a thin silver hoop on each ear. Match his matte crimson brushwork exactly to reference one. Change costume to plain soft butter yellow cotton short sleeve crew-neck T-shirt, loose black work jeans and high-top black canvas sneakers with white rubber toes and white soles. Nothing else. Claudia is his best friend, an African American woman aged 28, match the last reference exactly. Warm dark skin, thin gold round wire glasses, dark locs piled high in a bun with a couple of loose tendrils at her ears, plum purple ringer T-shirt with narrow white neckband, blue jeans.  Chicago, an old coin laundry with glazed duck egg blue enamel walls, small black and white square checkerboard floor tiles, banks of chrome front-loading washers and dryers, long yellow resin seats. Early evening outside is deep rainy blue. Warm overhead tube light inside. Well-loved surfaces, no legible signage or graphic overlays, never a watermark. Reportage, sensitive and sharply observed humour. Natural colour and skin, rich film grain. True photographic realism. No beauty treatment. One image full bleed at native resolution. A medium close horizontal 3:2 publicity photograph, a two-shot around 60mm from folding table height. Claudia on frame LEFT stands beside a high stack of soft folded white towels, looking across at Cody as she talks into a single adult size vivid red ribbed sock as if it were an old fashioned telephone receiver. The cuff is pressed to her right ear, its toe lolls down loose at her mouth. She holds the middle of the sock with her right hand. The deadpan earnestness of her expression makes the joke, lips parted as if saying 'Hold, please.' On the RIGHT, Cody in the exact three quarter view of reference 1 nearly bursts out laughing, giving Claudia the side eye. His eyebrows lift high. Crisp deep blue at his left temple, exact lightning bolt of paint and wide separate stroke. His mouth is very firmly closed to keep in a laugh. Sharp focus on both sets of eyes and the textured red sock. Cool blue window behind glass in soft focus. Flashes of gold on steel from warm pendant lights. Frame the two friends from mid chest up, with no extra hands. The second image is to match both people's expressions and features, ignore the bird, place and coat entirely.",
+    "refs": [
+      "angle-left-turn.webp",
+      "bird-company.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "362bebe02240748dcc25997fa1da8d978a5e363504566b13533195c0fa6ea69b"
+  },
+  {
+    "id": "spin-chairs",
+    "file": "spin-chairs.webp",
+    "age": 28,
+    "group": "The laundry",
+    "width": 1536,
+    "height": 1024,
+    "title": "The next train",
+    "caption": "The first train goes by. Then the one they said they’d get.",
+    "alt": "Seen from behind, Cody and Claudia take the two middle yellow seats between banks of silver machines. A train passes the big wet window above them.",
+    "angle": "Wide rear view, seated pair",
+    "prompt": "A brand-new standalone candid colour photograph of the same fictional androgynous performer Cody at age 28. Preserve precise facial proportions, skin texture, blue-grey eyes, the asymmetrical platinum shag with dark roots, long white lock on his own right side, cropped petrol blue ONLY on his own left temple, silver disc in a thin silver hoop on each ear. Match his matte crimson brushwork exactly to reference one. Change costume to plain soft butter yellow cotton short sleeve crew-neck T-shirt, loose black work jeans and high-top black canvas sneakers with white rubber toes and white soles. Nothing else. Claudia is his best friend, an African American woman aged 28, match the last reference exactly. Warm dark skin, thin gold round wire glasses, dark locs piled high in a bun with a couple of loose tendrils at her ears, plum purple ringer T-shirt with narrow white neckband, blue jeans.  Chicago, an old coin laundry with glazed duck egg blue enamel walls, small black and white square checkerboard floor tiles, banks of chrome front-loading washers and dryers, long yellow resin seats. Early evening outside is deep rainy blue. Warm overhead tube light inside. Well-loved surfaces, no legible signage or graphic overlays, never a watermark. Reportage, sensitive and sharply observed humour. Natural colour and skin, rich film grain. True photographic realism. No beauty treatment. One image full bleed at native resolution. Wide horizontal 3:2 hero image, very still, almost perfectly symmetrical, concentrated yellow and plum at the centre of a sea of soft blue and pearl. Frame from directly behind two friends seen small but clearly detailed, sitting side by side in the middle two seats of a continuous horizontal run of six moulded yellow plastic chairs mounted on one black beam on tubular steel legs. Camera 4 metres behind them at nape level. Cody sits to the viewer's left, his blue crop to our LEFT as in the nape photo, white lock on our RIGHT. Claudia to the viewer's right, her head tilts very slightly towards him as they look out through a wide square shop window to a rainy evening blue elevated Chicago train passing with windows lit, softly motion blurred. Backs absolutely towards us, we see the backs of their ears and heels only, hands in laps, no faces. They have the entire shop to themselves. Repeating banks of polished steel commercial washers on BOTH left and right edges extending towards that window in strict linear perspective, repeated golden overhead lights in two rows, a beautiful rhythm of gleaming circles. Lots of reflective small black and white square floor tiles in foreground. A damp trail of shoe prints. Honest detail and real-life wear. Barely theatrical. Use reference two only for Cody's physical proportions, ignore the coat, and the last for Claudia alone.",
+    "refs": [
+      "angle-rear.webp",
+      "angle-whole-rear.webp",
+      "move-playback.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "4d17c1400be1091ff8a564913fd9f1acc6a1af0668f05f0768ba7b41b717c0dd"
+  },
+  {
+    "id": "spin-snooze",
+    "file": "spin-snooze.webp",
+    "age": 28,
+    "group": "The laundry",
+    "width": 1536,
+    "height": 1024,
+    "title": "Five more minutes",
+    "caption": "Claudia folds a receipt twice and slips it under the short leg. The bench stops rocking.",
+    "alt": "Cody sleeps across the yellow seats with his cheek against a heap of cream towels. A little radio sits by his head, its aerial up.",
+    "angle": "Full length, lying on his left side",
+    "prompt": "A brand-new standalone candid colour photograph of the same fictional androgynous performer Cody at age 28. Preserve precise facial proportions, skin texture, blue-grey eyes, the asymmetrical platinum shag with dark roots, long white lock on his own right side, cropped petrol blue ONLY on his own left temple, silver disc in a thin silver hoop on each ear. Match his matte crimson brushwork exactly to reference one. Change costume to plain soft butter yellow cotton short sleeve crew-neck T-shirt, loose black work jeans and high-top black canvas sneakers with white rubber toes and white soles. Nothing else.  Chicago, an old coin laundry with glazed duck egg blue enamel walls, small black and white square checkerboard floor tiles, banks of chrome front-loading washers and dryers, long yellow resin seats. Early evening outside is deep rainy blue. Warm overhead tube light inside. Well-loved surfaces, no legible signage or graphic overlays, never a watermark. Reportage, sensitive and sharply observed humour. Natural colour and skin, rich film grain. True photographic realism. No beauty treatment. One image full bleed at native resolution. Horizontal 3:2, a delicate full length candid photograph of Cody fast asleep between loads, stretched out on his side on a long row of six empty moulded yellow plastic chairs bolted together on a black rail on steel legs. Arms wrapped around one fluffy bundle of clean cream towels, which he is also using as a pillow. Tight folds of cotton, his hands tucked from view beneath the towels. In his sleep he has gradually hauled his legs up onto the chairs. Slightly bent knees, one scuffed high-top sneaker loose against the heel of the other. His head on frame RIGHT, both feet on frame LEFT. His face towards us like reference one with his RIGHT cheek clearly visible, long pale lock, short red brush under the closed right eye, faint trace of red along the near jaw and that very distinctive lightning bolt on the far side of his face. No extra people. Camera level, at the height of the seats from 2.7 metres away. Hard small orange beam of low light falls on the long dishevelled hair. Behind the row of chairs, a calm expanse of slightly chipped duck egg blue enamel wall. A small pocket transistor radio, vintage black with a studded aluminium grill and one telescoping chrome aerial tilted up, sits by his head on an otherwise empty chair at the right. A little folded paper under one foot of the bench to stop it rocking. A sympathetic study of adult exhaustion, faintly comic. Keep the clothes as specified in writing, use image 2 for body proportions only.",
+    "refs": [
+      "angle-right-turn.webp",
+      "angle-whole-right.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "3f85ada027cce01617768f6d19c88a5ba31e25fd28f92885513488ab03e06012"
+  },
+  {
+    "id": "spin-lint",
+    "file": "spin-lint.webp",
+    "age": 28,
+    "group": "Across the water",
+    "width": 1536,
+    "height": 1024,
+    "title": "The bend",
+    "caption": "He knew that bend. He’d come off his bike there twice.",
+    "alt": "Over Cody’s shoulder, the open dryer leads straight out onto a sunny red dirt track lined with white gums. One curled leaf lies on the steel rim.",
+    "angle": "Rear, over the shoulder",
+    "prompt": "A new high-resolution unretouched editorial photograph with the vitality, tonal range and subtle grain of medium format colour negative shot on location. No type, logos, labels, illustrative effects, split panels or watermark. Match the fictional musician Cody, androgynous, aged 28, wiry, from the first reference. Same bone structure, skin texture and asymmetric platinum shag with dark roots. Cody's left temple is cropped short and petrol blue. Long wispy platinum lock by his right jaw. A silver disc suspended inside a delicate thin silver hoop at each ear. Today he wears only a plain slightly loose butter-yellow short sleeve cotton crew-neck T-shirt, loose washed-black work jeans and black canvas high-top trainers with white soles. No coat, no hoodie. Horizontal 3:2. Surreal documentary, completely convincing practical lighting. We are just behind Cody's shoulders. His head in the left third of frame and the opening of a very large commercial tumble dryer in the right two thirds. Camera square on to the back of his head, the tousled hair exactly like the reference, blue on viewer left, long lock on viewer right. Both earrings. He has bent down in fascination to look inside. His face invisible. The laundromat in Chicago is quiet, lit by a soft warm tube and a touch of blue wet dusk on the metal. Duck-egg enamel panels. The glass door of the big front loader swings open to the right of frame. A great circular opening with an inner ring of perforated brushed stainless steel. Peer through this short cylinder like a tunnel. At its far end, in place of the back of the dryer, is a breathtakingly clear, perfectly real view into bright Western Australian summer, a red dirt track snaking through white-trunked eucalypts under blue sky. Blinding hot sunlight falls through it and catches the edge of his ear and crown. A single curled dry gum leaf rests on the lip of the dryer in the immediate foreground. Frame tightly, crop at shoulder blades, hands outside frame. No other people, no signage or light effects. The only impossible thing is the hot sunny outdoor view through the machine.",
+    "refs": [
+      "angle-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "d41d5359f6f83ce34b412ac426d372908daa43a4a6e91a66a628be83049102a8"
+  },
+  {
+    "id": "spin-breeze",
+    "file": "spin-breeze.webp",
+    "age": 28,
+    "group": "Across the water",
+    "width": 1024,
+    "height": 1536,
+    "title": "The first gust",
+    "caption": "He’d come for a sock. He stayed for the wind.",
+    "alt": "Cody tips his face up and shuts his eyes. His hair lifts in the wind between long rows of white sheets hung out among the gums.",
+    "angle": "Right three-quarter, low angle",
+    "prompt": "A new high-resolution unretouched editorial photograph with the vitality, tonal range and subtle grain of medium format colour negative shot on location. No type, logos, labels, illustrative effects, split panels or watermark. Match the fictional musician Cody, androgynous, aged 28, wiry, from the first reference. Same bone structure, skin texture and asymmetric platinum shag with dark roots. Cody's left temple is cropped short and petrol blue. Long wispy platinum lock by his right jaw. A silver disc suspended inside a delicate thin silver hoop at each ear. Today he wears only a plain slightly loose butter-yellow short sleeve cotton crew-neck T-shirt, loose washed-black work jeans and black canvas high-top trainers with white soles. No coat, no hoodie. Exact dry brush strokes in brick crimson, a zigzag around his left eye from temple to nostril with a separate broad slash on the same cheek, and on his right side just a short under-eye mark and thin faint sweep of paint along the right jaw. Dark brows, grey-blue eyes. In the hills east of Perth in Western Australia, dry summer at high noon in an orchard clearing with red laterite soil and pale-trunked eucalyptus trees. Natural strong light, intense blue sky, honest textures. An ecstatic vertical 2:3 portrait. Low angle, 50mm medium close-up, from halfway down his chest to clear blue sky a handspan above the crown. Cody stands on a path among long rows of freshly washed white cotton sheets on primitive wire clotheslines secured by wooden pegs, the sun shining through them. His face fills the middle of the frame, in slight three-quarter view towards frame right as in first reference. He has tilted his head back into the warm wind with his eyes shut. A nearly imperceptible half-smile, as if the wind is something he left behind years ago. Flutter of platinum hair lifted straight up and away by a sudden gust. Little silver discs swinging a little in the same direction. One billowing sheet rises in a perfect wave behind him to catch the sun. Honest fine skin, texture and light on cheekbones, filtered overhead sun and room for blue shadows in eye sockets and collar. Hands outside frame. No other people.",
+    "refs": [
+      "angle-right-turn.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "f7555f460a387266d04fbfe2ceee1d22a10f10243cf2259643f275e2eadad1da"
+  },
+  {
+    "id": "spin-shout",
+    "file": "spin-shout.webp",
+    "age": 28,
+    "group": "Across the water",
+    "width": 1536,
+    "height": 1024,
+    "title": "Long distance",
+    "caption": "“I CAN SEE THE HILLS FROM HERE!” Very softly, Claudia said, “I can hear you fine.”",
+    "alt": "With his eye screwed up and his mouth wide open, Cody calls through a gap in the sheets. The shadows of two pegs fall across the white cotton.",
+    "angle": "Left profile, calling",
+    "prompt": "A new high-resolution unretouched editorial photograph with the vitality, tonal range and subtle grain of medium format colour negative shot on location. No type, logos, labels, illustrative effects, split panels or watermark. Match the fictional musician Cody, androgynous, aged 28, wiry, from the first reference. Same bone structure, skin texture and asymmetric platinum shag with dark roots. Cody's left temple is cropped short and petrol blue. Long wispy platinum lock by his right jaw. A silver disc suspended inside a delicate thin silver hoop at each ear. Today he wears only a plain slightly loose butter-yellow short sleeve cotton crew-neck T-shirt, loose washed-black work jeans and black canvas high-top trainers with white soles. No coat, no hoodie. Exact dry brush strokes in brick crimson, a zigzag around his left eye from temple to nostril with a separate broad slash on the same cheek, and on his right side just a short under-eye mark and thin faint sweep of paint along the right jaw. Dark brows, grey-blue eyes. In the hills east of Perth in Western Australia, dry summer at high noon in an orchard clearing with red laterite soil and pale-trunked eucalyptus trees. Natural strong light, intense blue sky, honest textures. Tight landscape 3:2 profile, shot at shoulder height with the gentle compression of a portrait lens. A dense run of white sheets pegged onto long parallel clotheslines has filled the clearing. A dark slit in a wall of laundry, two brilliant white sunlit billows at either side of frame. Cody is poking his head sideways out of the gap to call across the hills to someone off camera, mouth open wide, one eye screwed up, joy and considerable effort. Nose points to the LEFT edge of frame, body hidden except one yellow shoulder. NO hands. Keep the exact left face, red angular paint on the visible eye and cheek, blue temple and silver ear disc, wind lifting the shock of white hair. A pale shadow of a pair of wooden clothes pegs on the sheet to the left. The sun ricochets off the sheets, bathing his face in soft white daylight. No other person. Crisp wet lip, plausible natural teeth and fine facial hair, spontaneous private ridiculousness.",
+    "refs": [
+      "angle-left.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "ef53af69c62621224f6afd820b4f9e13e6e146ffe5384b0771730c4701dfacab"
+  },
+  {
+    "id": "spin-district",
+    "file": "spin-district.webp",
+    "age": 28,
+    "group": "Across the water",
+    "width": 1536,
+    "height": 1024,
+    "title": "Found property",
+    "caption": "“How will I know which one?” he said. “Easy,” said Claudia. “It’s red.”",
+    "alt": "Cody stands on a red dirt track with his hands in his pockets. Hundreds of red socks hang on lines that run all the way down the valley between the gums.",
+    "angle": "Full length, rear, wide",
+    "prompt": "A new high-resolution unretouched editorial photograph with the vitality, tonal range and subtle grain of medium format colour negative shot on location. No type, logos, labels, illustrative effects, split panels or watermark. Match the fictional musician Cody, androgynous, aged 28, wiry, from the first reference. Same bone structure, skin texture and asymmetric platinum shag with dark roots. Cody's left temple is cropped short and petrol blue. Long wispy platinum lock by his right jaw. A silver disc suspended inside a delicate thin silver hoop at each ear. Today he wears only a plain slightly loose butter-yellow short sleeve cotton crew-neck T-shirt, loose washed-black work jeans and black canvas high-top trainers with white soles. No coat, no hoodie. In the hills east of Perth in Western Australia, dry summer at high noon in an orchard clearing with red laterite soil and pale-trunked eucalyptus trees. Natural strong light, intense blue sky, honest textures. A breathtaking landscape-format 3:2 wide shot made standing a little above Cody, 35mm lens. The discovery. Cody alone, framed fully, from hair to shoes in the lower third of the frame surveying a valley. We are exactly behind him as shown, no face visible. His entire figure takes up 40 percent of the picture height. He stands stock still on a worn red dirt track between the clotheslines, hands tucked deep into the side pockets of his faded black work trousers. His shadow cast crisply on the track. In this broad open clearing, hundreds and hundreds of individual real red socks are pegged up to dry in dozens of neat rows. They are all slightly different lengths, heels, toes, shades of red. Each sock is NORMAL SIZE, pegged by its cuff to a taut wire with a single small wooden spring peg and dangling, each a little L shape with a real heel. Some rows are visible immediately beside him at shoulder height, tied between rough grey timber posts. Behind them, ranks and ranks of red socks disappear down the hill and among the eucalyptus trees. Strong sense of depth and scale. Red against eucalyptus green. The image reads like an extraordinary landscape photograph of an installation. Avoid bunting or pennants. No sheets or buildings. No other person.",
+    "refs": [
+      "angle-whole-rear.webp",
+      "angle-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "a9483e81879d1147f132b2e52abf99ac9e61f5480fda4a914a6d3e3803b210e5"
+  },
+  {
+    "id": "spin-matchstick",
+    "file": "spin-matchstick.webp",
+    "age": 28,
+    "group": "Across the water",
+    "width": 1024,
+    "height": 1536,
+    "title": "Personal best",
+    "caption": "In the time it took Claudia to find another quarter he got his record up to eleven seconds.",
+    "alt": "Lying in dry grass beside one red sock, Cody goes cross-eyed to watch a wooden peg balanced across his nose.",
+    "angle": "Overhead, face up",
+    "prompt": "A new high-resolution unretouched editorial photograph with the vitality, tonal range and subtle grain of medium format colour negative shot on location. No type, logos, labels, illustrative effects, split panels or watermark. Match the fictional musician Cody, androgynous, aged 28, wiry, from the first reference. Same bone structure, skin texture and asymmetric platinum shag with dark roots. Cody's left temple is cropped short and petrol blue. Long wispy platinum lock by his right jaw. A silver disc suspended inside a delicate thin silver hoop at each ear. Today he wears only a plain slightly loose butter-yellow short sleeve cotton crew-neck T-shirt, loose washed-black work jeans and black canvas high-top trainers with white soles. No coat, no hoodie. Exact dry brush strokes in brick crimson, a zigzag around his left eye from temple to nostril with a separate broad slash on the same cheek, and on his right side just a short under-eye mark and thin faint sweep of paint along the right jaw. Dark brows, grey-blue eyes. In the hills east of Perth in Western Australia, dry summer at high noon in an orchard clearing with red laterite soil and pale-trunked eucalyptus trees. Natural strong light, intense blue sky, honest textures. Comical vertical 2:3 photograph. The straight-on camera is level with the chest of Cody, who is lying on his back, fully dressed on the parched ochre grass among fallen gum leaves. Camera pointing directly down at his face from directly overhead, 70mm lens. A single ordinary clean red wool crew sock lies completely flat on the ground close to his left ear, toe pointing straight up the image. On the very end of his own nose he balances ONE ordinary little wooden spring clothes peg. The peg lies flat horizontally across the tip of his nose, like a tiny moustache, resting by gravity with its jaws closed. His eyes open and focused on the precarious peg, lips pursed and chin tucked, utterly solemn concentration. An endearing and surreal sight. Hair fanned out on dry grass. Long pale lock on viewer left. The correct red zigzag on viewer right. Silver discs lying in the grass. Only his head, neck and shoulders in frame. No hands or other people. Soft-edged patch of tree shade falls across his hair, bright hot light on the surrounding grass. A precise analogue snapshot caught in a fraction of a second.",
+    "refs": [
+      "angle-front.webp",
+      "angle-left-turn.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "00b43999305d4daef90c001c679dc40f08031fcadda48b9821ba5804168224cd"
+  },
+  {
+    "id": "spin-twenty",
+    "file": "spin-twenty.webp",
+    "age": 28,
+    "group": "Across the water",
+    "width": 1536,
+    "height": 1024,
+    "title": "Which one?",
+    "caption": "She knows where his brother is now. She lets Cody tell her about the trip first.",
+    "alt": "Cody looks across an armful of red socks at a beaming Claudia in the coin laundry. A gum leaf is caught in his hair. Behind her, rain streaks the blue window.",
+    "angle": "Right profile, two-shot",
+    "prompt": "A new high-resolution unretouched editorial photograph with the vitality, tonal range and subtle grain of medium format colour negative shot on location. No type, logos, labels, illustrative effects, split panels or watermark. Match the fictional musician Cody, androgynous, aged 28, wiry, from the first reference. Same bone structure, skin texture and asymmetric platinum shag with dark roots. Cody's left temple is cropped short and petrol blue. Long wispy platinum lock by his right jaw. A silver disc suspended inside a delicate thin silver hoop at each ear. Today he wears only a plain slightly loose butter-yellow short sleeve cotton crew-neck T-shirt, loose washed-black work jeans and black canvas high-top trainers with white soles. No coat, no hoodie. Exact dry brush strokes in brick crimson, a zigzag around his left eye from temple to nostril with a separate broad slash on the same cheek, and on his right side just a short under-eye mark and thin faint sweep of paint along the right jaw. Dark brows, grey-blue eyes. The only other person is Cody's friend Claudia, the same Black American woman in the last photo, also aged 28. Match her dark brown skin, face, high loc bun, fine round gold glasses and plum cotton ringer tee with narrow white collar. Intimate high-end editorial landscape 3:2 two-shot with restrained magic realism, cinematic practical lighting. A moment just after the impossible. Inside an older Chicago coin laundry with brushed chrome front-loading machines, duck-egg enamel walls, out of focus blue rainy window at dusk and a single warm light on the faces. Claudia on the RIGHT in sharp three-quarter view looks at Cody with a thoroughly amused, admiring grin. She leans a little towards him. Cody on LEFT is in exact profile looking to the RIGHT at her, still sunlit from behind on his side by a strange shaft of warm bright Australian midday sun from out of frame. His right cheek facing us has only a short crimson brushstroke and fine jawline mark, with the platinum forelock hanging down, as in first reference. He has a large armful of loose red socks of all shapes and sizes, a ridiculous mountain of them pressed against his chest all the way to his chin. A single pale gum leaf sticks out of his tangled hair. His very straight face and wide eyes seem to ask 'which one?'. A tender moment of sincere mutual understanding. No one poses. Close crop at the chest so the overflowing mass of red socks entirely covers the lower foreground and all hands are out of frame. Eye contact is key. Avoid any lettering, signage or other people.",
+    "refs": [
+      "angle-right.webp",
+      "move-playback.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation.",
+    "sha256": "9a04e9d06ba85eace46f13b3a37643fcaa83fdab8a2ddf5b610b2428cfc7d459"
+  }
+]

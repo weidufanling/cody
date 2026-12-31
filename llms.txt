@@ -26,6 +26,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [Spin cycle at twenty-eight](SPIN.md)
+- [Spin cycle photographs and prompts](spin.json)
 - [Saturday rate at forty-five and twenty-eight](MOVE.md)
 - [Saturday rate photographs and prompts](move.json)
 - [Fixed point at forty-five](SKY.md)

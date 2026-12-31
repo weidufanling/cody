@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 PHOTO_SETS = {
+    "spin": dict(category="Spin cycle", prefix="spin", index="spin.json", age=28),
     "move": dict(category="Saturday rate", prefix="move", index="move.json", ages=(28,45)),
     "sky": dict(category="Fixed point", prefix="sky", index="sky.json", age=45),
     "bird": dict(category="Bird fare", prefix="bird", index="bird.json", age=28),
@@ -116,6 +117,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def spin():
+    """Spin cycle, photographed at twenty-eight."""
+    return photographs("spin")
 
 
 def move():
@@ -356,6 +362,17 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "spin":
+        earlier = {"Saturday rate": "move-playback.webp", "Bird fare": "bird-company.webp"}
+        valid.update(p["file"] for p in items if p["file"] == earlier.get(p.get("category")))
+        valid.intersection_update(manifest)
+        for name, photo in batch.items():
+            refs = photo.get("refs")
+            if (type(photo.get("age")) is not int or photo["age"] != info["age"]
+                    or not isinstance(refs, list) or not refs
+                    or not all(isinstance(f, str) and f in valid for f in refs)
+                    or len(set(refs)) != len(refs)):
+                raise ValueError(f"Check age and references for {name}.")
     if key == "move":
         # A later scene can echo a memory without drawing on the other sitting.
         expected = {"The fitting": 45, "Seventeen years earlier": 28, "Saturday morning": 45}

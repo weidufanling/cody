@@ -4,6 +4,14 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
+## Spin cycle
+
+[![A red sock on the lip of a steel drum. Framed by the opening, Cody leans in, mouth slightly open.](spin-porthole.webp)](SPIN.md)
+
+In a Chicago laundromat Claudia puts two red socks in the dryer. Cody goes to Western Australia to fetch the other one.
+
+[**See all 19 photographs**](https://weidu-cody.gzed9.chatgpt.site/#spin) · [Read One red sock and try a prompt](SPIN.md) · [Download photos and captions](Cody-Spin.zip) · [Image data](spin.json)
+
 ## Saturday rate
 
 [![Claudia tips her chin up, hands in the pockets of her teal trouser suit. Cody grins in astonishment under a spray of pink flowers by the white gate.](move-suit.webp)](MOVE.md)
@@ -123,14 +131,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [245 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [264 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **217 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point and 18 from Saturday rate. Four studies and 24 film stills bring the gallery to 245. Frame exports are counted separately.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **236 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate and 19 from Spin cycle. Four studies and 24 film stills bring the gallery to 264. Frame exports are counted separately.
 
 ## Run it at home
 
