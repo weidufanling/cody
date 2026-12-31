@@ -76,3 +76,7 @@ Try [a verdict in three shots](CRUMB.md#choosing-a-reference). Change Claudia’
 ## Working in pairs
 
 Try [making the whale breathe](FIN.md#choosing-a-reference). Shoot a pair of carriers from ankle height, then move inside the lantern to find the hand that makes it dip.
+
+## Cody at ten
+
+[The deep end](LANE.md#choosing-a-reference) has a separate set of childhood photographs. Use those for the two friends at the pool. The adult studio controls stay with the grown performer.

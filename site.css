@@ -199,3 +199,23 @@
 .page p:has(span[id^="fin-"]) + h2{margin-top:.5em}
 .page img[src^="fin-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="fin-"]) p{overflow-wrap:anywhere}
+
+.tile img[data-photo="lane-turnstile.webp"]{object-position:50% 34%}
+
+.tile img[data-photo="lane-toll.webp"]{object-position:50% 28%}
+
+.tile img[data-photo="lane-flag.webp"]{object-position:50% 14%}
+
+.tile img[data-photo="lane-gloves.webp"]{object-position:50% 23%}
+
+.tile img[data-photo="lane-clean.webp"]{object-position:50% 34%}
+
+.tile img[data-photo="lane-call.webp"]{object-position:50% 30%}
+
+.tile img[data-photo="lane-box.webp"]{object-position:50% 22%}
+
+#lane{scroll-margin-top:8rem}
+.page span[id^="lane-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="lane-"]) + h2{margin-top:.5em}
+.page img[src^="lane-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="lane-"]) p{overflow-wrap:anywhere}

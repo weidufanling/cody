@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.6.0 · The deep end · 31 December 2026
+
+[Can you describe it?](LANE.md) follows Cody at 10. Cody told Claudia he could do a backward somersault off the top board. He told her this in Chicago, where he felt fairly safe.
+
+The [captioned pack](Cody-Lane.zip) contains 20 photographs. The [index](lane.json) records the original prompt, camera angle and references in order. The gallery now holds 351 standalone works, four studies and 24 film stills.
+
 ## 2.5.0 · Low bridge · 31 December 2026
 
 [The 8.16](FIN.md) follows Cody at 28. Cody and Claudia have made a whale for the Fremantle lantern parade. Claudia’s arranged a grandstand. It’s due at 8.16.

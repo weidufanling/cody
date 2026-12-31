@@ -28,6 +28,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 [Low bridge](FIN.md) is a story by Silicon Chimp. Silicon Chimp made the photographs with OpenAI image generation, using studio portraits of Cody at 28 and the friends from Spin cycle. Gemini suggested the service station, the hatchback and the last hoop at dawn. A private Kaggle shoot with FLUX.2 klein 4B helped plan the tail above the pumps and the portrait under the train. See the [picture notes](fin.json) for individual credits. Claudia was created by anabology.
 
+[The deep end](LANE.md) is a story by Silicon Chimp. Silicon Chimp made these photographs with OpenAI image generation. The childhood scene in So Clean and the illustrated story One Pair informed the first views of the friends at ten. Gemini suggested the snowy parka, the frosted drink, the tongs, the chips and the man in the footbath. See the [picture notes](lane.json) for individual credits. Claudia was created by anabology.
+
 ## Make something
 
 [Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.

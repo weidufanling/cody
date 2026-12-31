@@ -20,6 +20,14 @@ Bring a song you control. Get an editable cut, replace any shot, add timed lyric
 | Keep the same face when Cody turns | [Age and angle selection](TOOLS.md) · [Studio references](STUDIO.md) |
 | Work with an assistant | [Agent instructions](SKILL.md) · [Local MCP](TOOLS.md) |
 
+## The deep end
+
+[![Claudia frowns at a tiny blue flipper on the lost property table. Cody steals a glance at her. A brass service bell sits beside it.](lane-peg.webp)](LANE.md)
+
+Cody told Claudia he could do a backward somersault off the top board. He told her this in Chicago, where he felt fairly safe.
+
+[**See 20 photographs**](https://weidu-cody.gzed9.chatgpt.site/#lane) · [Read Can you describe it? and try a prompt](LANE.md) · [Download photos and captions](Cody-Lane.zip) · [Image data](lane.json)
+
 ## Low bridge
 
 [![Cody and Claudia lean towards each other over two steaming cups on an old petrol pump. Beyond them a white tail glows in the rain.](fin-fuel.webp)](FIN.md)
@@ -187,14 +195,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [359 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [379 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **331 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board, 16 from The back row, 18 from The back half, 19 from Class 17 and 20 from Low bridge. Four studies and 24 film stills bring the gallery to 359. Frame exports are counted separately.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **351 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board, 16 from The back row, 18 from The back half, 19 from Class 17, 20 from Low bridge and 20 from The deep end. Four studies and 24 film stills bring the gallery to 379. Frame exports are counted separately.
 
 ## Run it at home
 

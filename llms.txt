@@ -33,6 +33,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [The deep end](LANE.md)
+- [The deep end photographs and prompts](lane.json)
 - [Low bridge](FIN.md)
 - [Low bridge photographs and prompts](fin.json)
 - [Class 17](CRUMB.md)

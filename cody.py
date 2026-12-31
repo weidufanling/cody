@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 PHOTO_SETS = {
+    "lane": dict(category="The deep end", prefix="lane", index="lane.json", ages=(10,)),
     "fin": dict(category="Low bridge", prefix="fin", index="fin.json", ages=(28,)),
     "crumb": dict(category="Class 17", prefix="crumb", index="crumb.json", ages=(45,)),
     "trot": dict(category="The back half", prefix="trot", index="trot.json", ages=(28,)),
@@ -123,6 +124,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def lane():
+    """The deep end, Cody and Claudia at ten."""
+    return photographs("lane")
 
 
 def fin():
@@ -511,7 +517,7 @@ def shot(action, look="performance", framing="close", duo=False, *,
 
 
 def check_location(key, items, manifest):
-    """Verify each newer location shoot and trace all references to the studio."""
+    """Verify each location shoot against its own age and reference pictures."""
     info = PHOTO_SETS[key]
     batch = photographs(key)
     filenames = [p["file"] for p in items if p.get("category") == info["category"]]
@@ -520,6 +526,21 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "lane":
+        # Childhood references stay within the rink story, the reunion and this shoot.
+        childhood = {"reunion-close.png": "So Clean", "reunion.png": "So Clean"}
+        childhood.update({f"pair-{n:02d}.webp": "Stories" for n in range(1, 13)})
+        valid = {p["file"] for p in items if p["file"] in manifest and p["file"] in childhood
+                 and childhood[p["file"]] == p.get("category")}
+        available = valid.copy()
+        for name, photo in batch.items():
+            age, refs = photo.get("age"), photo.get("refs")
+            if (type(age) is not int or age != 10 or not isinstance(refs, list) or not refs
+                    or not all(isinstance(f, str) and f in available for f in refs)
+                    or len(set(refs)) != len(refs)):
+                raise ValueError(f"Check childhood age and references for {name}.")
+            if name in manifest:
+                available.add(name)
     if key in ("tide", "aisle", "trot", "crumb", "fin"):
         # Track the published source sitting and its actual age for each reference.
         available = {g["file"]: g.get("category") for g in items if g["file"] in manifest}
