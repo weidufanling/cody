@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 PHOTO_SETS = {
+    "crumb": dict(category="Class 17", prefix="crumb", index="crumb.json", ages=(45,)),
     "trot": dict(category="The back half", prefix="trot", index="trot.json", ages=(28,)),
     "aisle": dict(category="The back row", prefix="aisle", index="aisle.json", ages=(28,)),
     "tide": dict(category="The high board", prefix="tide", index="tide.json", ages=(28,45,70)),
@@ -121,6 +122,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def crumb():
+    """Class 17, Cody at the country show at forty-five."""
+    return photographs("crumb")
 
 
 def trot():
@@ -508,12 +514,12 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
-    if key in ("tide", "aisle", "trot"):
+    if key in ("tide", "aisle", "trot", "crumb"):
         # Track the published source sitting and its actual age for each reference.
         available = {g["file"]: g.get("category") for g in items if g["file"] in manifest}
         ages = {p["file"]: 28 for p in read_json("angles.json") if p["file"] in valid and p["file"] in manifest}
         prior = ("after", "freewheel", "bird", "sky", "move", "spin")
-        order = ("tide", "aisle", "trot")
+        order = ("tide", "aisle", "trot", "crumb")
         for topic in prior + order[:order.index(key)]:
             earlier = PHOTO_SETS[topic]
             for filename, record in photographs(topic).items():

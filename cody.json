@@ -6,7 +6,7 @@
     "he/him",
     "she/her"
   ],
-  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28.",
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45.",
   "identity": {
     "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
     "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "2.3.0",
+  "version": "2.4.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -138,6 +138,15 @@
       "cover": "trot-partners.webp",
       "photographs": "trot.json",
       "pack": "Cody-Trot.zip"
+    },
+    "crumb": {
+      "title": "I’ll bring it round on Monday",
+      "story": "CRUMB.md",
+      "age": 45,
+      "scope": "At eighteen, Cody borrowed Claudia’s best cake tin. In one world he gave it straight back.",
+      "cover": "crumb-swallow.webp",
+      "photographs": "crumb.json",
+      "pack": "Cody-Crumb.zip"
     }
   }
 }

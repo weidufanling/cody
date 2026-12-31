@@ -84,7 +84,7 @@ python3 cody.py --search "doors grass"
 python3 cody.py --search "silver"
 ```
 
-Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show, Freewheel, Bird fare, Fixed point, Saturday rate, Spin cycle, The high board, The back row and The back half, the search includes captions and prompts. The first search finds [The field at dawn](doors.jpg). Each result includes a local filename and alt text. Check [credits and reuse](CREDITS.md) before publishing.
+Every word must match somewhere in the title, description, category, filename or source. For Stories, After the show, Freewheel, Bird fare, Fixed point, Saturday rate, Spin cycle, The high board, The back row, The back half and Class 17, the search includes captions and prompts. The first search finds [The field at dawn](doors.jpg). Each result includes a local filename and alt text. Check [credits and reuse](CREDITS.md) before publishing.
 
 ## Find a shot or a single frame
 
@@ -109,7 +109,7 @@ python3 cody.py --context story --section "the coat check"
 python3 cody.py --check-prompt "Close shot. Cody taps twice."
 ```
 
-Choose `direct`, `video`, `film`, `credits`, `trot`, `aisle`, `tide`, `spin`, `move`, `sky`, `bird`, `freewheel`, `after`, `pair`, `rink`, `thunder`, `canon`, `story`, `motion`, `making`, `scenes` or `prompts`. Omit `--section` for the entire guide and a list of headings. A few words from a unique heading select just that passage. The [production prompts](PROMPTS.md) describe the studio pictures. The [editing guide](MAKING.md) takes you through the decisions behind the music video.
+Choose `direct`, `video`, `film`, `credits`, `crumb`, `trot`, `aisle`, `tide`, `spin`, `move`, `sky`, `bird`, `freewheel`, `after`, `pair`, `rink`, `thunder`, `canon`, `story`, `motion`, `making`, `scenes` or `prompts`. Omit `--section` for the entire guide and a list of headings. A few words from a unique heading select just that passage. The [production prompts](PROMPTS.md) describe the studio pictures. The [editing guide](MAKING.md) takes you through the decisions behind the music video.
 
 The last command asks where the reply goes. Try adding “Cody waits until the kettle stops whistling.” The checker uses English word patterns to flag details such as a missing camera cue, a reversed temple mark or a pause left out of the action. An empty list of notes only means those patterns raised no questions. Watch the performance before deciding whether the shot works.
 
@@ -266,3 +266,14 @@ python3 -B cody.py --context trot --section "Choosing a reference"
 ~~~
 
 Use *trot* with cody_context. Search with cody_gallery or open cody://kit/trot.json and cody://kit/trot-partners.webp.
+
+## Class 17
+
+Read [I’ll bring it round on Monday](CRUMB.md) and try a prompt. Each entry in [crumb.json](crumb.json) includes age, angle, references, prompt, dimensions, description, story caption and SHA-256 checksum. The [pack](Cody-Crumb.zip) pairs each WebP with its own text file.
+
+~~~sh
+python3 -B cody.py --search "class 17"
+python3 -B cody.py --context crumb --section "Choosing a reference"
+~~~
+
+Use *crumb* with cody_context. Search with cody_gallery or open cody://kit/crumb.json and cody://kit/crumb-swallow.webp.

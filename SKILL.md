@@ -34,3 +34,5 @@ For The high board use TIDE.md and tide.json. Match the age and angle of each ph
 For The back row use AISLE.md and aisle.json. Keep Cody at 28. Match the height of the neighbouring chair and the direction of the screen light between shots.
 
 For The back half use TROT.md and trot.json. Keep Cody at 28. Follow the foot that takes his weight when you cut from rehearsal to the performance.
+
+For Class 17 use CRUMB.md and crumb.json. Keep Cody at 45. Select the matching angle in SKY.md and the standing pose in the fitting room. Try two different reactions from Claudia with the same shot of Cody.

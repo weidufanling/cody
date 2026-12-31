@@ -68,3 +68,7 @@ Try the [drive-in exercise](AISLE.md#choosing-a-reference) to follow a turn of t
 ## A walk in costume
 
 Try the [costume exercise](TROT.md#choosing-a-reference). Match the weight shift in a full-length rehearsal shot to a second take from the front row.
+
+## Holding the shot
+
+Try [a verdict in three shots](CRUMB.md#choosing-a-reference). Change Claudia’s reaction while keeping the same close-up of Cody at forty-five.

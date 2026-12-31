@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.4.0 · Class 17 · 31 December 2026
+
+[I’ll bring it round on Monday](CRUMB.md) follows Cody at 45. At eighteen, Cody borrowed Claudia’s best cake tin. In one world he gave it straight back.
+
+The [captioned pack](Cody-Crumb.zip) contains 19 photographs. The [index](crumb.json) records the original prompt, camera angle and references in order. The gallery now holds 311 standalone works, four studies and 24 film stills.
+
 ## 2.3.0 · The back half · 31 December 2026
 
 [Four left feet](TROT.md) follows Cody at 28. Claudia has a tap solo. Cody has to walk in a straight line. They’re playing the same horse.
