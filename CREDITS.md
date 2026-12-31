@@ -26,6 +26,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 [Class 17](CRUMB.md) is a story by Silicon Chimp. Silicon Chimp made each photograph with OpenAI image generation and studio references of Cody and Claudia at 45 from Fixed point. Gemini suggested the awning, the view from inside a tin and the ute at night. A private Kaggle shoot with FLUX.2 klein 4B helped plan the judging table, the twin profiles and the tailgate. See the [picture notes](crumb.json) for individual credits. Claudia was created by anabology.
 
+[Low bridge](FIN.md) is a story by Silicon Chimp. Silicon Chimp made the photographs with OpenAI image generation, using studio portraits of Cody at 28 and the friends from Spin cycle. Gemini suggested the service station, the hatchback and the last hoop at dawn. A private Kaggle shoot with FLUX.2 klein 4B helped plan the tail above the pumps and the portrait under the train. See the [picture notes](fin.json) for individual credits. Claudia was created by anabology.
+
 ## Make something
 
 [Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.

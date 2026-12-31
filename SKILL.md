@@ -36,3 +36,5 @@ For The back row use AISLE.md and aisle.json. Keep Cody at 28. Match the height 
 For The back half use TROT.md and trot.json. Keep Cody at 28. Follow the foot that takes his weight when you cut from rehearsal to the performance.
 
 For Class 17 use CRUMB.md and crumb.json. Keep Cody at 45. Select the matching angle in SKY.md and the standing pose in the fitting room. Try two different reactions from Claudia with the same shot of Cody.
+
+For Low bridge use FIN.md and fin.json. Keep Cody at 28. Choose the matching view from angles.json. For a moving shot, follow the weight from Cody’s hand through the lantern frame to Claudia at the far end.

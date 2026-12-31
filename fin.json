@@ -1,0 +1,378 @@
+[
+  {
+    "id": "fin-height",
+    "file": "fin-height.webp",
+    "age": 28,
+    "group": "The wharf",
+    "width": 1024,
+    "height": 1536,
+    "title": "Two metres precisely",
+    "caption": "The man on the phone had asked him to measure it again at low tide.",
+    "alt": "In white gumboots Cody holds a wooden measuring stick up to the girder of a low railway bridge. A procession of fish lanterns passes in the sun.",
+    "angle": "Full length, right profile",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Vertical 2:3. Full length right profile, his nose points to frame right. In a pedestrian tunnel just a little taller than him, a very low rusty riveted steel beam fills the top edge of the image. Cody looks up in doubt, one hand holding a narrow two-metre wooden strip upright at arm's length with its base on the pavement and top just touching the girder, measuring how tall something could be. His other hand in a pocket. Salt-stained brick wall in shade behind, triangular blade of hard morning sunshine falls on him through the tunnel entrance. More air in front of him. Lyrical urban street composition, 35mm. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-right.webp",
+      "angle-whole-right.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "5bcc89c2718b034d182c50faed7e7fdc5d26a41be437f84ca025061b673b5db7"
+  },
+  {
+    "id": "fin-canes",
+    "file": "fin-canes.webp",
+    "age": 28,
+    "group": "The wharf",
+    "width": 1536,
+    "height": 1024,
+    "title": "The skeleton crew",
+    "caption": "By the time he got to the shed, six people had fallen in behind him.",
+    "alt": "Cody strides past red trawlers and a party of jellyfish lanterns with long bamboo poles on his shoulder.",
+    "angle": "Long shot, left profile",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Horizontal 3:2. Side-on medium portrait. A bundle of long pale bamboo poles tied with sisal lies on his far shoulder balanced like a jousting lance. He is striding to frame left along the windy harbour very pleased with himself, looking ahead, nose to frame left, showing blue temple and cheek slash fully. The bamboo slices up diagonally behind his platinum head. Worn red trawlers, a soft hail of gulls in the distance, hard sun breaking through overcast, wind in the hair. Bright marine palette. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "76cd9f6b7209de37320df2029dfd91d3b9bb8350f55988cc7dfb88c55209a99a"
+  },
+  {
+    "id": "fin-wake",
+    "file": "fin-wake.webp",
+    "age": 28,
+    "group": "The wharf",
+    "width": 1024,
+    "height": 1536,
+    "title": "A school of fish",
+    "caption": "He’d been sent down for a look at how they turn.",
+    "alt": "Cody stands on a jetty holding bamboo hoops. The hoops cast long shadows and a shoal of fish catches the sun in the turquoise water.",
+    "angle": "Full length, from behind",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Portrait 2:3, full length DIRECTLY from behind, nape as in the reference, both discs and blue at frame left visible. Cody stands on the end of an old timber jetty in brilliant sunlight, feet shoulder width apart. A huge flat mess of five large lightweight golden cane hoops tied together at the top hangs in his right hand at his side, skimming the timber. His other arm holds a single hoop. View from slightly above, turquoise water fills the entire background with a school of small silvery fish breaking the surface behind him. The hoops throw multiple sharp rings of shadow across the rough wood. No other people, no shore, no horizon. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "b52e6e319b7783ce866fc84abf81e9c75676c556059751f45cdea5994e87fa0b"
+  },
+  {
+    "id": "fin-listen",
+    "file": "fin-listen.webp",
+    "age": 28,
+    "group": "The wharf",
+    "width": 1254,
+    "height": 1254,
+    "title": "The foreman",
+    "caption": "He wanted to know when the rest of his moustache would be arriving.",
+    "alt": "Beneath a pair of curved bamboo ribs Cody lies on the boards with a little white feather caught under his nose.",
+    "angle": "Overhead close portrait",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Square candid frontal overhead, very close. Cody lies flat on a rough plank floor in an old boat shed, looking straight up at the camera, a grin he can barely contain, hair spread on the boards. We photograph down between two elegant, blurry parallel arcs of bamboo above his head as if he lay inside an enormous unfinished bamboo birdcage. A small white feather from an inquisitive hovering gull stuck right under his nose like a very silly moustache. Strong pools of sunshine through gaps in the roof, bright dots of dust. Crop before hands. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-front.webp",
+      "angle-left.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "c1eb5cab3ce03573474026382700da55cd63a2856f158b2f6ced0201014ee3ee"
+  },
+  {
+    "id": "fin-port",
+    "file": "fin-port.webp",
+    "age": 28,
+    "group": "The boat shed",
+    "width": 1536,
+    "height": 1024,
+    "title": "The stopping pattern",
+    "caption": "It took her three days to get him to admit he was looking for his house.",
+    "alt": "At the workbench Claudia points a blue finger at a little red train in a drawing of the harbour. Cody rests his chin on his arms to get a better look.",
+    "angle": "Left profile in a two shot",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods.  Include his best mate Claudia, the same young Black woman of 28 with brown eyes, dark twists up in a bun and narrow round gold-rimmed glasses from the final reference. Dress her in a bright persimmon orange work suit. Landscape 3:2, medium two shot. Warm side light in an old harbourside shed. Cody on frame RIGHT nose to the left, left profile exactly like first supplied picture, cheek marks and silver disc fully seen, chin on his folded arm. Claudia opposite on frame left, glasses down her nose. Her blue-stained fingertips rest curled on the table. Their eyes are following the little red train on an exquisite enormous hand-painted panorama of the entire harbour in blue ink on handmade ivory paper. Across the lower third in sharp detail a whole world in miniature of streets, trawlers, cranes, and among the blue ink lines one tiny scarlet passenger train. Absolutely no text. Light through the high glass catches every loose hair and the edge of the little round spectacles. Funny and serious, two people hard at work. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp",
+      "spin-twenty.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "abe8cfa1c058d18a096ef5bd7ec3522113bffeba903427d80eda85597c51d5ea"
+  },
+  {
+    "id": "fin-ink",
+    "file": "fin-ink.webp",
+    "age": 28,
+    "group": "The boat shed",
+    "width": 1024,
+    "height": 1536,
+    "title": "All hands",
+    "caption": "Everybody who helped got a go. One of the little ones came back in a different hat.",
+    "alt": "Cody presses his blue palm to a skin of white paper stretched over bamboo. Smaller handprints run along the foot of the sheet.",
+    "angle": "Left profile, medium shot",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Vertical 2:3. Left profile in close foreground, nose points to frame left, lips pursed. One hand is smearing a print of his palm in rich wet ultramarine blue onto a huge taut sail of fine translucent ivory paper standing vertically in a boat shed. Fingers of just that one hand clearly spread, deep blue paint shows through the paper at the edges. A few earlier blue handprints run along its bottom edge. Hold the camera perpendicular to his face. Side lighting from a clerestory window, exquisite chiaroscuro, no writing on the paper. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "e9db58f5d890fc5b247cfec449fd91a88039a5d0b11df1ce12f794f3296ef9b5"
+  },
+  {
+    "id": "fin-iris",
+    "file": "fin-iris.webp",
+    "age": 28,
+    "group": "The boat shed",
+    "width": 1254,
+    "height": 1254,
+    "title": "Eye test",
+    "caption": "“How many fingers?” “You know very well I can see you in there.”",
+    "alt": "Cody looks out through the ragged pupil of a huge blue eye painted on translucent paper.",
+    "angle": "Front, close-up",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Square image. He peers out at us through the black opening cut into the giant blue painted eye on the body of a whale made of white translucent mulberry paper on bamboo hoops. Just the whole of his real face, chin, earrings and hair fitting in the round hole like a carnival cutout. One eyebrow slightly higher. Close straight-on portrait so the bright ultramarine brushstroke circle is the outside border to his real face. Honey sun passes through visible wrinkles, fibrous torn edges and pasted seams in the white paper surrounding him. Background inside is very dark brown, a pinpoint light. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "e90e06f70e4d193726c91f59c71cbea37813ef1c2825de6f75b1c6dbea4594d6"
+  },
+  {
+    "id": "fin-test",
+    "file": "fin-test.webp",
+    "age": 28,
+    "group": "After dark",
+    "width": 1024,
+    "height": 1536,
+    "title": "Sound check",
+    "caption": "Claudia was checking the acoustics with her mouth full.",
+    "alt": "Cody closes his eyes, his nose almost touching the paper. A hand casts a shadow from inside the lantern.",
+    "angle": "Close left profile",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Vertical 2:3. Strict left profile, intimately close, his nose facing frame left. Eyes closed, Cody leans his ear against the outside of a great translucent cream paper lantern, trying to listen. Inside the giant lantern, just visible as a silhouette through the tissue, a single other person's spread hand presses to the glowing surface. Fine bamboo support ribs visible through the paper. The lantern is the ONLY light source, sheer warm apricot gold skimming the bridge of his nose and illuminating the red and blue pigments. Blue twilight far behind. Intimate and beautifully exposed. Frame from the shoulders up. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "9fae65cb1a81cde03c12c63afa3f9bb5a6d0dbdcd86f7420c6c5b6c647554763"
+  },
+  {
+    "id": "fin-leviathan",
+    "file": "fin-leviathan.webp",
+    "age": 28,
+    "group": "After dark",
+    "width": 1536,
+    "height": 1024,
+    "title": "First swim",
+    "caption": "Somewhere between the double doors and the ice works she took her first breath.",
+    "alt": "From a shed doorway Cody watches six people carry a luminous paper whale past a row of warehouses. Her great tail lifts above a street lamp.",
+    "angle": "Wide, from behind",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Wide cinematic 3:2 environmental portrait. Standing in the mouth of a dark old boat shed we look directly over the back of Cody, his face unseen, nape and teal jumpsuit in sharp focus in the left foreground, out into a magnificent sight on the blue cobbled wet quay. In a great broadside profile, one immense beautiful SIX metre long illuminated handmade WHOLE paper lantern in the precise shape of a humpback whale. Facing to the left. White translucent paper lit warmly from inside, black button eye, pale blue dorsal surface, curved bamboo rib lines, graceful pectoral fin, great bifurcated whale tail held high at right. Suspended on thin poles in the hands of six standing festival workers, tiny below it in silhouette. Deep indigo sky, dim warehouse facades, beam of a single street light, faded gold reflections on the wet road. A real art object at blue hour. Give the whale room, huge and luminous, the whole point of the picture. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "7a44f8206e30db0603f3488490f172eeb0b8cffe1861e41e39e98fb5d5d42a7b"
+  },
+  {
+    "id": "fin-bumper",
+    "file": "fin-bumper.webp",
+    "age": 28,
+    "group": "After dark",
+    "width": 1536,
+    "height": 1024,
+    "title": "The squeeze",
+    "caption": "He’d allowed for everything except a hatchback.",
+    "alt": "Eyes wide, Cody ducks between a glowing paper fin and the rain-speckled roof of a red car.",
+    "angle": "Left three-quarter close-up",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Horizontal 3:2. Blue hour in a sudden shower. Camera just over the bright cherry red, wet metal roof of an old parked hatchback. In a narrow gap between an enormous glowing paper whale fin and the wet car Cody is dodging sideways and absolutely astonished that he fits, chin raised and elbows tucked to his sides. Heavily cropped at his chest, face in left three-quarter view. The edge of the big luminous translucent folded ivory paper fin stretches above the car just skimming the roof. Tiny flaring sodium streetlights reflected in the water. Fat individual droplets on the paint. Slight motion blur in the distance only. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "a814072e558738d3747508776b41fc457b4429c07f7cdf8906119584b4df81b3"
+  },
+  {
+    "id": "fin-forecourt",
+    "file": "fin-forecourt.webp",
+    "age": 28,
+    "group": "After dark",
+    "width": 1024,
+    "height": 1536,
+    "title": "Unleaded",
+    "caption": "The bloke at the till came out with a bucket and a long-handled sponge.",
+    "alt": "Cody faces two red petrol pumps in a downpour. A huge glowing whale tail rises over the canopy.",
+    "angle": "Full length, from behind",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Vertical 2:3 full length and exactly from the back. This shot is inspired by the sheer deadpan comedy of the enormous luminous ivory forked flukes of a paper whale upended behind the gas pumps of a very small Australian petrol station at night. In the foreground, feet set wide apart in ivory work gumboots, Cody has his back to camera and faces the sight head on. Two old red petrol pumps under a slab of yellow light, pouring rain sheeting down between him and the pumps, perfect red amber and petrol teal reflections at his feet, cobalt dusk coming down, a forked WHITE WHALE TAIL like two pearly white wings silhouetted against inky sky. You can see the bamboo gridwork structure through the glowing translucent lantern. The tail is as big as a car and rises into the sky beyond the canopy. No other people or cars. Symmetrical and still, highly photographic. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "7e8344131065734ede79fa856d38ff6053a336826346978e19362124958128d8"
+  },
+  {
+    "id": "fin-fuel",
+    "file": "fin-fuel.webp",
+    "age": 28,
+    "group": "After dark",
+    "width": 1536,
+    "height": 1024,
+    "title": "Tea for two",
+    "caption": "“I’ve got us a grandstand,” said Claudia. “It’ll be here in eleven minutes.”",
+    "alt": "Cody and Claudia lean towards each other over two steaming cups on an old petrol pump. Beyond them a white tail glows in the rain.",
+    "angle": "Right profile in a two shot",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods.  Include his best mate Claudia, the same young Black woman of 28 with brown eyes, dark twists up in a bun and narrow round gold-rimmed glasses from the final reference. Dress her in a bright persimmon orange work suit. Landscape 3:2, the whistle stop in the rain. At the edge of an old petrol station canopy at night, Cody and Claudia in strict side view face one another, he with long lock and short painted dash facing right. Between them, a scruffy waist-high petrol pump has been pressed into service as a card table. Two steaming paper cups of tea without lids sitting on it. Both friends lean on it like a bar, weary, hunched, mildly incredulous, noses almost touching over the cups. A single enormous glorious pale paper lantern shaped like a whale's tail glows warmly, blurred, behind them amid black rain. Dirty amber fluorescent tubes mixed with blue rain. Hair damp and textured but faces clear. A moment stolen in the middle of a hectic evening. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-right.webp",
+      "spin-twenty.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "f7226d441f0e6dd84db5b7fe0fdee5c360cad1083002c38cddf3a60f0a7ee17c"
+  },
+  {
+    "id": "fin-duck",
+    "file": "fin-duck.webp",
+    "age": 28,
+    "group": "Two centimetres",
+    "width": 1536,
+    "height": 1024,
+    "title": "Mind your head",
+    "caption": "He put a hand up to stop her bumping her head. Six people behind him took it as a right turn.",
+    "alt": "Cody crouches level with the glowing eye of the whale and slides a flat hand between her head and a girder.",
+    "angle": "Low left profile",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Horizontal 3:2. Cody in a low squat stooping under a salt-stained riveted iron railway bridge in the rain at blue hour. Side view of him from the waist up, exactly the LEFT profile from the first reference, blue left temple and a broad red cheek slash, nose towards frame LEFT. He is watching to make sure the luminous nose of an enormous paper whale lantern just behind him clears the wet beam. His head and the glowing head of the pale whale are side by side exactly parallel, facing LEFT. The nose of the whale at frame left goes out of shot. Its big beautiful lustrous round dark eye is level with his own. The very top of the whale just fits under the beam. He holds up one hand flat about a finger width from the girder to measure the tiny gap. White translucent paper with a pale blue wash, drops of rain and visible curved thin cane ribs, glowing gold from within. Frame close, tiny marina lights in the background, water glistens on wet iron. A portrait of two beautiful creatures, sideways in the middle of a tight squeeze. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "7d244c614b87718640ca003bc6ce65bf2a64c34d5482eaea2f824081c65563ec"
+  },
+  {
+    "id": "fin-two",
+    "file": "fin-two.webp",
+    "age": 28,
+    "group": "Two centimetres",
+    "width": 1024,
+    "height": 1536,
+    "title": "By this much",
+    "caption": "“Inches?” “Depends how long you want to stay here.”",
+    "alt": "Under the dripping bridge Cody holds up two fingers. A red railway signal shines beyond the lanterns.",
+    "angle": "Tight left profile",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Portrait 2:3. Extreme tight left profile of Cody signaling quietly with TWO raised fingers, palm towards camera, index and middle finger apart, lower two folded under thumb. His cheek is only a couple of inches below a low, riveted wet beam on the underside of a railway arch. Looking tensely into the distance frame left, small raindrops in his hair, face paint intact, lit by luminous white lantern paper on the left, with red rim light from the distant signal picking up his long neck and the edge of the metal earring. Distinct drops suspended on the underside of the girder above his head. Deep navy blue night. Use photographic imperfections. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "57b9bbd135a500fa0fe5aa26bb90ea7a414d508ec6cddad9ae202b6af64c710e"
+  },
+  {
+    "id": "fin-sole",
+    "file": "fin-sole.webp",
+    "age": 28,
+    "group": "Two centimetres",
+    "width": 1536,
+    "height": 1024,
+    "title": "A queue without people",
+    "caption": "“If anyone asks, we’re a centipede on smoko.”",
+    "alt": "In bright orange socks, Cody sits on the wet kerb alongside a row of empty white gumboots and looks sideways.",
+    "angle": "Seated, front view",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Horizontal 3:2. Cody sits on a low kerb in the wet under a railway bridge, framed from crown down to both feet, heels together on the ground in nothing but DAYGLOW ORANGE SOCKS below the teal trouser legs. He is the ONLY person in the photograph. He has just taken off his gumboots. A long row of matching empty off-white rubber wellington boots standing upright like a group of people waiting for a bus extends from beside him all the way over to the far side of the frame. He looks sideways down the row with deep suspicion, elbows resting on knees. Blackness with warm rain backlit by the orange-lit steel beam on the low brick bridge. Meticulous humour and detail. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-front.webp",
+      "angle-right.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "65b79b280380738818e05b1a1bb3c302b486abf0edce2206b4b1557a678ed96f"
+  },
+  {
+    "id": "fin-local",
+    "file": "fin-local.webp",
+    "age": 28,
+    "group": "Two centimetres",
+    "width": 1024,
+    "height": 1536,
+    "title": "Up train",
+    "caption": "He could pick her window from the ground, even after all these years.",
+    "alt": "Cody tips his chin up in the rain as a line of gold train windows cuts across the deep blue sky. Fish lanterns float behind him.",
+    "angle": "Low angle, close portrait",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Portrait 2:3, an unusually intimate portrait of wonder. At blue hour under a low rail bridge Cody tilts his chin up towards the sky at frame right and looks up in wonder, grey eyes glistening, two raindrops on eyelashes. Pose as in first reference, photograph him from below from a little further away. Hair damp but with the same side parting. A single diagonal line of soft yellow rectangles from the glowing train windows of a moving suburban train crosses the upper third of the picture above his head from top left to bottom right. Hint of overhead wires in an indigo sky, long silver streaks of light drizzle against the darkness of the bridge. Soft amber light bouncing up from a lantern out of frame gives his face warm, absolutely clear and lifelike detail, dark blue shadows. Real film grain and an extraordinary sense of being there. No hat or hood, both silver coin drops exposed, no hands. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-below.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "f0e6992c3a9c64ac6d9e3ac3e26c718f2c02b512a9764640702f308cbc7c5602"
+  },
+  {
+    "id": "fin-express",
+    "file": "fin-express.webp",
+    "age": 28,
+    "group": "Two centimetres",
+    "width": 1024,
+    "height": 1536,
+    "title": "The second carriage",
+    "caption": "She waved with the whole of her face.",
+    "alt": "Above Cody, a woman in yellow beams through a rain-streaked train window. Beside her a man in glasses looks up from his newspaper.",
+    "angle": "Over the shoulder, from behind",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Vertical 2:3 urban tableau. Cody at the RIGHT foreground looks up at the passengers in a suburban commuter train crossing an old low railway bridge. Seen ONLY FROM BEHIND as in the reference. His slightly tilted head, long PLATINUM hair on frame RIGHT and hint of BLUE cropped temple at FRAME LEFT, silver earrings and teal shoulders lower right, cropped at mid back. In the upper left, a commuter train with a single stripe of green, yellow light in the carriage windows. High up behind the wet glass, one older woman in a yellow wool pullover leaning forward with a look of delight. The man beside her in a dark suit reading a paper has just looked up from it, bemused. They are the audience for a parade on the street below. Visible big salt-stained rivets in the wet bridge between Cody and these two passengers framed in their one lit window. All this at night, a glint of rain on hair, a wonderful sense of surprise. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "539c131c6f21807622f20d484b38f7ab6dc0489d6d13dac6a12d222ee205b343"
+  },
+  {
+    "id": "fin-terminus",
+    "file": "fin-terminus.webp",
+    "age": 28,
+    "group": "The harbour",
+    "width": 1254,
+    "height": 1254,
+    "title": "Window seats",
+    "caption": "She’d even put the washing back on the line.",
+    "alt": "Cody lays a hand beside a red train on the glowing back of the whale. Every wharf, crane and fishing boat is drawn in blue.",
+    "angle": "High over the left shoulder",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. SQUARE 1:1. A high, almost overhead medium shot from a bridge, looking down over Cody's left shoulder at his own blue left temple, disc, platinum nape, upper body and left arm. He stands facing away, to the left, at the bottom right edge of the picture, looking down. Eyes on the map. No legs in frame. Occupying nearly all the photograph is the broad convex gently curving back of a huge illuminated white paper street lantern in the rain. It is very finely PAINTED in BLUE INK with a bird's eye map of the entire fishing harbour, hundreds of little houses, trawlers, cranes, a clock tower. Follow one very DISTINCT LITTLE RED COMMUTER TRAIN threading its way through the blue town! One of Cody's bare hands covers a few of the little rooftops, resting on the glowing skin of the lantern. Clear sense of a large paper whale lantern a metre and a half across viewed from above, transverse thin strips of cane. Warm internal yellow light from the hollow lantern shows through the hand painted chart. Corners fade to the dark shine of wet cobblestones below, no words, immersive and wonderful. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "2edb76e1c936a5724b6eda8ccfc98ad25ee85bb812f843d72e213d4a82e3b1c4"
+  },
+  {
+    "id": "fin-dinghy",
+    "file": "fin-dinghy.webp",
+    "age": 28,
+    "group": "The harbour",
+    "width": 1024,
+    "height": 1536,
+    "title": "One spare",
+    "caption": "He’d been hoping all night that nobody would ask where that bit went.",
+    "alt": "Cody stands in the shallows at first light with one bamboo hoop. The whole whale shines on a rusty barge behind him, reflected in the harbour.",
+    "angle": "Full length, left profile",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods. Vertical 2:3. Quiet morning in a sheltered fishing harbour. Crisp left profile of Cody facing frame left, full length, standing calf-deep in very still silver water in his ivory rubber gumboots. Wearing teal coveralls. He holds a single battered, empty golden bamboo hoop in one hand as if it were a buoy. In the mist behind him, moored just off the shore, one scruffy red flat work barge carries the magnificent luminous white whale-shaped paper lantern, the size of a small car, long tail raised and made of paper stretched over bamboo ribs with a pale blue painted back. Nothing magical, a lifelike photograph of this surreal juxtaposition. First dawn in the sky mirrored on the water, a trace of peach light at horizon. Cody is large and sharp and important in the foreground. No one else. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "073ef001839f15e81503ae6f0ce5cfe52a8816072258e406def5ad39b80bc7ce"
+  },
+  {
+    "id": "fin-fish",
+    "file": "fin-fish.webp",
+    "age": 28,
+    "group": "The harbour",
+    "width": 1536,
+    "height": 1024,
+    "title": "Small fry",
+    "caption": "They’d already had one offer to sponsor next year’s entry. A saucer of milk and the use of a cat flap.",
+    "alt": "At a café table Cody purses his lips at a tiny blue paper fish hanging between him and Claudia. The harbour cranes catch the early light.",
+    "angle": "Right profile in a two shot",
+    "prompt": "Create one original full-bleed, impeccably photorealistic documentary photograph about a lantern parade in the old fishing harbour at Fremantle, Western Australia. Match the supplied adult character photos. Cody (he, age 28), slim and androgynous, the identical freckled face, grey eyes, dark roots and asymmetric tousled platinum shag, silver coin discs each inside a fine hoop earring. His OWN LEFT has cropped blue hair at the temple, angular vermilion zigzag around the eye to the nostril, fine white streak, separate cheek slash. His OWN RIGHT has the long platinum lock, red dash below the eye and thin faded jaw swipe. No mirroring. Change his clothes to a loose faded petrol-teal cotton mechanic's boiler suit with rolled elbows and a little ivory T-shirt showing at the collar, scuffed plain ivory rubber gumboots. No jackets or hoods.  Include his best mate Claudia, the same young Black woman of 28 with brown eyes, dark twists up in a bun and narrow round gold-rimmed glasses from the final reference. Dress her in a bright persimmon orange work suit. Horizontal 3:2 candid close two-shot of the friends in pale first light, at a cafe table on an industrial quay, Cody at left looking right showing his own right cheek and pale lock, Claudia to the right. Cody on one side has just tilted his head, his lips just parted like a fish, intently listening to a tiny blue paper fish suspended by an invisible thread from above. Claudia on the other side purses her lips imitating the exact look on the paper fish's face. Unselfconscious detail, both profiles very close to this one bent little blue tissue paper and wire lantern fish with a goggly white eye. In the distance hazy pink morning clouds, silver water and red port cranes. Frame above their elbows. Eye-level 75mm. Available light, exquisite colour and small physical truths. Photograph skin texture, paint wear, actual gravity, real surfaces. Candid, lived-in and quietly witty. No beauty filter, no illustration, text, logos, watermarks, borders, collage or montage.",
+    "refs": [
+      "angle-right.webp",
+      "spin-twenty.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "84d4e2200aa26711fbc1888cc73512e934fd3ff06b5e5de53d4a3829e03d329c"
+  }
+]

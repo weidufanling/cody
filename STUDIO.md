@@ -72,3 +72,7 @@ Try the [costume exercise](TROT.md#choosing-a-reference). Match the weight shift
 ## Holding the shot
 
 Try [a verdict in three shots](CRUMB.md#choosing-a-reference). Change Claudia’s reaction while keeping the same close-up of Cody at forty-five.
+
+## Working in pairs
+
+Try [making the whale breathe](FIN.md#choosing-a-reference). Shoot a pair of carriers from ankle height, then move inside the lantern to find the hand that makes it dip.

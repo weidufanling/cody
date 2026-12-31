@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.5.0 · Low bridge · 31 December 2026
+
+[The 8.16](FIN.md) follows Cody at 28. Cody and Claudia have made a whale for the Fremantle lantern parade. Claudia’s arranged a grandstand. It’s due at 8.16.
+
+The [captioned pack](Cody-Fin.zip) contains 20 photographs. The [index](fin.json) records the original prompt, camera angle and references in order. The gallery now holds 331 standalone works, four studies and 24 film stills.
+
 ## 2.4.0 · Class 17 · 31 December 2026
 
 [I’ll bring it round on Monday](CRUMB.md) follows Cody at 45. At eighteen, Cody borrowed Claudia’s best cake tin. In one world he gave it straight back.

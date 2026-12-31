@@ -442,6 +442,143 @@ def video_permissions(credits):
     return credits[start:credits.index(b"## Where the materials come from", start)].strip()
 
 
+class FinTests(unittest.TestCase):
+    def test_fin(self):
+        photos = cody.fin()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "Low bridge"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["fin"]["cover"], photos)
+        ages = sorted({p["age"] for p in photos.values()})
+        self.assertEqual(cody.DATA["history"]["fin"]["age"], ages[0] if len(ages) == 1 else ages)
+        guide = cody.local_file("FIN.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for href in ("fitting.html", "angles.html", "index.html#fin"):
+            self.assertIn('href="' + href + '"', guide)
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertEqual(photo["age"], 28)
+            self.assertIn("at " + str(photo["age"]) + " ·", item["source"])
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_fin_context(self):
+        shots = cody.gallery("low bridge")["matches"]
+        records = cody.fin()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "Low bridge"],list(records))
+        guide = cody.context("fin", "Choosing a reference")["markdown"]
+        self.assertIn("angle", guide)
+        for name in ["fin.json", "FIN.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_fin_pack(self):
+        from zipfile import ZipFile
+        archive = cody.local_file("Cody-Fin.zip")
+        self.assertLess(archive.stat().st_size, 16_000_000)
+        with ZipFile(archive) as pack:
+            self.assertEqual(len(pack.namelist()), 2 * len(cody.fin()) + 3)
+            self.assertEqual(json.loads(pack.read("fin.json")), cody.read_json("fin.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.fin().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                caption = pack.read(photo["id"] + ".txt").decode()
+                self.assertTrue(caption.startswith("Cody, age " + str(photo["age"]) + "."))
+                self.assertIn(photo["alt"], caption)
+
+    def test_fin_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("fin-../private", "fin-/tmp/test", "after-dock", "fin-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="Low bridge")
+                for index in ("gallery.json", "fin.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.fin()
+                self.assertEqual(mcp.photo_resources("fin"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_fin_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.fin()
+        manifest = cody.read_json("manifest.json")
+        name, photo = next(iter(batch.items()))
+        source = photo["refs"][0]
+        wrong_age = "wheel-nape.webp" if photo["age"] != 70 else "angle-left.webp"
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "fin" else orig(k)):
+            cody.check_location("fin", items, manifest)
+            for refs in ([wrong_age], ["sky-mid.webp"], ["crumb-duck.webp"], [name], [], ["pair-06.webp"], [source, source],
+                         [42], "angle-front.webp", list(batch)[1:2]):
+                with patch.dict(photo, refs=refs), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("fin", items, manifest)
+            for age in (45, 70, 18, 9, "28", 28.0, None, False):
+                with patch.dict(photo, age=age), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("fin", items, manifest)
+
+    def test_fin_mcp(self):
+        import base64
+        result = mcp.call({"name": "cody_context", "arguments": {
+            "topic": "fin", "section": "Choosing a reference"}})
+        self.assertFalse(result["isError"])
+        self.assertEqual(json.loads(result["content"][0]["text"])["file"], "FIN.md")
+        index = mcp.resource("cody://kit/fin.json", read=True)
+        self.assertEqual(json.loads(index["text"]), cody.read_json("fin.json"))
+        hero = cody.DATA["history"]["fin"]["cover"]
+        art = mcp.resource("cody://kit/" + hero, read=True)
+        self.assertEqual(art["mimeType"], "image/webp")
+        self.assertEqual(base64.b64decode(art["blob"]), cody.local_file(hero).read_bytes())
+
+    def test_fin_entry_points(self):
+        from html import escape
+        from zipfile import ZipFile
+        record = cody.DATA["history"]["fin"]
+        self.assertEqual(record["story"], "FIN.md")
+        self.assertEqual(record["photographs"], "fin.json")
+        self.assertEqual(record["pack"], "Cody-Fin.zip")
+        address = "https://weidu-cody.gzed9.chatgpt.site/"
+        cover = cody.fin()[record["cover"]]
+        home = cody.local_file("index.html").read_text()
+        self.assertIn('aria-labelledby="fin-title"', home)
+        self.assertIn('id="fin-title">' + escape(record["title"]), home)
+        self.assertIn('href="#picture=' + cover["file"] + '"', home)
+        self.assertIn('alt="' + escape(cover["alt"]) + '"', home)
+        guide = cody.local_file("FIN.html").read_text()
+        self.assertIn('property="og:image" content="' + address + cover["file"] + '"', guide)
+        self.assertIn('content="' + escape(record["scope"]), guide)
+        for text in (home, guide):
+            self.assertIn('href="Cody-Fin.zip"', text)
+        self.assertIn(address + "#fin", cody.local_file("README.md").read_text())
+        with ZipFile(cody.local_file(record["pack"])) as pack:
+            instructions = pack.read("Read me.txt").decode()
+            for filename in ("Cody-Studio.zip", "FIN.html"):
+                self.assertIn(address + filename, instructions)
+                self.assertTrue(cody.local_file(filename).is_file())
+
+    def test_fin_reference_links(self):
+        guide = cody.local_file("FIN.html").read_text()
+        self.assertIn('href="angles.html#left~right"', guide)
+        self.assertIn('href="#choosing-a-reference"', guide)
+        records = cody.fin()
+        for record in records.values():
+            fragment = guide.split('<span id="' + record["id"] + '"></span>', 1)[1].split('<span id="fin-', 1)[0]
+            self.assertIn('href="index.html#picture=' + record["file"] + '"', fragment)
+            pos = 0
+            for ref in record["refs"]:
+                target = 'href="' + ref + '"'
+                self.assertIn(target, fragment[pos:])
+                pos = fragment.find(target, pos) + len(target)
+                self.assertTrue(cody.local_file(ref).is_file())
+                self.assertNotIn(ref, records)
+
+
 class CrumbTests(unittest.TestCase):
     def test_crumb(self):
         photos = cody.crumb()
@@ -485,7 +622,7 @@ class CrumbTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.crumb()) + 3)
             self.assertEqual(json.loads(pack.read("crumb.json")), cody.read_json("crumb.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "cd101971c2760701e098d65a16c17245841075ee318e031c0d1a473f987779a7")
             for photo in cody.crumb().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1369,7 +1506,7 @@ class StudioTests(unittest.TestCase):
         from zipfile import ZipFile
         terms = cody.local_file("CREDITS.md").read_bytes()
         archives = sorted(cody.local_file("manifest.json").parent.glob("Cody-*.zip"))
-        self.assertGreaterEqual(len(archives), 13)
+        self.assertGreaterEqual(len(archives), 14)
         for archive in archives:
             with self.subTest(archive=archive.name), ZipFile(archive) as pack:
                 if archive.name == "Cody-Studio.zip":
@@ -1385,6 +1522,8 @@ class StudioTests(unittest.TestCase):
                 elif archive.name == "Cody-Trot.zip":
                     self.assertEqual(hashlib.sha256(credits).hexdigest(), "a7016a145bd1d1cb8992323b7de09b0b163d02376cf4c3e5f3009df9cfce3746")
                 elif archive.name == "Cody-Crumb.zip":
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "cd101971c2760701e098d65a16c17245841075ee318e031c0d1a473f987779a7")
+                elif archive.name == "Cody-Fin.zip":
                     self.assertEqual(credits, terms)
                 else:
                     self.assertEqual(hashlib.sha256(credits).hexdigest(), "a3d6924ec5192e80c95a892c4c3ba8300572ced8f0c809534d51bc1dbcb385bc")
