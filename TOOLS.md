@@ -1,6 +1,6 @@
 # Direct a scene
 
-[Story](STORY.md) · [Character guide](CANON.md) · [Gallery data](gallery.json) · [Credits](CREDITS.md)
+[Story](STORY.md) · [Character guide](CANON.md) · [Gallery data](gallery.json) · [Make a music video](VIDEO.md) · [Credits](CREDITS.md)
 
 Try the diner scene from [A table for two](STORY.md#the-birthday-diner). Cody chooses eighty-three. Claudia chooses seven. Both actors are adults. Where would you put the camera to make the table feel enormous?
 
@@ -10,7 +10,7 @@ Download and unpack the [Cody repository](https://github.com/weidufanling/cody) 
 python3 cody.py --duo --place diner --age 83 --claudia-memory-age 7 "Cody ducks under the table to check for monsters."
 ```
 
-The result is a JSON shot brief. Read the `prompt`, open the images under `references`, then decide which details your scene needs. Every review question starts with a blank result. Copy the brief into your own project and mark those after watching a take. The tools make no external calls, render no media and need no API keys.
+The result is a JSON shot brief. Read the `prompt`, open the images under `references`, then decide which details your scene needs. Every review question starts with a blank result. Copy the brief into your own project and mark those after watching a take. The shot planner works offline without an API key. For an editable sequence and a rendered video, use the [film guide](FILM.md).
 
 ## Find a page from a picture story
 
@@ -51,13 +51,31 @@ python3 cody.py --place doors --look city --framing wide --memory-age 6 "Cody re
 | --- | --- |
 | `--place windows`, `diner`, `coat`, `doors`, `jam` | One detail from the setting. Leave this out to invent a place. |
 | `--look performance`, `city`, `reunion` | Clothes and relevant visual references. The default is the performance jacket. |
-| `--framing close`, `wide` | The default is close. A wide performance shot adds the full-length study. |
-| `--age 83` | Cody’s visible adult age, 18 or above. |
+| `--framing close`, `wide` | The default is close. Wide shots use a standing view when one is available. |
+| `--age 45` | Cody’s visible adult age, 18 or above. The sittings at 28, 45 and 70 have their own photographs. |
+| `--angle left` | Which side of Cody faces the lens. The default is `auto`. |
 | `--appearance "…"` | Replace Cody’s source portrait. Describe a fictional face or work with a consenting collaborator. |
 | `--duo` | Add Claudia. Use `--claudia-appearance "…"` for a disguise. |
 | `--memory-age 6`, `--claudia-memory-age 7` | The age each person experiences, from zero up. Play it through gesture, props or scale. Claudia’s options require `--duo`. |
 
-The brief’s `mode` describes Cody. Specifying an age or alternate appearance switches to `variation`. This leaves out the face sheet so the portrait won’t compete with your casting. Any archive references in this mode are wardrobe suggestions. Keep the pause after the two taps long enough for someone else to decide what happens.
+## Match a face to the camera
+
+In the [scene workshop](index.html#make), choose **Age 28 · original**, **Age 45** or **Age 70** under Appearance. Set the camera angle or let the workshop choose from the action. The preview shows the first reference. Open the links below the brief to see full-size photographs. Copy or save the brief to keep the links.
+
+~~~sh
+python3 -B cody.py --age 28 "Cody sings the last line and turns left."
+python3 -B cody.py --age 45 --framing wide --angle right "Cody stops on the last stair."
+python3 -B cody.py --age 70 --angle rear "Cody waits for the crowd to go quiet."
+~~~
+
+The first brief gives you the [left profile](angle-left.webp), a [front view](angle-front.webp) and [a singing pose](after-echo.webp). Keep the same blue temple and red paint through the turn. Use the third photograph for the movement. For a view of the other cheek, specify `--angle right`.
+
+- `auto` reads English cues like “left profile”, “turns right” and “from behind”. With no cue, the front portrait comes first in a close shot. A specific angle wins over the text. For a moving camera, plan each end of the move separately.
+- Choose `front`, `left`, `right`, `rear`, `left-turn`, `right-turn`, `left-rear`, `right-rear`, `above` or `below`. A turn means a three-quarter view. The older sittings use neighbouring views when an exact angle is missing. At seventy, use the location photographs for scale and check the face against the studio portrait.
+- The command returns the resolved `angle` and the ordered `studio_refs`. These age-matched files also come first in `references`. `studio` mode uses the requested sitting. Omitting the age gives `source` mode, with the 28-year-old sitting followed by the original film and study references.
+- Another age or a custom `--appearance` gives `variation` mode. Choose your own portrait. Any film stills are for wardrobe. A remembered age only changes the direction of the scene. The on-screen performer stays adult.
+
+Keep the pause after the two taps long enough for someone else to decide what happens.
 
 ## Find a picture
 
@@ -91,7 +109,7 @@ python3 cody.py --context story --section "the coat check"
 python3 cody.py --check-prompt "Close shot. Cody taps twice."
 ```
 
-Choose `spin`, `move`, `sky`, `bird`, `freewheel`, `after`, `pair`, `rink`, `thunder`, `canon`, `story`, `motion`, `making`, `scenes` or `prompts`. Omit `--section` for the entire guide and a list of headings. A few words from a unique heading select just that passage. The [production prompts](PROMPTS.md) describe the studio pictures. The [editing guide](MAKING.md) takes you through the decisions behind the music video.
+Choose `direct`, `video`, `film`, `credits`, `spin`, `move`, `sky`, `bird`, `freewheel`, `after`, `pair`, `rink`, `thunder`, `canon`, `story`, `motion`, `making`, `scenes` or `prompts`. Omit `--section` for the entire guide and a list of headings. A few words from a unique heading select just that passage. The [production prompts](PROMPTS.md) describe the studio pictures. The [editing guide](MAKING.md) takes you through the decisions behind the music video.
 
 The last command asks where the reply goes. Try adding “Cody waits until the kettle stops whistling.” The checker uses English word patterns to flag details such as a missing camera cue, a reversed temple mark or a pause left out of the action. An empty list of notes only means those patterns raised no questions. Watch the performance before deciding whether the shot works.
 
@@ -122,12 +140,12 @@ Restart or reconnect the client. Try asking it to find a picture of doors in wet
 | --- | --- |
 | `cody_book` | `{"query":"thunder-01"}` |
 | `cody_gallery` | `{"query":"doors grass"}` |
-| `cody_shot` | `{"action":"Cody puts down the spoon.","place":"diner","age":83,"duo":true,"claudia_memory_age":7}` |
+| `cody_shot` | `{"action":"Cody sings the last line.","place":"jam","age":28,"angle":"left"}` |
 | `cody_motion` | `{"query":"change.mp4:207"}` |
 | `cody_context` | `{"topic":"prompts","section":"third knock"}` |
 | `cody_check_prompt` | `{"prompt":"Close shot. Cody taps twice."}` |
 
-For `cody_shot`, use the terminal option names with underscores in place of hyphens. All six tools return JSON as text. A host with [resource support](https://modelcontextprotocol.io/specification/2025-11-25/server/resources) can read `cody://kit/STORY.md`, `cody://kit/CANON.md`, `cody://kit/books.json`, `cody://kit/motion.json` and `cody://kit/gallery.json`. Append a gallery filename to `cody://kit/` to request an image, for example `cody://kit/doors.jpg`. Request images individually to keep replies small. Motion searches return reference links. The server leaves the video files on disk.
+For `cody_shot`, use the terminal option names with underscores in place of hyphens. Pass an entry from `studio_refs` to the resource reader by adding the prefix `cody://kit/`, for example `cody://kit/angle-left.webp`. All six tools return JSON as text. A host with [resource support](https://modelcontextprotocol.io/specification/2025-11-25/server/resources) can read `cody://kit/STORY.md`, `cody://kit/CANON.md`, `cody://kit/books.json`, `cody://kit/motion.json` and `cody://kit/gallery.json`. Append a gallery filename to `cody://kit/` to request an image, for example `cody://kit/doors.jpg`. Request images individually to keep replies small. Motion searches return reference links. The server leaves the video files on disk.
 
 The server exposes only the text and images named in `RESOURCES`. It rejects symlinks, arbitrary paths and unknown resource names. It has no upload, shell or editing functions. Your chosen client may send results to its model provider. Use the terminal directly if you want everything kept offline.
 

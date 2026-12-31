@@ -12,7 +12,7 @@ MAX_REQUEST = 65536
 # Requests only select an exact key. No URI is ever converted into a path.
 RESOURCES = {
     "cody://kit/" + name: name for name in (
-        "STUDIO.md",
+        "STUDIO.md", "DIRECT.md", "VIDEO.md", "FILM.md",
         "angles.json",
         "angle-front.webp",
         "angle-left-turn.webp",
@@ -98,10 +98,12 @@ def tool(name, description, properties, required):
 
 TOOLS = [
     tool("cody_shot", "Plan one shot with references and review questions. "
-         "Returns text only. An age or appearance creates a variation.", {
+         "Ages 28, 45 and 70 match studio views. An alternate face overrides the match.", {
              "action": {"type": "string", "minLength": 1, "maxLength": 1200},
              "look": {"type": "string", "enum": list(cody.DATA["looks"])},
              "framing": {"type": "string", "enum": list(cody.DATA["identity"])},
+             "angle": {"type": "string", "enum": list(cody.ANGLES),
+                       "description": "Cody’s visible side. Auto reads the action."},
              "duo": {"type": "boolean", "description": "Include Claudia."},
              "place": {"type": "string", "enum": list(cody.PLACES)},
              "age": {"type": "integer", "minimum": 18, "description": "Cody on screen."},

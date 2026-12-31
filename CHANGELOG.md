@@ -1,5 +1,9 @@
 # Cody through time
 
+## 2.0.0 · Cody Studio · 31 December 2026
+
+[Make a music video](VIDEO.md). Cut your own song in a browser or on a computer, swap in new takes and export both orientations. Try the nine-shot *Signal* project. The shot builder now selects references by angle and age, including 28, 45 and 70. See [performance notes](DIRECT.md), [production tools](FILM.md) and the [music video permissions](CREDITS.md#make-something).
+
 ## 2025 · So Clean
 
 The character walks into the crystal city. A face in the crowd resolves into uneven red strokes. The paint, hair, coat and movement change across the film. See [the transformation](change.mp4) and [the first frame record](source.json).

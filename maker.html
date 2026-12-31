@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091416">
+<title>Cody Studio · Make a music video</title>
+<meta name="description" content="Cut a music video with Cody. Bring your own track, edit the shots, then save a widescreen or vertical video on your device.">
+<meta property="og:image" content="https://weidu-cody.gzed9.chatgpt.site/signal-cover.jpg">
+<link rel="stylesheet" href="maker.css">
+<script defer src="studio-refs.js"></script><script defer src="cut-data.js"></script>
+<script defer src="maker.js"></script>
+</head>
+<body>
+<header><a class="brand" href="index.html"><i></i><i></i>Cody <em>Studio</em></a>
+<nav><a href="angles.html">Cast</a><a href="DIRECT.html">Director’s guide</a><a href="CREDITS.html#make-something">Release terms</a></nav></header>
+<main>
+<div class="toolbar">
+ <div><p class="tag">Music video editor</p><h1 id="project">Signal</h1></div>
+ <div class="actions">
+ <button id="add" class="open"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v5h16v-5M12 16V3m-5 5 5-5 5 5"/></svg>Load a song</button>
+ <input id="audio" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg" hidden>
+ <button class="solid" id="render">Export video</button>
+ </div>
+</div>
+<div class="deck">
+<div class="left">
+ <div class="screen"><canvas id="monitor" width="1280" height="720" aria-label="Current music video frame"></canvas><img id="poster" src="signal-cover.jpg" alt="Cody turns to the light, blue temple and silver earring in profile."><button id="start" aria-label="Play preview" class="start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8Z" fill="currentColor" stroke="none"/></svg></button></div>
+ <div class="transport">
+ <button id="prev" aria-label="Previous shot"><svg viewBox="0 0 24 24"><path d="M5 5v14m14 0V5L8 12Z"/></svg></button>
+ <button id="play" aria-label="Play" class="toggle"><svg viewBox="0 0 24 24"><path d="M6 3v18l15-9Z" fill="currentColor" stroke="none"/></svg></button>
+ <button id="next" aria-label="Next shot"><svg viewBox="0 0 24 24"><path d="M19 5v14M5 5v14l11-7Z"/></svg></button>
+ <output id="clock">0:00.0</output>
+ <input id="time" aria-label="Playhead in seconds" min="0" max="24" step="0.01" type="range" value="0">
+ <span id="length">0:24.0</span>
+ </div>
+</div>
+<aside>
+ <div class="modes" role="group" aria-label="Edit options"><button id="mix" aria-pressed="true">Whole film</button><button id="clip" aria-pressed="false">This shot</button></div>
+ <div id="mixpane">
+ <label for="title">Opening title</label><input type="text" id="title" value="Signal" maxlength="60" placeholder="Leave blank for a clean opening">
+ <label>Frame</label>
+ <div class="aspects"><button id="wide" aria-pressed="true"><i></i>16:9</button><button id="tall" aria-pressed="false"><i></i>9:16</button></div>
+ <div class="pair">
+ <div><label for="tempo">Tempo · BPM</label><input id="tempo" type="number" value="120" min="35" max="250" step="0.1"></div>
+ <div><label for="pace">Cut every</label><select id="pace"><option value="auto">Phrase</option><option value="2">2 beats</option><option value="4">4 beats</option><option value="8">8 beats</option><option value="16">16 beats</option></select></div></div>
+ <label for="world">Story</label>
+ <select id="world"><option value="signal">The key · Cody &amp; Claudia</option><option value="city">Run for it · Cody solo</option><option value="night">After midnight · Cody solo</option><option value="table">Table for two · Cody &amp; Claudia</option></select>
+ <div class="pair bottom"><button id="recut">Recut to beat</button><button id="undo" disabled>Undo edit</button></div>
+ </div>
+ <div id="clippane" hidden>
+ <label for="source" id="which">Source</label><select id="source"></select>
+ <div class="pair"><div><label for="begin">Cut at · sec</label><input id="begin" type="number" min="0" step="0.01"></div>
+ <div><label for="trim">In point · sec</label><input type="number" id="trim" min="0" step="0.01"></div></div>
+ <div class="pair"><div><label for="framing">Framing</label><select id="framing"><option value="fill">Fill</option><option value="fit">Fit</option></select></div>
+ <div><label for="pan">Focus</label><input aria-label="Horizontal crop position" type="range" id="pan" min="0" max="100" value="50"></div></div>
+ <label for="caption">Caption on screen</label><input type="text" id="caption" maxlength="96" placeholder="Optional lyric or line">
+ <div class="pair bottom"><button id="replace">Load a take</button><button id="split">Split here</button></div>
+ <input type="file" id="take" accept="video/*" hidden>
+ <p class="hint" id="shotnote"></p>
+ </div>
+</aside>
+</div>
+<section class="timeline" aria-label="Timeline">
+<div class="ruler"><h2 id="count">Sequence</h2><span id="tune">Original instrumental · 120 BPM</span></div>
+<div id="rail"><canvas id="wave" aria-hidden="true"></canvas><div id="shots"></div><div id="needle"></div></div>
+<div id="notice"><p id="message" role="status">Play Signal, or drop an audio file here. Your files stay on this device.</p><a id="result" hidden download>Save video</a><button id="cancel" hidden>Cancel export</button></div>
+</section>
+<div class="files"><button id="save">Save edit</button><button id="load">Open edit</button><button id="reset">Reset demo</button><button id="lrc">Load timed lyrics</button><button id="cues">Save captions</button><button id="brief">Shot list</button>
+<input id="lyrics" type="file" accept=".lrc,.srt,.vtt" hidden><input id="editfile" type="file" accept=".json" hidden></div>
+<section class="help">
+ <article><h3>Your song, your cut.</h3><p>Drop in an audio file to get a first cut. The tempo is an estimate. Set the BPM and pace, then recut. Select a frame in the strip to change that shot. Save the edit before leaving.</p><p><a href="VIDEO.html">Start here</a> · <a href="signal.mp3" download>Get the demo track</a></p></article>
+ <article><h3>Direct a performance.</h3><p>These are silent takes. For singing, bring a performance recorded to your vocal. Load it on the shot and fine-tune the in point. Use timed lyrics for on-screen words.</p><p><a href="DIRECT.html">Shoot and sync a vocal</a> · <a href="FILM.html">Render a master</a></p></article>
+ <article><h3>Put it out.</h3><p>Export runs in real time. Keep this tab visible. Use a song you control. Publish under your own name and disclose AI assistance. Read the permissions for the supplied footage.</p><p><a href="CREDITS.html#make-something">Use and credits</a> · <a href="https://github.com/weidufanling/cody">GitHub</a></p></article>
+</section></main><footer>Silicon Chimp · Cody Studio &nbsp; / &nbsp; Claudia by anabology</footer>
+</body></html>

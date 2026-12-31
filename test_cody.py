@@ -11,6 +11,7 @@ from unittest.mock import patch
 
 import cody
 import cody_mcp as mcp
+from test_film import BoardTests
 
 
 class Kit(unittest.TestCase):
@@ -53,6 +54,83 @@ class Kit(unittest.TestCase):
         self.assertTrue(all(q["result"] is None for q in shot["review"]))
         self.assertIn("crystal-back.png", cody.shot("Walk", "city")["references"])
         self.assertIn("reunion.png", cody.shot("Look", "reunion")["references"])
+
+    def test_studio_angles(self):
+        for age, front, left, rear in (
+                (28, "angle-front", "angle-left", "angle-whole-rear"),
+                (45, "sky-mid", "sky-blue", "move-away"),
+                (70, "wheel-seventy", "wheel-near", "wheel-gravel")):
+            shot = cody.shot("Cody sings the last line and turns left.", age=age)
+            self.assertEqual((shot["mode"], shot["angle"]), ("studio", "left"))
+            self.assertEqual(shot["references"][:2], [left+".webp", front+".webp"])
+            self.assertEqual(shot["studio_refs"], shot["references"])
+            self.assertEqual(cody.shot("Left profile", age=age, angle="rear",
+                                       framing="wide")["references"][0], rear+".webp")
+            self.assertIn("aged " + str(age), shot["prompt"])
+        self.assertIn("after-echo.webp", cody.shot("Singing.", age=28)["references"])
+        self.assertIn("wheel-truing.webp", cody.shot("Cody laughs.", age=70)["references"])
+        for angle in ("elsewhere", "constructor", None):
+            with self.assertRaises(ValueError):
+                cody.shot("A nod", angle=angle)
+
+    def test_studio_age_and_casting(self):
+        ages = {p["file"]: 28 for p in cody.read_json("angles.json")}
+        for key, group in cody.PHOTO_SETS.items():
+            ages.update({name: p.get("age", group.get("age"))
+                         for name, p in cody.photographs(key).items()})
+        for age, table in cody.STUDIO_SHOTS.items():
+            for group in ("close", "wide", "action"):
+                for stem in table[group].values():
+                    name = stem + ".webp"
+                    self.assertEqual(ages[name], age)
+                    self.assertIn("cody://kit/" + name, mcp.RESOURCES)
+            for look in cody.DATA["looks"]:
+                for angle in cody.ANGLES:
+                    for framing in ("close", "wide"):
+                        record = cody.shot("Laughs.", look, framing, age=age, angle=angle, memory_age=9)
+                        self.assertEqual({ages[n] for n in record["references"]}, {age})
+                        self.assertIn("experiences age 9", record["prompt"])
+            self.assertEqual(cody.shot("A nod", age=age, appearance="a new face")["studio_refs"], [])
+        self.assertEqual(cody.shot("A nod", age=52)["mode"], "variation")
+
+    def test_studio_command_line_and_mcp(self):
+        shot = json.loads(subprocess.check_output(
+            [sys.executable, "-B", str(cody.ROOT / "cody.py"), "--age", "45",
+             "--framing", "wide", "--angle", "right", "Walking."], timeout=10))
+        self.assertEqual(shot["references"][0], "move-starboard.webp")
+        reply = mcp.call({"name": "cody_shot", "arguments": {
+            "action": "Walking.", "age": 45, "framing": "wide", "angle": "right"}})
+        self.assertEqual(shot, json.loads(reply["content"][0]["text"]))
+        self.assertTrue(mcp.call({"name": "cody_shot", "arguments": {
+            "action": "Cody waits.", "angle": "left/right"}})["isError"])
+
+    def test_browser_studio_tables(self):
+        js = cody.local_file("studio-refs.js").read_text(encoding="utf-8")
+        for name in ("STUDIO_SHOTS", "ANGLE_LABELS", "ANGLE_CUES", "ACTION_CUES"):
+            data, _ = json.JSONDecoder().raw_decode(js.split("const " + name + " = ", 1)[1])
+            self.assertEqual(data, json.loads(json.dumps(getattr(cody, name))))
+
+    def test_browser_and_python_agree(self):
+        import shutil
+        if not shutil.which("node"):
+            self.skipTest("Optional browser logic check needs Node.")
+        cases = [(age, angle, framing, action)
+                 for age in (28, 45, 70, 83)
+                 for angle in cody.ANGLES
+                 for framing in ("wide", "close")
+                 for action in ("Cody sings and turns left.", "Behind Cody", "Rear right",
+                                "Cody is laughing", "Cody shows a right cheek", "Cody runs.",
+                                "Left three-quarter", "Cody looks to the right.", "From above")]
+        program = """
+const vm=require('vm'), fs=require('fs');
+const box=vm.createContext({});
+vm.runInContext(fs.readFileSync('studio-refs.js','utf8'),box);
+const cases=JSON.parse(fs.readFileSync(0,'utf8'));
+console.log(JSON.stringify(cases.map(a=>box.studioRefs(...a))));
+"""
+        actual = json.loads(subprocess.check_output(
+            ["node", "-e", program], cwd=cody.ROOT, input=json.dumps(cases).encode(), timeout=12))
+        self.assertEqual(actual, [cody.studio_refs(*args) for args in cases])
 
     def test_variation(self):
         shot = cody.shot("Cody pockets the candle.", duo=True, place="diner",
@@ -490,7 +568,7 @@ class MoveTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Move.zip")) as pack:
             self.assertEqual(json.loads(pack.read("move.json")), cody.read_json("move.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "34eb7f8df180883b63cdd0d1e7a0019f465138d43f9d4646a9ca68392ef0feab")  # Saturday rate 1.8.0
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
             for photo in cody.move().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -610,7 +688,7 @@ class SkyTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Sky.zip")) as pack:
             self.assertEqual(json.loads(pack.read("sky.json")), cody.read_json("sky.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "3f7412f60f96d34e2d5d700bed3540f479ce5ad7287fbe8f14de6609095baf60")  # Fixed point 1.7.0
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
             for photo in cody.sky().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
@@ -716,7 +794,7 @@ class BirdTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Bird.zip")) as pack:
             self.assertEqual(json.loads(pack.read("bird.json")), cody.read_json("bird.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "568be1daa6f59f96ade14a2bf7bcb1cdeb6610a5fbbdd23435661ecde27b020b")  # Bird fare 1.6.0
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
             for photo in cody.bird().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
@@ -785,7 +863,7 @@ class FreewheelTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Freewheel.zip")) as pack:
             self.assertEqual(json.loads(pack.read("freewheel.json")), cody.read_json("freewheel.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "7439e25b068ca64dbe04096b75cc01fa1a225b99ab4d26c552c3b3a784802190")  # Freewheel 1.5.0
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
             for photo in cody.freewheel().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
@@ -849,6 +927,18 @@ class EditorialTests(unittest.TestCase):
 
 
 class StudioTests(unittest.TestCase):
+    def test_download_permissions(self):
+        from zipfile import ZipFile
+        terms = cody.local_file("CREDITS.md").read_bytes()
+        archives = sorted(cody.local_file("manifest.json").parent.glob("Cody-*.zip"))
+        self.assertGreaterEqual(len(archives), 9)
+        for archive in archives:
+            with self.subTest(archive=archive.name), ZipFile(archive) as pack:
+                if archive.name == "Cody-Studio.zip":
+                    self.assertTrue(pack.read("README.txt").endswith(terms))
+                else:
+                    self.assertEqual(pack.read("CREDITS.md"), terms)
+
     def test_studio_assets(self):
         import hashlib
         from pathlib import Path

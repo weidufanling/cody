@@ -20,9 +20,19 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 ## Make something
 
-Use this guide as a reference to draw, write, rehearse and plan your own Cody scenes. Try the tools locally. Share your own work under your own name. We’d love a link back to the guide. A suggested credit is “Cody by Silicon Chimp · weidu-cody.gzed9.chatgpt.site”. Credit Claudia separately when she appears. Say what was AI-assisted.
+[Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.
 
-This reference collection has no blanket commercial, merchandise, training or redistribution licence. For use of the supplied artwork, footage or recordings in a release, or to discuss other rights, [ask the studio](https://github.com/weidufanling/cody/issues/new). The Jam Room is a separate listening and mixing session. Other creators’ terms remain their own. Keep a copy of the source, version and permission for work you plan to publish.
+**You can make, publish and monetise your own music video starring Cody without asking Silicon Chimp first.** This includes new performances, videos cut in [Cody Studio](maker.html), remixes with your own music, social edits, thumbnails and trailers for your film.
+
+Silicon Chimp grants you non-exclusive, worldwide, royalty-free permission, for the rights it controls, to depict Cody, use the studio’s pictures as creative references, and adapt and incorporate the studio’s gallery art and [14 silent reels](MOTION.md) into those productions. You may edit, crop, colour, animate and combine the material and distribute the resulting video through platforms or distributors. You can use the original *Signal* instrumental in your own video edits too.
+
+- Release under your own artist name. Describe your work as independent. Keep official studio accounts and artist profiles separate.
+- Disclose AI assistance where used. A suggested credit is “Cody by Silicon Chimp · weidu-cody.gzed9.chatgpt.site”. For a duo, see [Claudia’s own terms](https://claudia.gallery/use/). We suggest “Claudia by anabology”.
+- Bring music, voices and additional footage you have permission to use. The Jam Room mix, separate recordings, voice cloning, third-party characters, marks and other people’s contributions need their own permissions. The demo song is separate from the duet.
+- Keep the shared material available to other creators. Claim only your own contributions in any rights management system. Leave shared clips and *Signal* out of exclusive fingerprint registrations.
+- This permission covers finished productions and their promotion. Selling or republishing the source collection as stock, releasing the supplied audio on its own, training models and making merchandise fall outside it. [Contact the studio](https://github.com/weidufanling/cody/issues/new) for other uses. Keep this version of the terms with your project.
+
+**Signal** is an original instrumental made with OpenAI Sound for this kit. The sample edits use the supplied silent archive performances. The small strip pictures and video cover are frame previews. They add no standalone works to the gallery.
 
 ## Where the materials come from
 
@@ -34,6 +44,6 @@ This reference collection has no blanket commercial, merchandise, training or re
 - **One Pair and its companion stories.** 28 new standalone works generated with OpenAI image generation, each from an individual prompt. Start with [One Pair](PAIR.md) and [the camera notes](RINK.md). The [illustrated reader](https://weidu-cody.gzed9.chatgpt.site/books.html#pair-01) gives the prompt and reference pictures for each work. The apparent photographs, handmade prints, toys and textiles are AI interpretations. The re-entry stamp and the roller rink belong to Silicon Chimp’s fiction.
 - **Story workshop.** Claude Fable 5.2 suggested the commentary mishap and a wordless apology. Gemini proposed the matching wheels and a partial print. Silicon Chimp with Codex developed the prose, illustrated stories and interactive desk. The four sound effects are synthesised locally in the browser. No microphone, audio upload or account is needed.
 - **Words and tools.** Silicon Chimp with OpenAI Codex. Claude Fable 5.2 contributed story starts and Gemini Neon contributed camera ideas for the [scene workshop](SCENES.md). All are creative suggestions. The character guide records the choices made for this edition.
-- **Before We Had Names.** An independent Silicon Chimp duet with AI-assisted lyrics, performances, instruments and imagery. The [public mix](https://jam.weidufanling.au/) is available at Weidu. This repository carries no soundtrack.
+- **Before We Had Names.** An independent Silicon Chimp duet with AI-assisted lyrics, performances, instruments and imagery. The [public mix](https://jam.weidufanling.au/) is available at Weidu. The duet soundtrack remains outside this repository.
 
 [Look through the gallery](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Propose a scene](CONTRIBUTING.md)

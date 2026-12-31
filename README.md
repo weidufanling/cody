@@ -4,6 +4,22 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
+## Make a music video with Cody
+
+[![Cody in Signal](signal-cover.jpg)](https://weidu-cody.gzed9.chatgpt.site/maker)
+
+[**Open the editor**](https://weidu-cody.gzed9.chatgpt.site/maker) · [Watch Signal](https://weidu-cody.gzed9.chatgpt.site/signal-landscape.mp4) · [Watch in portrait](https://weidu-cody.gzed9.chatgpt.site/signal-portrait.mp4) · [Release terms](CREDITS.md#make-something)
+
+Bring a song you control. Get an editable cut, replace any shot, add timed lyrics and export a music video on your own device. **You can publish and monetise your independent Cody video.** Check the terms for shared assets and music.
+
+| I want to… | Start here |
+| --- | --- |
+| Make a first cut without installing anything | [Five steps and the nine-shot demo](VIDEO.md) |
+| Have Cody sing my words | [Voice direction, shooting prompts and a lip check](DIRECT.md) |
+| Build a timed storyboard or render an MP4 | [Local Python and FFmpeg workflow](FILM.md) |
+| Keep the same face when Cody turns | [Age and angle selection](TOOLS.md) · [Studio references](STUDIO.md) |
+| Work with an assistant | [Agent instructions](SKILL.md) · [Local MCP](TOOLS.md) |
+
 ## Spin cycle
 
 [![A red sock on the lip of a steel drum. Framed by the opening, Cody leans in, mouth slightly open.](spin-porthole.webp)](SPIN.md)

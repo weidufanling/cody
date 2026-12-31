@@ -18,7 +18,8 @@ PHOTO_SETS = {
     "after": dict(category="After the show", prefix="after", index="editorial.json", age=28),
 }
 GUIDES = {**{key: key.upper() + ".md" for key in PHOTO_SETS}, "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
-          "motion": "MOTION.md", "scenes": "SCENES.md", "making": "MAKING.md"}
+          "motion": "MOTION.md", "scenes": "SCENES.md", "making": "MAKING.md",
+          "direct": "DIRECT.md", "video": "VIDEO.md", "film": "FILM.md", "credits": "CREDITS.md"}
 TAPS = re.compile(r"\b(two (?:little )?(?:taps|knocks)|(?:taps|knocks) twice)\b", re.I)
 WAIT = re.compile(r"\b(pause[sd]?|wait(?:s|ed|ing)?|reply|answer|silence|empty beat)\b", re.I)
 PLACES = {
@@ -271,8 +272,113 @@ def check_prompt(prompt):
             "guide": "CANON.md"}
 
 
+# The matching browser table in studio-refs.js is checked by test_cody.
+# These stems are editorial choices. Reels and memory ages never select a face.
+STUDIO_SHOTS = {
+    28: {
+        "close": {a: "angle-" + a for a in ("front", "left", "right", "rear",
+                  "left-turn", "right-turn", "left-rear", "right-rear", "above", "below")},
+        "wide": {a: "angle-whole-" + a for a in ("front", "left", "right", "rear")},
+        "action": {"laugh": "angle-laugh", "sing": "after-echo", "shout": "spin-shout",
+                   "breath": "angle-breath", "ear": "angle-silver", "hands": "angle-cuff",
+                   "run": "bird-dash", "sit": "after-layby", "walk": "after-jetty"},
+        "identity": "Platinum shag with dark roots. Keep the fine hair at the nape.",
+    },
+    45: {
+        "close": {"front": "sky-mid", "left": "sky-blue", "right": "sky-lock", "rear": "sky-neck"},
+        "wide": {"front": "move-tall", "left": "move-port", "right": "move-starboard", "rear": "move-away"},
+        "action": {"laugh": "sky-buried", "shout": "move-crest", "hands": "move-knot",
+                   "sit": "sky-atlas", "walk": "sky-rustcircle"},
+        "identity": "Platinum hair, lightly freckled skin and fine lines at the eyes.",
+    },
+    70: {
+        "close": {"front": "wheel-seventy", "left": "wheel-near", "right": "wheel-far", "rear": "wheel-nape"},
+        "wide": {"rear": "wheel-gravel", "right": "wheel-chalk"},
+        "action": {"laugh": "wheel-truing", "sit": "wheel-cage", "walk": "wheel-gravel",
+                   "hands": "wheel-teaspoon", "balance": "wheel-chalk"},
+        "identity": "Silver-white hair with pewter roots, white brows, weathered cheeks and deep smile lines.",
+    },
+}
+ANGLE_LABELS = {
+    "front": "Front view", "left": "Left profile", "right": "Right profile", "rear": "View from behind",
+    "left-turn": "Left three-quarter view", "right-turn": "Right three-quarter view",
+    "left-rear": "Rear three-quarter view from the left", "right-rear": "Rear three-quarter view from the right",
+    "above": "View from above", "below": "Low angle",
+}
+ANGLES = ("auto", *ANGLE_LABELS)
+# Use the same small set of English cues on the command line and in the workshop.
+ANGLE_CUES = [
+    (r"(left|right)[ -](?:rear|back)|(?:rear|back)[ -](left|right)", "rear-turn"),
+    (r"(left|right)[ -](?:three[ -]quarter|3/4|turn)|(?:three[ -]quarter|3/4)[ -](left|right)", "turn"),
+    (r"(?:from )?behind|rear(?: view)?|back (?:of (?:the )?head|to (?:us|(?:the )?camera))|turns? away|(?:walks?|runs?|moves?) away", "rear"),
+    (r"overhead|top[ -]down|from above|high angle|bird.s.eye", "above"),
+    (r"worm.s.eye|from below|low angle|floor level", "below"),
+    (r"(left|right)[ -](?:profile|cheek|temple|side of (?:the )?face)|(?:faces?|facing|turns?|turning|looks?|looking) (?:(?:to|towards) )?(?:the |his |her |their |camera |frame )?(left|right)", "profile"),
+]
+ACTION_CUES = [
+    ("sing", r"sing|sings|singing|sang|sung|belts?|croons?|vocals?|lip[ -]?sync(?:s|ing)?"),
+    ("laugh", r"laugh(?:s|ing|ed)?|grin(?:s|ning)?|smil(?:e|es|ing)"),
+    ("shout", r"shout(?:s|ing)?|yell(?:s|ing)?|scream(?:s|ing)?"),
+    ("breath", r"breath(?:e|es|ing)?|exhal(?:e|es|ing)|inhal(?:e|es|ing)"),
+    ("ear", r"ear(?:ring)?s?|silver drops?"),
+    ("balance", r"balanc(?:e|es|ing)|dance|dances|dancing"),
+    ("run", r"run|runs|running|sprint(?:s|ing)?"),
+    ("walk", r"walk(?:s|ing)?|stride|strides|striding"),
+    ("sit", r"sit|sits|sitting|seated"),
+    ("hands", r"hands?|fingers?|cuffs?"),
+]
+
+
+def studio_angle(angle="auto", action=""):
+    """Resolve an explicit angle first, then an English cue. Sides belong to Cody."""
+    if angle not in ANGLES:
+        raise ValueError("Choose a listed studio angle.")
+    if angle == "auto":
+        for pattern, value in ANGLE_CUES:
+            match = re.search(r"\b(?:" + pattern + r")\b", action.lower())
+            if not match:
+                continue
+            if match.groups():
+                side = match[1] or match[2]
+                return side + {"profile": "", "turn": "-turn", "rear-turn": "-rear"}[value]
+            return value
+        return "front"
+    return angle
+
+
+def studio_refs(age=28, angle="auto", framing="close", action=""):
+    """Return ordered, age-matched WebPs. A missing view uses neighbouring angles."""
+    if age is None:
+        age = 28
+    if type(age) is not int or age < 18 or framing not in ("close", "wide"):
+        raise ValueError("Choose an adult age and close or wide framing.")
+    if not isinstance(action, str) or len(action) > 1200:
+        raise ValueError("Use up to 1200 characters for action.")
+    view = studio_angle(angle, action)
+    if age not in STUDIO_SHOTS:
+        return []
+    table = STUDIO_SHOTS[age]
+    head, body = table["close"], table["wide"]
+    side = view.split("-")[0]
+    nearest = "rear" if view.endswith("-rear") else side if side in head else "front"
+    stems = []
+    if framing == "wide" and nearest in body:
+        stems.append(body[nearest])
+    stems.append(head.get(view, head[nearest]))
+    if side in ("left", "right") and side != nearest:
+        stems.append(head[side])
+    stems.append(head["front"])
+    if framing == "wide" and nearest not in body:
+        stems.append(body["rear"])  # At seventy, a scale reference only.
+    for key, pattern in ACTION_CUES:
+        if key in table["action"] and re.search(r"\b(?:" + pattern + r")\b", action.lower()):
+            stems.append(table["action"][key])
+            break
+    return [stem + ".webp" for stem in dict.fromkeys(stems)]
+
+
 def shot(action, look="performance", framing="close", duo=False, *,
-         place=None, age=None, memory_age=None, appearance=None,
+         place=None, age=None, angle="auto", memory_age=None, appearance=None,
          claudia_memory_age=None, claudia_appearance=None):
     """Return a text brief. An alternate appearance replaces the source portrait."""
     action = _text(action, "action", 1200)
@@ -297,13 +403,28 @@ def shot(action, look="performance", framing="close", duo=False, *,
     parts = ["Close shot." if framing == "close" else "Wide shot."]
     if place:
         parts.extend([PLACES[place] + ".", SET_DETAILS[place]])
+    view = studio_angle(angle, action)
+    photos = studio_refs(age, view, framing, action) if appearance is None else []
+    if angle != "auto" or view != "front":
+        parts.append(ANGLE_LABELS[view] + ".")
+    if photos:
+        identity = DATA["identity"][framing]
+        if age is not None:
+            identity = (f"Cody is an androgynous adult aged {age}. " + STUDIO_SHOTS[age]["identity"] +
+                        " Grey-blue eyes, a blue left temple and a long pale lock on the right. "
+                        "A broken red mark crosses the left eye with a separate slash on the left cheek. "
+                        "Keep a short brushstroke under the right eye and silver discs in thin hoops.")
+        parts.append(identity)
     if appearance is None and age is None:
-        parts.append(DATA["identity"][framing])
         keys = ["turnaround", "archive_front", "archive_turn"]
         if look == "performance" and framing == "wide":
             keys.append("body_study")
         checks = [rule for rule in DATA["checks"] if "Claudia" not in rule]
         mode = "source"
+    elif photos:
+        keys = []
+        checks = [rule for rule in DATA["checks"] if "Claudia" not in rule]
+        mode = "studio"
     else:
         detail = (_text(appearance, "appearance", 400) if appearance is not None
                   else "platinum hair, an icy left temple, broken red paint over the "
@@ -318,11 +439,17 @@ def shot(action, look="performance", framing="close", duo=False, *,
     if look == "city":
         if place:
             wardrobe = wardrobe.replace(" on the crystal street", "")
-        keys.append("archive_walk")
+        if not photos or age is None:
+            keys.append("archive_walk")
     elif look == "reunion":
-        keys.append("archive_reunion")
+        if not photos or age is None:
+            keys.append("archive_reunion")
     parts.append(wardrobe)
-    refs = [bank[k] for k in keys]
+    refs = photos + [bank[k] for k in keys]
+    if photos:
+        checks.append("Keep the requested wardrobe. Use action photos for movement only.")
+        if age == 70 and framing == "wide":
+            checks.append("At seventy, check body scale in the location photos and identity in the portrait.")
     if claudia_appearance is not None:
         detail = _text(claudia_appearance, "claudia_appearance", 400)
         parts.append(f"Claudia chooses an adult disguise with {detail.rstrip('.')}.")
@@ -345,6 +472,7 @@ def shot(action, look="performance", framing="close", duo=False, *,
     checks.append("Can you see or hear the pause after the two taps? Who gets to answer?")
     return {
         "mode": mode, "look": look, "framing": framing, "duo": duo,
+        "angle": view, "studio_refs": photos,
         "place": PLACES.get(place), "age": age if age is not None else "late twenties",
         "memory_age": memory_age, "claudia_memory_age": claudia_memory_age,
         "prompt": " ".join(parts), "references": refs,
@@ -521,6 +649,7 @@ def main():
     mode.add_argument("--check", action="store_true", help="Verify hashes and shot records")
     p.add_argument("--look", choices=list(DATA["looks"]), default="performance")
     p.add_argument("--framing", choices=list(DATA["identity"]), default="close")
+    p.add_argument("--angle", choices=ANGLES, default="auto", help="Cody’s side facing the lens. Auto reads the action.")
     p.add_argument("--place", choices=list(PLACES))
     p.add_argument("--age", type=int, help="Adult performer age, 18 or older")
     p.add_argument("--memory-age", type=int, help="Age within a remembered experience")

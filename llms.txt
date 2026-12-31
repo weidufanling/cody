@@ -1,5 +1,12 @@
 # Cody by Silicon Chimp
 
+- [Make a music video](VIDEO.md)
+- [Performance and sync](DIRECT.md)
+- [Desktop commands](FILM.md)
+- [Example timeline](signal.json)
+- [Video editor](maker.html)
+- [Music video permissions](CREDITS.md#make-something)
+
 > The fictional performer in So Clean and Before We Had Names. He/him and she/her. Reference library, local tools and a story about two taps.
 
 ## Read
