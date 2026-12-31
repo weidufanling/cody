@@ -1,0 +1,343 @@
+[
+  {
+    "id": "trot-stairs",
+    "file": "trot-stairs.webp",
+    "age": 28,
+    "group": "Upstairs",
+    "width": 1024,
+    "height": 1536,
+    "title": "Borrowed from a cow",
+    "caption": "He checked twice. The bag definitely said horse.",
+    "alt": "With rain beading on his yellow shirt, Cody climbs a steel staircase with four split black hooves dangling from one hand.",
+    "angle": "Full length from the landing, facing camera",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Vertical 2:3 photo. Full length. On the top landing of a very steep exterior galvanised stair in a wet bluestone laneway between old red brick theatres. From the open stage door looking down the stairs. He is coming up the final few steps, carrying four fat black felt theatrical hoof overshoes together by their long joined laces in one hand, other palm on the worn blue handrail. Looking straight up towards his friend with a wry, slightly apprehensive smile. Grey morning, light rain in hair, wet railing, far below a tiny puddle reflects cold sky. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-front.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "b3e21cfe9acfcd8fac8f86fdb439627560003b7f054c0af0c14ea920cacf3b74"
+  },
+  {
+    "id": "trot-rail",
+    "file": "trot-rail.webp",
+    "age": 28,
+    "group": "Upstairs",
+    "width": 1024,
+    "height": 1536,
+    "title": "Long division",
+    "caption": "“All the animals are down the end, between the clergy and the sea.”",
+    "alt": "Cody walks under a skylight between rails of stage costumes, trailing both hands over the cloth. A white boa snags his arm.",
+    "angle": "Full length from behind",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Vertical 2:3. Directly behind him, full figure, camera at shoulder height. Imagine the long arched top-floor storeroom of a Victorian theatre. He strides away, his hands skimming the outrageously elaborate hanging costumes to either side of him like a swimmer. A white ostrich feather boa brushes one shoulder. Tightly packed rails of burgundy velvet, tarnished sequins, pistachio feathers, red taffeta and faded ballet satin. Tangible forest of texture on both sides pressing very close. Warm pale skylight ahead, cool shadows. Rear of correct tousled blonde haircut, longer on frame right. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "5390fe12e23ce19cf71c4009c0445496e3a6fcc56e522de755a7fca7f0b31a26"
+  },
+  {
+    "id": "trot-hoops",
+    "file": "trot-hoops.webp",
+    "age": 28,
+    "group": "Upstairs",
+    "width": 1254,
+    "height": 1254,
+    "title": "The underskirt",
+    "caption": "A small shower of dust was included in the hire.",
+    "alt": "Cody squints up at us through the ivory rings of a crinoline, hands in his pockets.",
+    "angle": "Front from directly above",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Square photograph. An almost vertical view looking straight down through the small waist and widening rings of a suspended ivory wire and cotton crinoline in an old timber costume loft. Crisp view of Cody from the waist up in the circular opening, looking curiously straight up at camera with one eye screwed shut against a piece of dust. The soft concentric hoops overlap only the periphery. Worn dimpled honey pine floor, pale skylight throwing elliptical shadows. Lovely unexpected graphic picture with the face right at its centre. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-above.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "22ae464152181be809b4bbc838decc638d844a836a19c05cc2a2a8b327e865f5"
+  },
+  {
+    "id": "trot-hats",
+    "file": "trot-hats.webp",
+    "age": 28,
+    "group": "Upstairs",
+    "width": 1536,
+    "height": 1024,
+    "title": "A hat for the occasion",
+    "caption": "Claudia was about to make her first alteration.",
+    "alt": "Cody stoops to study a frayed black top hat. The shadow of a hand holding a roll of tape falls on the wall behind him.",
+    "angle": "Tight right profile at shelf height",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal 3:2 photograph with extraordinary compositional depth. Throat-up, precise right profile looking to frame RIGHT. In an old milliner's storage loft he ducks as low as the shelf and scans it, nose almost touching the brim of a magnificent shabby black top hat. Out-of-focus brim of another hat in foreground below. A narrow line of golden light on his near eye and a few loose blonde hairs. Through the gap beyond him we see the sharp cast shadow of a forearm holding a roll of tape against a duck-egg blue wall. The arm itself is out of sight. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-right.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "d01a56072ac55d0bc74e66aac06619cfb8e051faa3819d5e144dd23573b851d2"
+  },
+  {
+    "id": "trot-tulle",
+    "file": "trot-tulle.webp",
+    "age": 28,
+    "group": "The fitting",
+    "width": 1024,
+    "height": 1536,
+    "title": "Lost property",
+    "caption": "Something down there had just sneezed.",
+    "alt": "Framed by pink tulle, Cody bends over to look into a trunk. Half a dozen sequins cling to his hair.",
+    "angle": "Face on from the bottom of a trunk",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Vertical 2:3 photograph from INSIDE a big open theatrical wardrobe trunk. Cloudy layers of ballet tutus in soft pale pink and peach netting make a great halo of rosy froth at the lens. He is leaning down towards us square to the camera peering into the trunk, pupils looking down at something alarmingly near. Hair hangs forward. Several stray sequins in his hair. Huge skylight behind him. Great intimacy, hands out of frame. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-front.webp",
+      "angle-above.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "868ad7527e3af981a2fd2dda28a2fd0b52827189e597f24758bf0ddb947662ab"
+  },
+  {
+    "id": "trot-partners",
+    "file": "trot-partners.webp",
+    "age": 28,
+    "group": "The fitting",
+    "width": 1536,
+    "height": 1024,
+    "title": "Double billing",
+    "caption": "The photographer asked the one on the left to cheer up a bit.",
+    "alt": "Cody stands shoulder to shoulder with an enormous blue velvet horse head on a dress form. Both stare straight ahead.",
+    "angle": "Front, with flash",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal 3:2. A very formal portrait of two equals, waist up, caught by direct flash. Cody standing on the left stares straight into lens, mouth deadpan, one eyebrow barely raised. Immediately beside him on a dressmaker’s dummy neck, also facing straight at camera at exactly the same height, is a ridiculous horse head. The prop is an oversized old-fashioned handmade pantomime horse head, faded cornflower blue cotton velvet over papier-mâché, broad rounded oatmeal coloured muzzle with two sewn black felt oval nostrils, upright stuffed ears, floppy navy wool fringe and mane, enormous round black glossy button eyes, no bridle or teeth. It is unmistakably an empty costume head. Old theatre workroom wall of scratched pale seafoam green paint, the flash shadows cut hard diagonally behind their heads. Little scraps of blue velvet on his shirt. No hands in frame. Hilariously dry. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-front.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "b02ae2b085f3e2ab8cab0b5e7f09ab8a6eb0609994aaee791603dbfa0bcf2254"
+  },
+  {
+    "id": "trot-hello",
+    "file": "trot-hello.webp",
+    "age": 28,
+    "group": "The fitting",
+    "width": 1536,
+    "height": 1024,
+    "title": "Best of luck",
+    "caption": "It tasted of an old tennis ball.",
+    "alt": "With his eyes shut, Cody leans over a tin of brass pins to kiss the horse on its broad cloth nose.",
+    "angle": "Table height, left profile",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal 3:2 photograph, intimate side-by-side close up at cutting table height, engraved metal tin of brass safety pins out of focus in the very bottom of frame. On the right, Cody in exact left profile, nose pointing towards frame LEFT and eyes tightly closed, leans across and gently plants a comic kiss with pursed lips on the tip of a giant blue theatrical horse's snout resting on the workbench on the left. His lips touch velvet. The prop is an oversized old-fashioned handmade pantomime horse head, faded cornflower blue cotton velvet over papier-mâché, broad rounded oatmeal coloured muzzle with two sewn black felt oval nostrils, upright stuffed ears, floppy navy wool fringe and mane, enormous round black glossy button eyes, no bridle or teeth. It is unmistakably an empty costume head. Pools of warm winter sun from the transom, dusty shadows and the green of the old timber room. Show the very slight crease of skin where his lips press against the fabric. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-left.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "d36378b9fdc14cde65512f6903a0f4c942dad797683ea05da5b46fb715ff4bf7"
+  },
+  {
+    "id": "trot-dressage",
+    "file": "trot-dressage.webp",
+    "age": 28,
+    "group": "Rehearsal",
+    "width": 1024,
+    "height": 1536,
+    "title": "An ordinary walk",
+    "caption": "“You’re going to need those hands for the head.”",
+    "alt": "Cody lifts one knee and crooks his wrists like a pair of hooves against a pale green wall.",
+    "angle": "Full length, right profile",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Vertical 2:3 full body portrait in the rehearsal hall. Exact right profile, nose to frame RIGHT. Perfectly balanced on one flat foot, very proud posture, lifts other knee to hip height and points the toe of its white plimsoll to the floor. Both forearms raised, hands curled loosely down at wrists like two hooves. Lips pursed with exaggerated dignity. A pale, worn, blue-green plaster wall, line of dark wooden skirting, gleaming pine boards with one white rehearsal tape mark. Bright diagonal window light and clear shadow behind him. Classic dance photography with a dry wit. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-right.webp",
+      "angle-right.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "d2eadfc1ed5741cebe04ecd75e4e7f5f750393aeeb6ea827bad8fdf20703abbd"
+  },
+  {
+    "id": "trot-runup",
+    "file": "trot-runup.webp",
+    "age": 28,
+    "group": "Rehearsal",
+    "width": 1536,
+    "height": 1024,
+    "title": "Just popping out",
+    "caption": "He was only going for milk.",
+    "alt": "Both arms trailing, Cody sails over a tiny wooden box against a faded cloth painting of the Alps.",
+    "angle": "Full length in flight, left profile",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal 3:2 photograph shot from the side. Full body frozen sharply at the top of an almost absurdly high, athletic stag leap over a single very small wooden apple box, centre stage. Sharp LEFT profile, moving to frame LEFT, leading knee bent up, trailing leg bent back, arms swept out and back, fingers loose. White canvas shoes. Hair going up. His face is very serious. Show both shoes and gap of air and shadow underneath. Across the background a spectacular aged painted cloth theatre backdrop of the Swiss Alps, pastel blue sky, seam in the canvas in plain view above him. Daylight rehearsal, gap between the edge of the canvas and the worn boards. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-left.webp",
+      "angle-left.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "8a2776a3a3755ee85584e61f15408006d184942b6d26fa25a20f907b14dafe69"
+  },
+  {
+    "id": "trot-echo",
+    "file": "trot-echo.webp",
+    "age": 28,
+    "group": "Rehearsal",
+    "width": 1536,
+    "height": 1024,
+    "title": "Two cents a lesson",
+    "caption": "They found a two-cent piece inside. It jumped every time she landed.",
+    "alt": "Cody rests his cheek on a wooden box beside a copper coin, looking up with the start of a smile.",
+    "angle": "Close left three-quarter view at box height",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal landscape 3:2, camera nearly touching the wood. Intimate cinematic CLOSEUP of Cody's face in repose, utterly absorbed in listening, in an empty theatre rehearsal room. His right ear rests flat on the honey pine lid of a worn wooden stage box, the long white lock spread over the wood. The camera is on the same plane as the wood, facing him, his own LEFT cheek and blue temple uppermost, the zigzag and hanging silver disc earring and crinkled little deadpan half smile very clearly visible. He looks up past us at his best friend with a gleam of sudden mischievous understanding in his eyes. Foreground on the wood in front of him a small, very old copper coin lies flat, no legible design. The varnish reflects a blurred trace of his yellow shoulder, above him against the deep olive wall a high window casts a grid of soft golden light. Crop tightly around the face and wood. Hands, lower body, legs and feet all outside frame. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-left-turn.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "8d6535c1293be0504e6e84127d0f33c6b63af2060d9add726393b614eeb5ea61"
+  },
+  {
+    "id": "trot-wings",
+    "file": "trot-wings.webp",
+    "age": 28,
+    "group": "The matinée",
+    "width": 1024,
+    "height": 1536,
+    "title": "House seats",
+    "caption": "The man from the oven shop was in the second row.",
+    "alt": "Cody peers through a narrow gap in heavy red stage curtains.",
+    "angle": "Close left three-quarter view",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Vertical 2:3 tightly framed photo from behind heavy wine red velvet stage curtains. A sliver of warm light from the stage catches a tense, left three-quarter view peering through the slit towards frame LEFT. We see the blue temple, the natural red paint, a part of the white fringe, nostrils slightly flaring, lips parted, right on the cusp of speaking. Visible velvet nap and frayed edge of the curtain, deep nearly black folds across the other half of the frame, gold tungsten footlight skimming his features from low in front. No hands. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-left-turn.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "40f2bf7c4dca5b62bf9164ab25cbeeb28bae476cdfb0811c2a2c590d9f635cd3"
+  },
+  {
+    "id": "trot-blue",
+    "file": "trot-blue.webp",
+    "age": 28,
+    "group": "The matinée",
+    "width": 1024,
+    "height": 1536,
+    "title": "Top of the bill",
+    "caption": "“Are my ears straight?” “Which ones?”",
+    "alt": "A blue velvet horse head sits above Cody’s face. A matching cape with silver stars drapes over his yellow T-shirt.",
+    "angle": "Front, chest up",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Portrait 2:3. A tender and slightly ludicrous waist up portrait centre stage looking into the lens. He is halfway into a pantomime horse costume for the first time. The headpiece is tipped up on his head like an incredibly tall hat, leaving his face uncovered underneath the chin of the puppet. The prop is an oversized old-fashioned handmade pantomime horse head, faded cornflower blue cotton velvet over papier-mâché, broad rounded oatmeal coloured muzzle with two sewn black felt oval nostrils, upright stuffed ears, floppy navy wool fringe and mane, enormous round black glossy button eyes, no bridle or teeth. It is unmistakably an empty costume head. A large loose blue velvet cloak speckled with tiny hand-sewn silver stars hangs around his shoulders like an enormous royal cape and his regular yellow shirt shows at the neck. Let the silhouette of the entire headpiece including ears show. A slightly anxious matter-of-fact expression, a hard-edged warm circle of spotlight on worn antique red curtains, stage seen from the stalls. Arms loose at sides inside the cloak. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-front.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "81e4b4a6c548da2575079e20149217f4df0c9984d7d44d5c38ed5421b7991d77"
+  },
+  {
+    "id": "trot-crossing",
+    "file": "trot-crossing.webp",
+    "age": 28,
+    "group": "The matinée",
+    "width": 1536,
+    "height": 1024,
+    "title": "A horse crosses",
+    "caption": "One end of June had been practising since April.",
+    "alt": "Under painted mountains, Cody plants two white shoes at the front of a long blue pantomime horse. At the back Claudia dances in black tap shoes.",
+    "angle": "Wide from the stalls, left profile",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal landscape 3:2 editorial colour photo taken straight on from the stalls, entire pantomime horse in profile facing frame LEFT. Beautiful handmade blue pantomime horse in a rehearsal on the old wooden stage. A recognisable comic two-person stage costume, two adults sharing a single great continuous drape of faded cornflower blue velvet speckled with little stitched silver stars. The cloth roof arches from shoulders to rump like a long low tent, with a navy yarn tail at its right end. From under the straight lower hem emerge exactly FOUR HUMAN LEGS in black trousers. The front two feet, in white sneakers, stand together. The back two feet wear black tap shoes, one poised on tiptoe, the other lifted with bent knee. The second person is wholly hidden apart from their legs. Only one human face visible, Cody's, in left profile popping out beneath the tilted up hollow horse head at front left. The whole outfit is one long funny horse. The prop is an oversized old-fashioned handmade pantomime horse head, faded cornflower blue cotton velvet over papier-mâché, broad rounded oatmeal coloured muzzle with two sewn black felt oval nostrils, upright stuffed ears, floppy navy wool fringe and mane, enormous round black glossy button eyes, no bridle or teeth. It is unmistakably an empty costume head. Amber stage lighting, old hand painted Alpine mountain backdrop behind, front curtain barely visible. Show head to toe, all ears, all shoes and room around all sides. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-left.webp",
+      "angle-left.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "8ec3db7e51a587901e060e2f3fa83a8ce37e706bdb01e856ef300a11d651a5c6"
+  },
+  {
+    "id": "trot-private",
+    "file": "trot-private.webp",
+    "age": 28,
+    "group": "The matinée",
+    "width": 1536,
+    "height": 1024,
+    "title": "An inside joke",
+    "caption": "It took a full minute for June to pull herself together.",
+    "alt": "Cody laughs with his eyes squeezed almost shut. Bright pinholes in blue cloth scatter dots of light over his face.",
+    "angle": "Face on, extreme close-up",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Landscape 3:2, very tight documentary picture taken inside the pantomime horse, from the back half looking towards the front half. Under a brilliant dark cobalt blue cloth canopy, Cody has turned round towards us to laugh helplessly, eyes almost squeezed shut, sweat beginning at hairline. A sliver of lemon yellow T-shirt along bottom edge. Frame the FACE ONLY from chin to hairline, the nape blocked by a fold of blue cloth. The roof is worn through here and there and beads of glowing golden stage light scatter across the cheeks and the blue cloth like tiny pinprick constellations. The face glows warmly in reflected floor light. No limbs, hands or body visible, choose the most intimate human moment. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-laugh.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "483621eace822ef8059cf034531b5816e8e7e2e40514f01dc7f9f641db3958b6"
+  },
+  {
+    "id": "trot-roses",
+    "file": "trot-roses.webp",
+    "age": 28,
+    "group": "After the curtain",
+    "width": 1024,
+    "height": 1536,
+    "title": "For the dancer",
+    "caption": "“They’re from the Wednesday class. Apparently they made you a vase as well.”",
+    "alt": "Cody leans in a green dressing room doorway, grinning, with a huge bunch of red and pink tissue flowers.",
+    "angle": "Full length, right three-quarter view",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Vertical 2:3 shot, from just inside the green-room doorway. He is standing leaning against a chipped pale green architrave, turned towards frame right in three quarter profile, slack jawed with delighted surprise. Both arms are full of a quite enormous bunch of crumpled red and bright pink flowers made by hand from tissue paper on long green pipe cleaners, tightly wrapped together in brown butcher paper. Faces of the blooms are clearly handmade and the bouquet is nearly as big as he is. His hands are hidden behind it. Small warm vanity bulbs to one side and old green wall. On the point of laughter. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-right-turn.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "b721c2e50b35ba41334fe6234adbd5cd66fe62c8a7c9a60c3379efb4fb59e279"
+  },
+  {
+    "id": "trot-floor",
+    "file": "trot-floor.webp",
+    "age": 28,
+    "group": "After the curtain",
+    "width": 1536,
+    "height": 1024,
+    "title": "Five minutes",
+    "caption": "At five past four they asked the front of the horse to please stop snoring.",
+    "alt": "Cody lies on a worn floral rug with a blue feather across his forehead and tiny silver stars in his hair.",
+    "angle": "Front, directly overhead",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal 3:2, camera on ceiling pointing straight down. A fully horizontal close-up, Cody lies on his back on a fraying olive Persian rug in the green room, eyes closed, head tilted slightly to one side, exhausted after a performance, sweat drying on his temples and lips very slightly open. Both earrings lie against his neck or the rug, pulled by gravity. A single pale blue ostrich feather has drifted onto his forehead, a few tiny silver stars of stage confetti still in his pale hair. A quiet slant of late light. A private moment. Frame tightly to avoid any hands. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-front.webp",
+      "angle-above.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "b4ddb7110d08f0deb1383ad9dab84a32fab6286efdcf580d86ce2702e2381420"
+  },
+  {
+    "id": "trot-delivery",
+    "file": "trot-delivery.webp",
+    "age": 28,
+    "group": "After the curtain",
+    "width": 1024,
+    "height": 1536,
+    "title": "The good umbrella",
+    "caption": "June had to be returned dry. There was nothing in the agreement about Cody.",
+    "alt": "Rain beads on the back of Cody’s yellow shirt as he holds an umbrella over June’s head and folded costume on a wooden table.",
+    "angle": "From behind at shoulder height",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Portrait orientation 2:3. Waist up directly behind Cody in the rain outside the theatre stage door. We see ONLY the BACK of his head with the longer lock falling to his own right. Cody stands still in left foreground, shoulders square. Left hand in trouser pocket. With right hand lifted at shoulder height he holds a navy umbrella out over his FRIEND, the big textile pantomime horse prop on a wooden loading bench facing him. Nobody else here. The prop is a comically regal oversized handmade dusty cornflower blue velour horse head, upright ears, dark navy wool yarn mane, round shiny black button eyes and large round oatmeal coloured cloth muzzle with flat black oval felt nostrils. Star embroidered faded blue velvet cape folded neatly underneath it. No real animals. It is outside about to be loaded into a van, and he is giving it the entire umbrella. The picture is about the relationship between the two of them. Place a single golden workshop lamp above the navy umbrella, reflected on its wet crown, sheets of backlit rain falling around them in the blue dusk, warm ochre roughcast wall and an edge of inky wet lane to the left. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-whole-rear.webp",
+      "angle-right.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "cc322930becbd5930a51d0d83d328dfd1c4de1c37ecd233d062a466c0878e69f"
+  },
+  {
+    "id": "trot-tram",
+    "file": "trot-tram.webp",
+    "age": 28,
+    "group": "After the curtain",
+    "width": 1536,
+    "height": 1024,
+    "title": "The window seat",
+    "caption": "Claudia played him the whole thing again on the glass.",
+    "alt": "With one knee drawn up, Cody rests his forehead on a rain-streaked tram window. His reflection smiles back amid the red lights.",
+    "angle": "Seated, right profile",
+    "prompt": "A single new exceptionally photorealistic colour photograph from an intimate documentary about a small theatre company in Melbourne. The reference photographs show one person, Cody, fictional musician age 28. Cast this exact person. Keep his lean androgynous build and face, proportions, grey eyes, dark brows and roots, uncombed asymmetric platinum shag, slim silver discs hanging inside thin circular earrings. His own LEFT is the blue cropped temple, angular dark red paint around his eye zigzagging to his nose and a separate cheek slash. His own RIGHT has the long white lock, red under-eye dash and faint jaw swipe. Do not mirror him. Change clothes for rehearsal. Plain washed lemon-yellow short sleeve cotton crew neck T-shirt loose and untucked, loose black straight work trousers and worn white low canvas plimsolls with white laces. No jacket or hood. Horizontal 3:2, seated exact right profile nose to RIGHT at the rain-streaked window of an old tram going through Melbourne at night. He is on the left third of frame, eyes closed with his cheek resting against the cold glass and an exhausted, happy, tiny smile. Earring tipped towards the glass. His faint reflection, accurately reversed, faces him in the window, city traffic disintegrates into abstract red and amber bokeh through beads of water. Stray thread of blue yarn stuck to his yellow cotton shoulder. The blue vinyl seat just visible. A quiet little ending. No other people visible. Exquisitely observed practical light and tonal transitions. Honest film detail, skin and pores, textiles, tiny flaws. Human anatomy and physical weight matter. Candid and alive, no retouching, no illustration, no text, branding, collage, border or watermark. One full bleed photographic image.",
+    "refs": [
+      "angle-right.webp",
+      "angle-front.webp"
+    ],
+    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "sha256": "9c8161510914c342c69199fc32306f87cd7c800e453d87ae398d594460069462"
+  }
+]

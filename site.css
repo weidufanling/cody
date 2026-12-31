@@ -143,3 +143,15 @@
 .page p:has(span[id^="aisle-"]) + h2{margin-top:.5em}
 .page img[src^="aisle-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="aisle-"]) p{overflow-wrap:anywhere}
+
+/* Focus portrait thumbnails on the action. Lightbox and downloads retain the full composition. */
+.tile img[data-photo="trot-stairs.webp"],.tile img[data-photo="trot-rail.webp"],.tile img[data-photo="trot-dressage.webp"],.tile img[data-photo="trot-roses.webp"]{object-position:50% 4%}
+.tile img[data-photo="trot-delivery.webp"]{object-position:50% 22%}
+.tile img[data-photo="trot-wings.webp"]{object-position:50% 40%}
+.tile img[data-photo="trot-blue.webp"]{object-position:50% 28%}
+
+#trot{scroll-margin-top:8rem}
+.page span[id^="trot-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="trot-"]) + h2{margin-top:.5em}
+.page img[src^="trot-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="trot-"]) p{overflow-wrap:anywhere}

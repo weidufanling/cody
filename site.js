@@ -85,6 +85,7 @@ function appendCards(amount){
   card.className='picture';
   b.className='tile';b.setAttribute('aria-haspopup','dialog');
   image.alt=p.alt;image.loading='lazy';image.decoding='async';
+  image.setAttribute("data-photo",p.file);
   smallPicture(image,p.file);
   title.textContent=p.title;
   small.textContent=p.category==='Stories'?p.source.split(' · ')[0]:p.category;

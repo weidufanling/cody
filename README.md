@@ -20,6 +20,14 @@ Bring a song you control. Get an editable cut, replace any shot, add timed lyric
 | Keep the same face when Cody turns | [Age and angle selection](TOOLS.md) · [Studio references](STUDIO.md) |
 | Work with an assistant | [Agent instructions](SKILL.md) · [Local MCP](TOOLS.md) |
 
+## The back half
+
+[![Cody stands shoulder to shoulder with an enormous blue velvet horse head on a dress form. Both stare straight ahead.](trot-partners.webp)](TROT.md)
+
+Claudia has a tap solo. Cody has to walk in a straight line. They’re playing the same horse.
+
+[**See 18 photographs**](https://weidu-cody.gzed9.chatgpt.site/#trot) · [Read Four left feet and try a prompt](TROT.md) · [Download photos and captions](Cody-Trot.zip) · [Image data](trot.json)
+
 ## The back row
 
 [![A bar of sunlight crosses Cody’s eyes between two big reels. A bare bulb hangs above him.](aisle-pair.webp)](AISLE.md)
@@ -163,14 +171,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [302 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [320 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **274 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board and 16 from The back row. Four studies and 24 film stills bring the gallery to 302. Frame exports are counted separately.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **292 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board, 16 from The back row and 18 from The back half. Four studies and 24 film stills bring the gallery to 320. Frame exports are counted separately.
 
 ## Run it at home
 

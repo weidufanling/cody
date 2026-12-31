@@ -32,3 +32,5 @@ For Spin cycle use SPIN.md and spin.json. Keep Cody at 28. Check the left temple
 For The high board use TIDE.md and tide.json. Match the age and angle of each photograph. Keep wind direction and reflected light consistent between cuts.
 
 For The back row use AISLE.md and aisle.json. Keep Cody at 28. Match the height of the neighbouring chair and the direction of the screen light between shots.
+
+For The back half use TROT.md and trot.json. Keep Cody at 28. Follow the foot that takes his weight when you cut from rehearsal to the performance.

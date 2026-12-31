@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.3.0 · The back half · 31 December 2026
+
+[Four left feet](TROT.md) follows Cody at 28. Claudia has a tap solo. Cody has to walk in a straight line. They’re playing the same horse.
+
+The [captioned pack](Cody-Trot.zip) contains 18 photographs. The [index](trot.json) records the original prompt, camera angle and references in order. The gallery now holds 292 standalone works, four studies and 24 film stills.
+
 ## 2.2.0 · The back row · 31 December 2026
 
 [Going up](AISLE.md) follows Cody at 28. Claudia has come three hundred kilometres to hear a teaspoon. All Cody has to do is keep looking at the screen.

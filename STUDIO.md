@@ -64,3 +64,7 @@ Try the [outdoor reference exercise](TIDE.md#choosing-a-reference). Check wind d
 ## In the next chair
 
 Try the [drive-in exercise](AISLE.md#choosing-a-reference) to follow a turn of the head. Use the light in Cody’s eyes to track the position of the cinema screen.
+
+## A walk in costume
+
+Try the [costume exercise](TROT.md#choosing-a-reference). Match the weight shift in a full-length rehearsal shot to a second take from the front row.
