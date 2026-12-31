@@ -28,3 +28,5 @@ For Cody at forty-five, open SKY.md and sky.json. Start with the nearest angle f
 For Saturday rate use MOVE.md and move.json. Pick 28 or 45 for the scene and use the nearest angle at that age. Keep the age, clothing and viewpoint of each reference clear.
 
 For Spin cycle use SPIN.md and spin.json. Keep Cody at 28. Check the left temple against the studio angle before placing a reflection.
+
+For The high board use TIDE.md and tide.json. Match the age and angle of each photograph. Keep wind direction and reflected light consistent between cuts.

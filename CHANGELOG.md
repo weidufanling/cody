@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.1.0 · The high board · 31 December 2026
+
+[Points for getting there](TIDE.md) follows Cody at 28. The high board is shut. A cormorant enters the competition, and Cody has to explain that nine.
+
+The [captioned pack](Cody-Tide.zip) contains 22 photographs. The [index](tide.json) records the original prompt, camera angle and references in order. The gallery now holds 258 standalone works, four studies and 24 film stills.
+
 ## 2.0.0 · Cody Studio · 31 December 2026
 
 [Make a music video](VIDEO.md). Cut your own song in a browser or on a computer, swap in new takes and export both orientations. Try the nine-shot *Signal* project. The shot builder now selects references by angle and age, including 28, 45 and 70. See [performance notes](DIRECT.md), [production tools](FILM.md) and the [music video permissions](CREDITS.md#make-something).

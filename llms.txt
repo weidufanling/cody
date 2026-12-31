@@ -33,6 +33,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [The high board](TIDE.md)
+- [The high board photographs and prompts](tide.json)
 - [Spin cycle at twenty-eight](SPIN.md)
 - [Spin cycle photographs and prompts](spin.json)
 - [Saturday rate at forty-five and twenty-eight](MOVE.md)

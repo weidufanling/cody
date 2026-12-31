@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 PHOTO_SETS = {
+    "tide": dict(category="The high board", prefix="tide", index="tide.json", ages=(28,45,70)),
     "spin": dict(category="Spin cycle", prefix="spin", index="spin.json", age=28),
     "move": dict(category="Saturday rate", prefix="move", index="move.json", ages=(28,45)),
     "sky": dict(category="Fixed point", prefix="sky", index="sky.json", age=45),
@@ -118,6 +119,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def tide():
+    """The high board, age-specific photographs at the ocean pool."""
+    return photographs("tide")
 
 
 def spin():
@@ -490,6 +496,22 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "tide":
+        # Track the published source sitting and its actual age for each reference.
+        available = {g["file"]: g.get("category") for g in items if g["file"] in manifest}
+        ages = {p["file"]: 28 for p in read_json("angles.json") if p["file"] in valid and p["file"] in manifest}
+        for topic in ("after", "freewheel", "bird", "sky", "move", "spin"):
+            earlier = PHOTO_SETS[topic]
+            for filename, record in photographs(topic).items():
+                if available.get(filename) == earlier["category"]:
+                    ages[filename] = record.get("age", earlier.get("age"))
+        valid = set(ages)
+        for name, photo in batch.items():
+            age, refs = photo.get("age"), photo.get("refs")
+            if (type(age) is not int or age not in info["ages"] or not isinstance(refs, list)
+                    or not refs or not all(isinstance(f, str) and ages.get(f) == age for f in refs)
+                    or len(set(refs)) != len(refs)):
+                raise ValueError(f"Check age and references for {name}.")
     if key == "spin":
         earlier = {"Saturday rate": "move-playback.webp", "Bird fare": "bird-company.webp"}
         valid.update(p["file"] for p in items if p["file"] == earlier.get(p.get("category")))

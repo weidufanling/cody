@@ -131,3 +131,9 @@
 .page p:has(span[id^="spin-"]) + h2{margin-top:.5em}
 .page img[src^="spin-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="spin-"]) p{overflow-wrap:anywhere}
+
+#tide{scroll-margin-top:8rem}
+.page span[id^="tide-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="tide-"]) + h2{margin-top:.5em}
+.page img[src^="tide-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="tide-"]) p{overflow-wrap:anywhere}

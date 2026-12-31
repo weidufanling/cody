@@ -56,3 +56,7 @@ Use the [photo references in Saturday rate](MOVE.md#choosing-a-reference) to fol
 ## Reflections at 28
 
 Use the [Spin cycle photo guide](SPIN.md#choosing-a-reference) to check the paint in reflective glass. Compare the angle of the near cheek with the [studio sitting](angles.html).
+
+## On the pool deck
+
+Try the [outdoor reference exercise](TIDE.md#choosing-a-reference). Check wind direction and the side of the face catching the bounce from the water before matching two shots.

@@ -436,6 +436,107 @@ class Protocol(unittest.TestCase):
 
 
 
+def video_permissions(credits):
+    """Compare the shared terms without rewriting any prior release credits."""
+    start = credits.index(b"## Make something")
+    return credits[start:credits.index(b"## Where the materials come from", start)].strip()
+
+
+class TideTests(unittest.TestCase):
+    def test_tide(self):
+        photos = cody.tide()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "The high board"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["tide"]["cover"], photos)
+        ages = sorted({p["age"] for p in photos.values()})
+        self.assertEqual(cody.DATA["history"]["tide"]["age"], ages[0] if len(ages) == 1 else ages)
+        guide = cody.local_file("TIDE.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for href in ("fitting.html", "angles.html", "index.html#tide"):
+            self.assertIn('href="' + href + '"', guide)
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertIn(photo["age"], (28, 45, 70))
+            self.assertIn("at " + str(photo["age"]) + " ·", item["source"])
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_tide_context(self):
+        shots = cody.gallery("the high board")["matches"]
+        records = cody.tide()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "The high board"],list(records))
+        guide = cody.context("tide", "Choosing a reference")["markdown"]
+        self.assertIn("angle", guide)
+        for name in ["tide.json", "TIDE.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_tide_pack(self):
+        from zipfile import ZipFile
+        archive = cody.local_file("Cody-Tide.zip")
+        self.assertLess(archive.stat().st_size, 16_000_000)
+        with ZipFile(archive) as pack:
+            self.assertEqual(len(pack.namelist()), 2 * len(cody.tide()) + 3)
+            self.assertEqual(json.loads(pack.read("tide.json")), cody.read_json("tide.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.tide().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                caption = pack.read(photo["id"] + ".txt").decode()
+                self.assertTrue(caption.startswith("Cody, age " + str(photo["age"]) + "."))
+                self.assertIn(photo["alt"], caption)
+
+    def test_tide_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("tide-../private", "tide-/tmp/test", "after-dock", "tide-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="The high board")
+                for index in ("gallery.json", "tide.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.tide()
+                self.assertEqual(mcp.photo_resources("tide"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_tide_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.tide()
+        manifest = cody.read_json("manifest.json")
+        name, photo = next(iter(batch.items()))
+        source = photo["refs"][0]
+        wrong_age = "wheel-nape.webp" if photo["age"] != 70 else "angle-left.webp"
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "tide" else orig(k)):
+            cody.check_location("tide", items, manifest)
+            for refs in ([wrong_age], [name], [], ["pair-06.webp"], [source, source],
+                         [42], "angle-front.webp", list(batch)[1:2]):
+                with patch.dict(photo, refs=refs), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("tide", items, manifest)
+            for age in (18, 9, "28", 28.0, None, False):
+                with patch.dict(photo, age=age), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("tide", items, manifest)
+
+    def test_tide_mcp(self):
+        import base64
+        result = mcp.call({"name": "cody_context", "arguments": {
+            "topic": "tide", "section": "Choosing a reference"}})
+        self.assertFalse(result["isError"])
+        self.assertEqual(json.loads(result["content"][0]["text"])["file"], "TIDE.md")
+        index = mcp.resource("cody://kit/tide.json", read=True)
+        self.assertEqual(json.loads(index["text"]), cody.read_json("tide.json"))
+        hero = cody.DATA["history"]["tide"]["cover"]
+        art = mcp.resource("cody://kit/" + hero, read=True)
+        self.assertEqual(art["mimeType"], "image/webp")
+        self.assertEqual(base64.b64decode(art["blob"]), cody.local_file(hero).read_bytes())
+
+
 class SpinTests(unittest.TestCase):
     def test_spin(self):
         photos = cody.spin()
@@ -478,7 +579,7 @@ class SpinTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.spin()) + 3)
             self.assertEqual(json.loads(pack.read("spin.json")), cody.read_json("spin.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(video_permissions(pack.read("CREDITS.md")), video_permissions(cody.local_file("CREDITS.md").read_bytes()))
             for photo in cody.spin().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -568,7 +669,7 @@ class MoveTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Move.zip")) as pack:
             self.assertEqual(json.loads(pack.read("move.json")), cody.read_json("move.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(video_permissions(pack.read("CREDITS.md")), video_permissions(cody.local_file("CREDITS.md").read_bytes()))
             for photo in cody.move().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -688,7 +789,7 @@ class SkyTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Sky.zip")) as pack:
             self.assertEqual(json.loads(pack.read("sky.json")), cody.read_json("sky.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(video_permissions(pack.read("CREDITS.md")), video_permissions(cody.local_file("CREDITS.md").read_bytes()))
             for photo in cody.sky().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
@@ -794,7 +895,7 @@ class BirdTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Bird.zip")) as pack:
             self.assertEqual(json.loads(pack.read("bird.json")), cody.read_json("bird.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(video_permissions(pack.read("CREDITS.md")), video_permissions(cody.local_file("CREDITS.md").read_bytes()))
             for photo in cody.bird().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
@@ -863,7 +964,7 @@ class FreewheelTests(unittest.TestCase):
         from zipfile import ZipFile
         with ZipFile(cody.local_file("Cody-Freewheel.zip")) as pack:
             self.assertEqual(json.loads(pack.read("freewheel.json")), cody.read_json("freewheel.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(video_permissions(pack.read("CREDITS.md")), video_permissions(cody.local_file("CREDITS.md").read_bytes()))
             for photo in cody.freewheel().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 self.assertIn(photo["alt"], pack.read(photo["id"] + ".txt").decode())
@@ -931,13 +1032,19 @@ class StudioTests(unittest.TestCase):
         from zipfile import ZipFile
         terms = cody.local_file("CREDITS.md").read_bytes()
         archives = sorted(cody.local_file("manifest.json").parent.glob("Cody-*.zip"))
-        self.assertGreaterEqual(len(archives), 9)
+        self.assertGreaterEqual(len(archives), 10)
         for archive in archives:
             with self.subTest(archive=archive.name), ZipFile(archive) as pack:
                 if archive.name == "Cody-Studio.zip":
-                    self.assertTrue(pack.read("README.txt").endswith(terms))
+                    body = pack.read("README.txt")
+                    credits = body[body.index(b"# Credits and use"):]
                 else:
-                    self.assertEqual(pack.read("CREDITS.md"), terms)
+                    credits = pack.read("CREDITS.md")
+                self.assertEqual(video_permissions(credits), video_permissions(terms))
+                if archive.name == "Cody-Tide.zip":
+                    self.assertEqual(credits, terms)
+                else:
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "a3d6924ec5192e80c95a892c4c3ba8300572ced8f0c809534d51bc1dbcb385bc")
 
     def test_studio_assets(self):
         import hashlib
