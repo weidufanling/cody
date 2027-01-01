@@ -96,3 +96,9 @@ In [The relief](SHIFT.md) Cody takes a turn at the station. Start with a sound a
 At the end of [The relief](SHIFT.md) the train leaves. The woman on the platform keeps waving.
 
 In [Ground crew](KITE.md) Cody and Claudia take a sleeve and a scarlet mitten to the beach. Claudia is the singer who chose her name in the diner. The broadcaster from Chicago has her own history with Cody. See [Dead Air](AIR.md) for the day the two women met.
+
+## Seventeen years on the green
+
+[The away game](BOWL.md) follows [Ground crew](KITE.md) in [The Age of Correspondence](EPOCH.md). At twenty-eight Cody delivers a black wood on a bowling green in Western Australia. By the time it reaches a roller rink in Chicago, Cody is forty-five.
+
+Claudia is the sports broadcaster. This is the rink where [the two friends shared a bend](PAIR.md) when they were ten. For her voice on the air, go back to [the microphone](AIR.md#air-pencil).

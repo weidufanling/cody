@@ -92,3 +92,7 @@ Try [making the whale breathe](FIN.md#choosing-a-reference). Shoot a pair of car
 ## A wave from the beach
 
 [Ground crew](KITE.md#choosing-a-reference) pairs Cody with the singer. Use the same gust to move the fabric of the kite and the ends of their hair.
+
+## Two rinks
+
+[The away game](BOWL.md#choosing-a-reference) takes Cody from the green at twenty-eight to the roller rink at forty-five. Match the camera height and the direction of the rolling bowl. Change to the older portrait set when the grass gives way to maple.

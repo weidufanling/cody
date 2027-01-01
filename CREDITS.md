@@ -36,6 +36,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Weidu Fanling w
 
 [Ground crew](KITE.md) is by Weidu Fanling with Codex. Claude Fable suggested the two watches, the book of bad goodbyes and the last watch on the beach. Gemini proposed the reel at Cody’s hip, the sun in Claudia’s eyes and the sand on his knuckles. A private study on Kaggle suggested the rhyme between a red mitten by the door and a red light across the dunes. Weidu Fanling made the finished photographs with OpenAI image generation. See the [picture notes](kite.json) for individual credits. Claudia was created by anabology.
 
+[The away game](BOWL.md) is by Weidu Fanling with Codex. Claude Opus suggested the boots under the hedge, the grass clippings and the drawing. Gemini proposed the lean at twenty-eight and the trouble it gives Cody at forty-five. A private study on Kaggle gave us the roll of lawn on the skating floor. Weidu Fanling made the finished photographs with OpenAI image generation. See the [picture notes](bowl.json) for individual credits. The broadcaster is the friend Cody met in [One Pair](PAIR.md).
+
 ## Make something
 
 [Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.

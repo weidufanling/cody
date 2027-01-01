@@ -295,3 +295,33 @@
 .page p:has(span[id^="kite-"]) + h2{margin-top:.5em}
 .page img[src^="kite-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="kite-"]) p{overflow-wrap:anywhere}
+
+.tile img[data-photo="bowl-ticket.webp"]{object-position:50% 13%}
+
+.tile img[data-photo="bowl-ear.webp"]{object-position:50% 37%}
+
+.tile img[data-photo="bowl-spray.webp"]{object-position:50% 13%}
+
+.tile img[data-photo="bowl-lean.webp"]{object-position:50% 6%}
+
+.tile img[data-photo="bowl-chairs.webp"]{object-position:50% 15%}
+
+.tile img[data-photo="bowl-arrivals.webp"]{object-position:50% 14%}
+
+.tile img[data-photo="bowl-summer.webp"]{object-position:50% 19%}
+
+.tile img[data-photo="bowl-dot.webp"]{object-position:50% 48%}
+
+.tile img[data-photo="bowl-crowd.webp"]{object-position:50% 31%}
+
+.tile img[data-photo="bowl-whiskers.webp"]{object-position:50% 25%}
+
+#bowl-title{overflow-wrap:anywhere;text-wrap:balance}
+.page:has(span[id^="bowl-"]) :is(h1,h2,h3,li){overflow-wrap:anywhere}
+@media(max-width:410px){#bowl-title{font-size:clamp(2rem,10vw,2.5rem)}}
+
+#bowl{scroll-margin-top:8rem}
+.page span[id^="bowl-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="bowl-"]) + h2{margin-top:.5em}
+.page img[src^="bowl-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="bowl-"]) p{overflow-wrap:anywhere}

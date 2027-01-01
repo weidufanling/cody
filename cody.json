@@ -6,7 +6,7 @@
     "he/him",
     "she/her"
   ],
-  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight. The relief follows Cody at 28. Ground crew follows Cody at 28.",
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight. The relief follows Cody at 28. Ground crew follows Cody at 28. The away game follows Cody at 28 and 45.",
   "identity": {
     "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
     "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "2.9.0",
+  "version": "2.10.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -238,6 +238,32 @@
         "EPOCH.md"
       ],
       "continuity": "The waving hand at the end of The relief. Cody is with the singer he met in the diner."
+    },
+    "bowl": {
+      "title": "A little to the left",
+      "story": "BOWL.md",
+      "age": [
+        28,
+        45
+      ],
+      "scope": "Cody sends a bowl through a hedge in Perth. Seventeen years later it rolls into a Chicago skating rink. Claudia’s got a question for her.",
+      "cover": "bowl-dot.webp",
+      "photographs": "bowl.json",
+      "pack": "Cody-Bowl.zip",
+      "cast": {
+        "Cody": "Follow the blue temple on Cody’s left and the long pale lock on the right. On the left the red paint crosses the brow and breaks above a second stroke on the cheek. The right eye has the shorter mark.",
+        "Chicago Claudia": "The sports broadcaster is forty-five. Look for the yellow pencil tucked into her greying locs and the round wire frames of her glasses. She and Cody first skated together at ten."
+      },
+      "byline": "Weidu Fanling with Codex",
+      "credit": "Claude Opus suggested the boots under the hedge, the grass clippings and the drawing. Gemini proposed the lean at twenty-eight and the trouble it gives Cody at forty-five. A private study on Kaggle gave us the roll of lawn on the skating floor. Weidu Fanling made the finished photographs with OpenAI image generation.",
+      "collection": "The away game",
+      "earlier_stories": [
+        "KITE.md",
+        "SHIFT.md",
+        "AIR.md",
+        "EPOCH.md"
+      ],
+      "continuity": "After Ground crew, a lawn bowl crosses the seventeen years between a green in Western Australia and the Chicago rink where Cody first skated with Claudia."
     }
   }
 }

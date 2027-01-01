@@ -46,3 +46,5 @@ For Dead Air, read EPOCH.md and AIR.md. Choose from air.json and history.air.cas
 For The relief read SHIFT.md and the final scene in EPOCH.md. Match the camera angle and age in shift.json. Leave the original studio reference sets intact.
 
 For Ground crew read KITE.md and the final scene in SHIFT.md. Claudia is the singer from the diner. Match the camera angle and age in kite.json. Leave the original studio reference sets intact.
+
+For The away game read BOWL.md after KITE.md. Use bowl.json to match the view and age. Keep Cody at 28 on the green. In Chicago, Cody and the broadcaster Claudia are both 45. See air-pencil.webp for Claudia. Leave the original studio reference sets intact.

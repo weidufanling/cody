@@ -11,6 +11,7 @@ PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 SINGER_SHEET = "https://claudia.gallery/kit/claudia-face-sheet.png"
 PHOTO_SETS = {
+    "bowl": dict(category="The away game", prefix="bowl", index="bowl.json", ages=(28,45)),
     "kite": dict(category="Ground crew", prefix="kite", index="kite.json", ages=(28,45)),
     "shift": dict(category="The relief", prefix="shift", index="shift.json", ages=(28,45)),
     "air": dict(category="Dead Air", prefix="air", index="air.json", ages=(28,45)),
@@ -128,6 +129,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def bowl():
+    """The away game, from the green in Western Australia to the roller rink in Chicago."""
+    return photographs("bowl")
 
 
 def kite():
@@ -545,6 +551,26 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "bowl":
+        # Each released source keeps its own sitting age. A new view can also
+        # use a photograph already approved earlier in this collection.
+        public = {p["file"]: p.get("category") for p in items if p["file"] in manifest}
+        ages = {p["file"]: 28 for p in read_json("angles.json")
+                if public.get(p["file"]) == "Studio"}
+        for topic in ("after", "bird", "sky", "move", "spin", "tide", "aisle", "trot", "crumb", "fin", "air", "shift", "kite"):
+            prior = PHOTO_SETS[topic]
+            for name, record in photographs(topic).items():
+                if public.get(name) == prior["category"] and SINGER_SHEET not in record.get("refs", []):
+                    ages[name] = record.get("age",prior.get("age"))
+        valid = set(ages)
+        for name, photo in batch.items():
+            age, refs = photo.get("age"), photo.get("refs")
+            if (type(age) is not int or age not in info["ages"] or not isinstance(refs, list)
+                    or not refs or not all(isinstance(f, str) and ages.get(f) == age for f in refs)
+                    or len(set(refs)) != len(refs)):
+                raise ValueError(f"Check adult age and references for {name}.")
+            if name in manifest:
+                ages[name] = age
     if key == "kite":
         # Each released source keeps its own sitting age. A new view can also
         # use a photograph already approved earlier in this collection.
