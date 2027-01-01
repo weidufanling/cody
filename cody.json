@@ -6,7 +6,7 @@
     "he/him",
     "she/her"
   ],
-  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight. The relief follows Cody at 28. Ground crew follows Cody at 28. The away game follows Cody at 28 and 45.",
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight. The relief follows Cody at 28. Ground crew follows Cody at 28. The away game follows Cody at 28 and 45. House lights follows Cody and Claudia at 28.",
   "identity": {
     "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
     "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "2.10.0",
+  "version": "2.11.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -264,6 +264,30 @@
         "EPOCH.md"
       ],
       "continuity": "After Ground crew, a lawn bowl crosses the seventeen years between a green in Western Australia and the Chicago rink where Cody first skated with Claudia."
+    },
+    "lamp": {
+      "title": "Two adults and a ladder",
+      "story": "LAMP.md",
+      "age": 28,
+      "scope": "Cody goes to mend a screen at a drive-in in the Australian wheatbelt. On the other side, a full house is waiting for him to start.",
+      "cover": "lamp-stowaway.webp",
+      "photographs": "lamp.json",
+      "pack": "Cody-Lamp.zip",
+      "cast": {
+        "Cody": "He has a blue temple on his left and a long pale lock on his right. The red zigzag crosses his left brow. A second stroke sits lower on his cheek. Under his right eye there’s a short red bar.",
+        "Claudia": "The singer met Cody at the diner. Look for a black bob, a streak of orange and an orange eight-point star clipped on her own left."
+      },
+      "byline": "Weidu Fanling with Codex",
+      "credit": "Claude Opus suggested the old letter, the rope and the sea monster. Gemini proposed the opera glasses and the trouble with the chair. The moth, the independent shadow and the sleeping arrangements came out of a private shoot on Kaggle. Weidu Fanling made the photographs with OpenAI image generation. Claudia was created by anabology.",
+      "collection": "House lights",
+      "earlier_stories": [
+        "BOWL.md",
+        "KITE.md",
+        "SHIFT.md",
+        "AIR.md",
+        "EPOCH.md"
+      ],
+      "continuity": "After The away game, the story returns to Cody at twenty-eight. He and Claudia, the singer he met at the diner, attend the last showing at a remote Australian drive-in."
     }
   }
 }

@@ -1,0 +1,351 @@
+[
+  {
+    "id": "lamp-stowaway",
+    "file": "lamp-stowaway.webp",
+    "age": 28,
+    "group": "The first arrival",
+    "width": 1536,
+    "height": 1024,
+    "title": "Under the seat",
+    "caption": "“You’ve got that look you get when I’m about to do you a favour.”",
+    "alt": "Cody has his eyes on the road. Beside him in the blue ute, Claudia slips an old envelope between the cushions and shoots him a sideways smile.",
+    "angle": "Tight two-shot through the ute window",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. The other adult is his good friend Claudia the singer, also 28, the fictional character shown on the last reference sheet. Match her face, neat jaw-length straight black bob with full blunt bangs and short orange streak and orange eight-point star clip on her OWN LEFT side, fair skin, no face paint. She wears a simple sleeveless cherry-red cotton A-line dress with a square neckline and white canvas sneakers. Platonic best friends. Horizontal 3:2 intimate two-shot. Looking in through the open side window of a still pale powder blue 1970s Australian ute, sans glass. On the left foreground, Cody is in exact right profile at the wheel, facing picture right, concerned, looking straight ahead at the road. Get the unpainted pale-hair temple and small mark and faint jaw of first reference. On frame RIGHT slightly further from us is Claudia in passenger seat. Looking sideways back towards him with a glorious guilty, cheeky half smile. She is stealthily slipping a plain old cream envelope, corner bent, down beside her on the cracked brown vinyl bench seat. Large faces. Keep both eyes and star clip in focus. A fringe of brilliant late afternoon sunlight, the hard heat of white gum tree trunks and dust far behind them. In the language of a warm funny road movie. No text anywhere. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-right.webp",
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "0f52b591f39c59c8d99f91aacfbe4dc4ef2973802255af1130c33d8b424062f5"
+  },
+  {
+    "id": "lamp-slot",
+    "file": "lamp-slot.webp",
+    "age": 28,
+    "group": "The first arrival",
+    "width": 1536,
+    "height": 1024,
+    "title": "The cashier",
+    "caption": "Ring for attention. Bring your own attention.",
+    "alt": "Cody peers through a narrow gap in a mint-green wooden booth. A chipped red bell sits on the counter.",
+    "angle": "Face on through the ticket slot",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Only Cody visible. Horizontal 3:2 photograph through the very low and long horizontal opening in a faded mint green wooden ticket booth. At eye level from inside, one single face outside, frontal straight at camera. Cody has bent down to look through this opening which barely clears his hair and chin and just frames his entire face filling large central area of picture, just the slightest look of consternation, one questioning eyebrow raised. Both earrings clearly visible. On the little scuffed wood counter in foreground beside his face stands a very tiny red metal desk bell. Late afternoon sun falling in a diagonal on the mint paint, mustard rim light catching the hair and out of focus eucalyptus bokeh beyond Cody. Chiaroscuro, glorious weathered paint, tactile ticket kiosk. No hands. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-front.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "3f1fa5c5a8e2bba1156e6441802e26f23b6a29d32a3b3bb78b80ceecea20d21f"
+  },
+  {
+    "id": "lamp-speaker",
+    "file": "lamp-speaker.webp",
+    "age": 28,
+    "group": "The first arrival",
+    "width": 1024,
+    "height": 1536,
+    "title": "Local calls",
+    "caption": "The first sound he gets out of it is a cough.",
+    "alt": "Hands behind his back, Cody leans an ear towards an old silver speaker mounted on a red post. Rows of empty bays stretch out to the screen.",
+    "angle": "Left side at the speaker post",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Only Cody visible. Vertical 2:3 side portrait, in profile nose pointing LEFT of picture as in reference. Cody, a playful 28 year old, listens with a skeptical smile to a weathered cast aluminium drive-in movie car window speaker next to his ear. It is a small very distinctive boxy vintage silver speaker with a domed ribbed horizontal grille, a single round dial and one black cable disappearing out the bottom. The speaker hangs from a scarlet red painted stand just behind the ear and doesn’t hide the ear. Cody has tilted his head towards it like a seashell. No hands near face. Background is a quiet paddock in afternoon light, golden grass, endless out-of-focus ranks of small identical red stands, gum trees. Vivid easy naturalism of an Australian road movie. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-left.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "c9b56cd66488db94b1f993043e133fff6abba5946791fe25c1d250682ef3ac06"
+  },
+  {
+    "id": "lamp-sundial",
+    "file": "lamp-sundial.webp",
+    "age": 28,
+    "group": "The first arrival",
+    "width": 1536,
+    "height": 1024,
+    "title": "The first patron",
+    "caption": "He’s had this seat since the place opened.",
+    "alt": "Cody carries a ladder between two rows of red posts towards the empty white screen. A pink cockatoo rides on one end.",
+    "angle": "Full-length rear view down the aisle",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Only Cody visible. Horizontal 3:2 magnificent graphic high rear view, cinematic Australian colour. A handbuilt timber stepladder, closed, is balanced HORIZONTALLY on Cody's right shoulder as he walks away towards the huge vacant ivory white cinema screen. One arm up supporting one side of the ladder. Long shadow of Cody and ladder falls left across the burnt ochre gravel. Small figure in the middle distance, hair with blue undercut on left, long lock on right. Crisp focus, bright honeyed grazing sunlight, no cars. Two long distinctive rows of silver speakers on weathered bright red metal posts make a perfect receding perspective into the distance. One pink cockatoo perched on the last rung of the ladder, taking a ride. Beautifully surreal but entirely photographed candid moment, very tactile.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "e8f4f95107dbf5cea4ac4d78cde66c439e476020a7c7c5abeace9ce4414aede0"
+  },
+  {
+    "id": "lamp-opera",
+    "file": "lamp-opera.webp",
+    "age": 28,
+    "group": "Two in the stalls",
+    "width": 1024,
+    "height": 1536,
+    "title": "The expensive seats",
+    "caption": "“It’s much closer if you turn them round.”",
+    "alt": "Claudia looks up from a tiny pair of brass opera glasses. The sun catches her black bob and an orange star above her left eye.",
+    "angle": "Straight on at eye level",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Your only subject is Claudia the singer, 28, the fictional character in the reference sheet. Use the reference only for identity, face, hair and proportions. Match her face, neat jaw-length straight black bob with full blunt bangs and short orange streak and orange eight-point star clip on her OWN LEFT side, fair skin, no face paint. She wears a simple sleeveless cherry-red cotton A-line dress with a square neckline and white canvas sneakers. A single elegant vertical 2:3 portrait from directly in front at 70 mm, camera exactly level with her eyes. Frame from waist to a little sky above her head, her elbows comfortably within frame. A woman in her late twenties has just lowered a TINY PAIR OF BRASS OPERA GLASSES a few centimetres from her eyes because everything looked so very small. She holds them BACKWARDS in BOTH her hands, a light symmetrical pinch of two fingers and a thumb on each outer edge. Real theatrical opera glasses with TWO distinct identical barrels SIDE BY SIDE, side view impossible from this frontal camera angle. Wide ends towards her just below her cheekbones, two tiny round black glass eyepieces with raised brass rims pointing towards the lens, a narrow brass bridge and a tiny focus wheel at the centre. The glasses are just below her mouth. Over the top she stares up past the camera with both eyes wide open, lips parted in real bafflement, one eyebrow raised and freckles bright in the warm reflected light. This is a strong, symmetrical deadpan picture. Simple composition with clear open dusty sky above, blurred gum trees and a hint of the pale blue 1970s ute behind her shoulder, low apricot sunlight catching one side of the bob and the brass instrument. Her orange eight-point hair star and the orange streak on the VIEWER'S RIGHT side are clearly visible. Warm light on skin, no glamour retouching. No layout or additional people. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "ce2c85baa2160460754b5402b04e833f9cd28e583dded2a56187b47ac8498704"
+  },
+  {
+    "id": "lamp-pie",
+    "file": "lamp-pie.webp",
+    "age": 28,
+    "group": "Two in the stalls",
+    "width": 1536,
+    "height": 1024,
+    "title": "The safety test",
+    "caption": "They’ve got another half hour before that’s fit to eat.",
+    "alt": "Cody blows across the top of a golden pie wrapped in white paper. A ribbon of steam drifts away from the pastry.",
+    "angle": "Right profile by the snack bar",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Strict right profile. Facial paint only as in this reference. On this visible side reproduce the long pale lock, short red daub beneath eye and a slim trace of paint at the jaw. The far eye and far temple are completely obscured. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Horizontal 3:2 photograph at eye height, a tight intimate 85 mm portrait of a single person in exact RIGHT profile, looking down towards frame RIGHT, beside the kiosk counter. We see his whole face, ear, hair and one hand. He gently purses his lips to blow on a tiny vent in the pastry lid of an Australian individual meat pie. His nose is a good handspan from the pie. One near hand cradles the base of the pie in a folded piece of white greaseproof paper. A fragile wisp of steam bends AWAY from him in the warm backlight, curling to the right over the pastry. The shape of his lips and the ripples in the steam carry the joke. He concentrates as if he were defusing a bomb. Keep freckles and texture, let the silver disc catch a glint. Flaky golden pie crust, burnt fingertips kept safely in the paper. Late apricot sun of early evening from behind the subject, cool soft reflected light across the face from the counter. Frame the steam against the deep green shade of the distant gums. Out of focus behind him just a hint of pale mint wall and red speaker posts. Avoid clutter. No additional people. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-right.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "3cc8b218fcb4c924940eb6b196af805f95ace648fa36629f577a694f813304e6"
+  },
+  {
+    "id": "lamp-fold",
+    "file": "lamp-fold.webp",
+    "age": 28,
+    "group": "Two in the stalls",
+    "width": 1536,
+    "height": 1024,
+    "title": "Some assembly required",
+    "caption": "“I’m fairly sure it’s meant to open outwards.”",
+    "alt": "Claudia has a striped folding chair caught on her arm and a cup in her other hand. Cody stands well clear with his hands behind his back.",
+    "angle": "Full-length pair from the front",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. The other adult is his good friend Claudia the singer, also 28, the fictional character shown on the last reference sheet. Match her face, neat jaw-length straight black bob with full blunt bangs and short orange streak and orange eight-point star clip on her OWN LEFT side, fair skin, no face paint. She wears a simple sleeveless cherry-red cotton A-line dress with a square neckline and white canvas sneakers. Platonic best friends. Wide horizontal 3:2 full-body picture, late afternoon delightfully awkward situation, emotional specificity, 1970s pale blue utility pickup and a few red speaker posts in the middle distance. The two friends fully STANDING upright on two feet side by side facing each other. BOTH standing with all four feet firmly on the orange ground, ALL FOUR LEGS STRAIGHT in full view. One totally ordinary lightweight folded aluminium folding lawn chair with faded green and cream striped webbing is unexpectedly hanging off Claudia's right forearm. On viewer left Claudia with her left temple and an eight-pointed orange clip facing camera, looking down puzzled at the chair. A paper cup of tea held upright in her other hand, away from chair. On viewer right Cody with his blue left temple facing camera, lips compressed trying not to laugh, both his hands behind his back, peering down at the chair. A funny candid slice of life. Soft golden sunlight from right of frame. No extra objects. Credible details and anatomy, asymmetrical medium distance wide shot at hip height.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-left.webp",
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "7401910a968bbe38e8d4bdc585a6514b46d8292be1b3699f651cdb5985feddcc"
+  },
+  {
+    "id": "lamp-slack",
+    "file": "lamp-slack.webp",
+    "age": 28,
+    "group": "The repair",
+    "width": 1536,
+    "height": 1024,
+    "title": "Working light",
+    "caption": "According to Claudia, all it needs is a stitch.",
+    "alt": "Carrying a coil of rope, Cody crosses the beam of the ute’s headlights. A patched screen lifts at the hem in the wind.",
+    "angle": "Distant rear view across the paddock",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. One landscape photograph, 3:2, 1536 × 1024. Extremely wide view from the BACK paddock of the drive-in, the audience, car park, speakers and kiosk entirely hidden on the other side. Last of the apricot light under a huge indigo dusk. Gums and a thin wire fence on the low horizon. Arresting geometry. On the right, the whole of a gigantic, absolutely BLANK dirty white rectangular cinema screen of tightly stretched sail canvas, patched here and there at the seams, stands on tall rough timber posts, diagonal guy ropes to the red ground. The bottom edge of canvas has come loose and a single fold blows up in the breeze like the tail of a shirt. A pale powder blue 1970s Australian two-door utility with a long bonnet and open tray, parked side-on in the dry wheat-coloured weeds at far left, round headlights on, sends a real horizontal bar of yellow light through dust towards the screen. One tiny human figure seen head to toe, from directly behind, natural proportions of the reference but entirely in his pale green boilersuit. Cody is walking briskly away from us through that pool of light towards the repair, carrying a heavy coil of tan rope low at his side. His gesture and pale hair pick up the gold. He is about one sixth the height of the picture. All the empty space and the impossible size of the job. Standing height, 24 mm lens, deep focus. Only Cody visible, alone. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-whole-rear.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "5ca9cd7aab872457a4d8e7182206b8303bf4e63201f5f77c16ca4df78d67c83d"
+  },
+  {
+    "id": "lamp-snare",
+    "file": "lamp-snare.webp",
+    "age": 28,
+    "group": "The repair",
+    "width": 1024,
+    "height": 1536,
+    "title": "Hold this",
+    "caption": "A perfectly straightforward job for a man with three hands.",
+    "alt": "Cody balances on one foot, a loop of rope caught round his lifted boot. He holds a half-eaten pie out of harm’s way.",
+    "angle": "Low full-length left profile",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. One new 2:3 portrait photograph 1024 × 1536. Blue hour. Just behind the giant stretched white canvas screen in a rough paddock of red earth and straw-coloured grasses. Cody alone. A full-length 35 mm action photograph, camera as low as a milk crate. Show all of him from the tip of his hair to the soles of his boots. View from his LEFT, exactly the painted side in the first reference, nose pointing to the LEFT of the picture, blue temple and zigzag nearest camera. Second reference is just for his build. New pistachio work suit. Catch an awkward, beautifully balanced split second. While eating a pie he’s trodden in a loop of the screen’s loose guy rope. Balancing on his back leg with that boot flat on the earth, he raises his other knee very high, toe pointed down, trying to shake a loose loop of pale rope off the lifted black work boot. The tail trails to a messy coil on the ground. He leans forward glaring down at his boot with his mouth full. With one hand he holds a small round golden meat pie in a white paper bag upright at arm’s length to keep it level. His other arm goes out behind him for balance. The taut diagonals of the support ropes high in the background, the pale blank patched canvas up on timber posts. From low behind him the warm headlights of a parked old powder-blue Australian ute cut through the dust, graze the fabric, flyaway platinum strands and grass. Indigo sky above. A real person caught off guard, full of ridiculous urgency. No acrobatics, no ropes near his head or upper body. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-left.webp",
+      "angle-whole-left.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "762289c85303bc6f5730e50ae59517f82c55b40d72ab806e64ca9c58ed0c6720"
+  },
+  {
+    "id": "lamp-hem",
+    "file": "lamp-hem.webp",
+    "age": 28,
+    "group": "The repair",
+    "width": 1536,
+    "height": 1024,
+    "title": "In the wings",
+    "caption": "Somebody in row C has seen this bit before.",
+    "alt": "Cody peers sideways from under the loose canvas. A pair of headlights shines behind him. A brass eyelet sits just above his ear.",
+    "angle": "Close-up beneath the hem",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Single high resolution horizontal photograph, 1536 × 1024, 3:2. Tight intimate near-frontal face portrait from ground level, looking back into the twilight paddock through the opening UNDER the loose hem of an enormous white canvas drive-in screen. Only Cody. He’s ducked underneath to find out what’s making a noise. Crouching, head pushed forward at a lively tilt, eyes darting off sharply to image right, one brow lifted in startled curiosity, jaw abruptly still in mid-chew, lips closed. His platinum hair is being pressed a bit flat by the bent, weathered stitched hem dragging across the very top of his head. One brass eyelet in that hem, off to the side. Crop close to freckles and windblown fringe. The seam overhead is a luminous curving diagonal. The face and silver earrings are the only subject. No hands in frame. In the tiny sliver of distance behind, two warm out-of-focus circles are the headlights of the pale blue 1970s ute. Warm light diffused through the sheet strikes his eyes, cold violet-blue dusk fills his jaw. Preserve front reference face exactly, including left blue crop and zigzag on VIEWER RIGHT and short red cheek patch under the eye and fine red jaw streak on VIEWER LEFT. His expression is utterly spontaneous. 85mm analog lens, sharp eyes, gorgeous shallow depth and minute texture. Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-front.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "c473f7ad0b6c4c41c948ae3b30b279abaf47280aad62005d7a6a6bcb0a73ddff"
+  },
+  {
+    "id": "lamp-serpent",
+    "file": "lamp-serpent.webp",
+    "age": 28,
+    "group": "The feature",
+    "width": 1536,
+    "height": 1024,
+    "title": "The monster of row C",
+    "caption": "The sea monster would like a bit with gravy.",
+    "alt": "Above three car roofs, the shadow of a man guards a pie against a huge rope serpent. Stitches show across the glowing screen.",
+    "angle": "From the back row",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Only Cody visible. Horizontal wide 3:2 night photograph. We are now on the AUDIENCE SIDE of a drive-in with the most extraordinary SHADOW PLAY. A giant rectangular old outdoor cinema screen, patched hand sewn white canvas on wooden poles, looms, filling most of the image, its folds lit from behind by extremely bright, warm car headlights. On its glowing surface, ONLY AS A SINGLE DETAILED DARK SILHOUETTE, an actual giant shadow 20 feet tall, perfect cut-out shadow in exact side profile of the androgynous tousle-haired young adult with long asymmetric mullet and an earring like the reference, poised dramatically on one leg holding a pie above their head in one hand as if defending it. The other hand struggles with the looping silhouette of a coiled rope in the shape of a sea monster. Impossibly funny like an ancient puppet show. No real person in view, only this single believable shadow cast by actual person on the other side. Lower margin a thin band of gleaming curved roofs of parked vintage cars reflecting the golden screen and a cobalt indigo sky outside. Natural photographic imperfection, dusty evening in the desert. No colour within the shadow, no graphics, no typography.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-whole-right.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "66f825c2414c1927c630fea69e88201bf18ec6f3122e1dbd7c49225bb391aceb"
+  },
+  {
+    "id": "lamp-hiss",
+    "file": "lamp-hiss.webp",
+    "age": 28,
+    "group": "The feature",
+    "width": 1536,
+    "height": 1024,
+    "title": "A promising villain",
+    "caption": "She’d been trying to get this noise out of him for weeks.",
+    "alt": "Claudia bares her teeth at Cody under a fold of glowing canvas. His eyes squeeze shut with laughter. Behind them another screen is blank.",
+    "angle": "Under the canvas, two profiles",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. The other adult is his good friend Claudia the singer, also 28, the fictional character shown on the last reference sheet. Match her face, neat jaw-length straight black bob with full blunt bangs and short orange streak and orange eight-point star clip on her OWN LEFT side, fair skin, no face paint. She wears a simple sleeveless cherry-red cotton A-line dress with a square neckline and white canvas sneakers. Platonic best friends. Landscape 3:2 kinetic two-shot at night, view from underneath a billowing, enormous ivory canvas screen. It's a makeshift tent of glowing softly translucent ivory pebbled cloth which curves across the entire top third of frame, light shining through. A sliver of dark ground and deep blue Australian night beyond. In this little cave, very close low camera. Cody on picture LEFT in exact right profile facing RIGHT, his pale wisp and short red swipe under the eye just like the reference, nose crinkled, enormous irrepressible grin, looking at his friend Claudia. Claudia on RIGHT, her left side facing camera and orange star above her left eyebrow, head thrust forward, eyes crossed, teeth bared in a mock-villain snarl like a cartoon snake. The two are both crouched under the canvas a metre apart, faces sharp and beautifully illuminated from above through the fabric. Hands out of frame. No other people or props. The breathless thrill of making a friend laugh at the wrong time.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-right.webp",
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "8ac6cb8b4594c0817c3ff66c08963006fb96aedc8f183a8566bdb5b01cb7cb34"
+  },
+  {
+    "id": "lamp-audition",
+    "file": "lamp-audition.webp",
+    "age": 28,
+    "group": "The offer",
+    "width": 1024,
+    "height": 1536,
+    "title": "Curtain call",
+    "caption": "It’s been practising without him.",
+    "alt": "Cody sits in red dirt with his arms on his knees and a startled look on his face. On the screen behind him his shadow takes a bow.",
+    "angle": "Full length, from boot level",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Only Cody visible. Vertical 2:3 blue hour photograph outside in red dirt. Iconic and funny portrait of a young man who has just discovered he was accidentally making a movie restlessly waiting to find out what happens to his shadow. Looking straight at the camera. Cody is sitting on the red ground with his knees up, legs apart and angled towards the camera, forearms resting naturally on his knees. Behind him high up is the cinema screen on wooden struts, bright ivory against a dark indigo sky, interrupted ONLY by a single hazy gigantic soft-edged dark silhouette from waist up of Cody's shaggy head and shoulders, in the act of bowing to an unseen audience. The shadow is bowing and he isn't. In this world his shadow has a life of its own. Warm low tungsten light raking the dust, slight breeze lifting the hair. Big boot soles close to lens. Emphasize the startled expression, head slightly cocked, one raised eyebrow. No other people anywhere, no other shadows. A candid believable photographic moment.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-front.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "7fdf50edd8d2519ff48c4eae91fdb7a652aca5790d7986e11c4e5520f52a1d76"
+  },
+  {
+    "id": "lamp-paper",
+    "file": "lamp-paper.webp",
+    "age": 28,
+    "group": "The offer",
+    "width": 1024,
+    "height": 1536,
+    "title": "Down payment",
+    "caption": "She knows the bit he’s about to get to.",
+    "alt": "Cody reads a yellowed letter under a lamp. Claudia watches from beside him on the tailgate. The white screen behind them is empty.",
+    "angle": "Side view along the tailgate",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. The other adult is his good friend Claudia the singer, also 28, the fictional character shown on the last reference sheet. Match her face, neat jaw-length straight black bob with full blunt bangs and short orange streak and orange eight-point star clip on her OWN LEFT side, fair skin, no face paint. She wears a simple sleeveless cherry-red cotton A-line dress with a square neckline and white canvas sneakers. Platonic best friends. Vertical 2:3 still of two close friends sat on the narrow tailgate of a powder-blue 1970s pick-up truck at night under one dim yellow lamp. On right foreground Cody in authentic left profile facing frame LEFT, clearly blue side to us with both his red stripes, bent forward, eyes down, going very quiet, reading a battered sheet of lined cream school paper held low in his hand. We see a single plain back of a letter folded in thirds, no writing. Soft blue fill on his face. In the background to the left of Cody a subdued Claudia watches him closely, lips uncertain, her orange star on her own left, hands resting in her lap. Stars out, stopped wind, dark Australian night and a single cream light. No other people, no other paper. Full, rich blacks, their two faces the heart of this empathetic photograph. Framed knees to hair, slightly oblique view along the tailgate.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-left.webp",
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "c2696f8a5c34ed4c512e508b5204acf8f29e97cd66e5b3ab193b9f717fca1191"
+  },
+  {
+    "id": "lamp-moth",
+    "file": "lamp-moth.webp",
+    "age": 28,
+    "group": "The offer",
+    "width": 1024,
+    "height": 1536,
+    "title": "A very soft landing",
+    "caption": "No two customers are quite the same size.",
+    "alt": "A small pale moth rests on the tip of Cody’s nose. His eye follows its wings. Behind him are the moon and a string of lights.",
+    "angle": "Extreme close-up in left profile",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Only Cody visible. One vertical photograph 2:3 of a private and very funny real moment. In the yard in the middle of the night headlamps light Cody from the side. His face in sharp, almost macro LEFT profile, nose pointing LEFT. Chin to hair fills composition. A single pale sulphur yellow little moth, wings open, about an inch wide, has landed on the very tip of his nose. His eye looking down his nose at it. Startled, lips forming a small O. See velvety texture of tiny translucent moth wings against maroon face paint, lovely eye catchlight, gleaming rim light from distant cool moon above and left, rich black negative space, bokeh of five or six deep golden orange lights far far away in background. A real photograph, natural, not airbrushed. No hand.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-left.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "687194596ef56e1b7d82161b79e9c6a1c8008cb0c682758b381de841dde92235"
+  },
+  {
+    "id": "lamp-deposit",
+    "file": "lamp-deposit.webp",
+    "age": 28,
+    "group": "House lights",
+    "width": 1536,
+    "height": 1024,
+    "title": "The complaints department",
+    "caption": "She’d like a word with the management.",
+    "alt": "Claudia holds a metal drive-in speaker close to her lips. The blank screen looms behind her and one window glows in the snack bar.",
+    "angle": "Three-quarter close-up in the last light",
+    "prompt": "Single extremely photorealistic portrait at the old drive-in theatre in the middle of the West Australian wheatbelt, nearly midnight. Claudia the singer, adult 28, is an original fictional pop star. Match her face to the supplied sheet, especially the freckles, grey blue eyes, sleek black chin-length bob, black fringe with one streak of bright fiery orange at her own LEFT and an orange eight-point star hairclip on her own LEFT, natural lips. She is wearing a sleeveless cherry-red cotton summer dress with a square neckline. Horizontal 3:2 film still. In a pool of light in the Australian night, beautiful spontaneous and unguarded close portrait, 50 mm. Claudia stands with her LEFT side toward us, nose points LEFT. She holds a battered vintage cast-metal silver 1950s drive-in car window speaker against her chin like an improvised radio microphone in her left hand. It is a small boxy grey metal speaker with a domed round grille of horizontal slats, a single circular volume knob, black cord curling out of its base disappearing below frame. The hand grips the base realistically, fingers visible. Her eye glistens. The parted lips of someone hesitantly about to place her very first bid at auction. She is about to speak up for her friend. Breeze in the bob. The dim solitary light from a distant pie warmer glows orange through the window of the tiny faded mint kiosk on the red desert earth far behind in the dark. Very shallow depth of field, inky dark blues and streak of amber across her cheek. No one else.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "e47f0819acb3a0ed5f48d75d73f732d73718276ffe27aaa65396a282117fb173"
+  },
+  {
+    "id": "lamp-answer",
+    "file": "lamp-answer.webp",
+    "age": 28,
+    "group": "House lights",
+    "width": 1536,
+    "height": 1024,
+    "title": "The other house",
+    "caption": "The house lights come on, one family at a time.",
+    "alt": "Cody and Claudia stand side by side facing a bright canvas screen full of enormous waving hand shadows.",
+    "angle": "Wide rear view across the bays",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. The other adult is his good friend Claudia the singer, also 28, the fictional character shown on the last reference sheet. Match her face, neat jaw-length straight black bob with full blunt bangs and short orange streak and orange eight-point star clip on her OWN LEFT side, fair skin, no face paint. She wears a simple sleeveless cherry-red cotton A-line dress with a square neckline and white canvas sneakers. Platonic best friends. Exceptional horizontal wide shot from low behind Cody and Claudia standing in darkness facing a great billowing white drive-in screen six metres tall. This is a magical reply from the audience in another world. High above the two friends a dozen enormous, soft-edged dark human hand SHADOWS appear ON the warm-white luminous cloth, each a different size, DIVERSE PALMS WITH SPREAD FINGERS waving a friendly hello from the other side. Just these shadows of simple waving hands with forearms, silhouettes, no faces. Uneven pools of warm light coming through screen from behind. Only Cody and Claudia are physically present this side, back views in the lower foreground. The two friends are small full length figures of equal height, standing side by side an arm's length apart, arms relaxed by sides, looking UP in wonder at the shadows. The back of Cody's pale mullet and the glossy black back of Claudia's bob and her red dress are rim-lit and unmistakable. Behind us dark dirt, screen casts the friends' shadows down towards camera. Evening air, side ropes, narrow band of night sky above. No hands touching them, no other human figures. Astonishing sense of scale in a real old-fashioned film photograph.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-whole-rear.webp",
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "75f2962b95eb92dc88dbf2050b245f953983f35981f95a74c90359201ee96495"
+  },
+  {
+    "id": "lamp-salute",
+    "file": "lamp-salute.webp",
+    "age": 28,
+    "group": "House lights",
+    "width": 1024,
+    "height": 1536,
+    "title": "Red on white",
+    "caption": "A very small autograph.",
+    "alt": "Eyes closed, Cody rests his forehead against the cloth. A dab of red marks the spot where his nose touches it.",
+    "angle": "Tight left profile at the screen",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. Only Cody visible. Vertical 2:3 portrait made by a gifted candid portraitist. Nose pointing LEFT, perfect left profile. Cody at night very quietly pressing the forehead and tip of his nose against a vast, vertical, luminously glowing warm white woven canvas movie screen. The LEFT half of picture is the ivory canvas with its vertical seam, raking shadows and texture, almost weightless soft shadows of the close face gently touching it, the RIGHT half of picture his head and shoulders, closed eyes, the tiniest smile. A small patch of the red paint from the tip of his nose leaves a smudge on the fabric. A soft, private, grateful gesture like a bow. A trace of blue light on the hair and on the curve of the ear. Very close framing, sharp eyelashes, one glint in the coin and a little loose thread in the fabric. No hand. No other objects.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-left.webp"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28.",
+    "sha256": "67f59b4afcedeae84d6def038db5dbc408893b57b945a339f929a7e8895f3f09"
+  },
+  {
+    "id": "lamp-cast",
+    "file": "lamp-cast.webp",
+    "age": 28,
+    "group": "House lights",
+    "width": 1536,
+    "height": 1024,
+    "title": "The best seats",
+    "caption": "They’re staying for the second session.",
+    "alt": "Claudia and Cody sleep against a giant blue inflatable whale in an empty drive-in. The sun has just come up behind the trees.",
+    "angle": "Two-shot low in the dust at sunrise",
+    "prompt": "Create an original hyperreal photograph for House lights, a story in photographs at a remote Australian drive-in cinema. Red dust, rows of small silver window speakers on metal posts, enormous white screen on wooden supports, thin gum trees, a faded mint green ticket kiosk, a big open sky. Use the uploaded reference for Cody's exact identity, proportions and face at 28. Slender and androgynous with grey-blue eyes, fair freckled skin, textured asymmetrical platinum shag over dark roots, round silver coin hanging within a fine ring on each ear. Retain the signature red brushwork precisely. Own LEFT temple blue crop with a bold red zigzag over that eye running to nose and separate strong red diagonal cheek stroke. Own RIGHT side long pale lock, short red cheek daub beneath eye and a slim trace of paint at jaw. Do not mirror the face. His wardrobe is a faded pale pistachio-green cotton mechanic's boilersuit, short-sleeved, with a worn russet leather belt, sleeves turned up once, scuffed black ankle work boots. No hat. The other adult is his good friend Claudia the singer, also 28, the fictional character shown on the last reference sheet. Match her face, neat jaw-length straight black bob with full blunt bangs and short orange streak and orange eight-point star clip on her OWN LEFT side, fair skin, no face paint. She wears a simple sleeveless cherry-red cotton A-line dress with a square neckline and white canvas sneakers. Platonic best friends. Horizontal 3:2 iconic final photograph. First light of dawn in the empty drive-in cinema, end of a very big night. The sweet absurdity of two very exhausted platonic friends sound asleep. A HUGE blue inflatable swimming-pool WHALE, life-size big enough to sprawl on, on red earth among speaker posts. The comical friendly whale is lying on its side in foreground, its curved rubbery sky-blue shiny belly and little painted cartoon eye, little fins. BOTH friends each using a different part of it as a gigantic cushion. Left of frame, Claudia in red asleep with her cheek on the whale's nose, short bob with eight point orange star. Right, Cody sitting on ground with his head dropped comfortably back on the whale's round blue side, blue temple visible, eyes closed and mouth slightly open, arms folded. A row of speaker posts against pale pink dawn sky and an out-of-focus empty carpark. Pale pink gold shafts of dusty backlight rim their hair. Tenderly photographed as a quiet Australian comedy. Medium wide, show faces clearly, believable weight and anatomy, no other people, no other inflatables.  Real location, visually witty and understated. Honest editorial film photography, splendid tactile imperfections, authentic skin, natural hands, subtle grain, plausible depth of field, luminous colour and direction of light. No logos or visible text, numbers or graphics, zero watermarks, borders, composite or CGI.",
+    "refs": [
+      "angle-left.webp",
+      "https://claudia.gallery/kit/claudia-face-sheet.png"
+    ],
+    "origin": "Weidu Fanling with OpenAI image generation, using the studio portraits of Cody at 28. Claudia is based on the singer’s face sheet by anabology.",
+    "sha256": "ffd8089b8a2aab148b5b7ee0198d967c90018931acb417d4d80045299f3860ec"
+  }
+]

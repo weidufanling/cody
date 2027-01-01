@@ -325,3 +325,27 @@
 .page p:has(span[id^="bowl-"]) + h2{margin-top:.5em}
 .page img[src^="bowl-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="bowl-"]) p{overflow-wrap:anywhere}
+
+.tile img[data-photo="lamp-speaker.webp"]{object-position:50% 10%}
+
+.tile img[data-photo="lamp-opera.webp"]{object-position:50% 21%}
+
+.tile img[data-photo="lamp-snare.webp"]{object-position:50% 35%}
+
+.tile img[data-photo="lamp-audition.webp"]{object-position:50% 24%}
+
+.tile img[data-photo="lamp-paper.webp"]{object-position:50% 27%}
+
+.tile img[data-photo="lamp-moth.webp"]{object-position:50% 48%}
+
+.tile img[data-photo="lamp-salute.webp"]{object-position:50% 51%}
+
+#lamp-title{overflow-wrap:anywhere;text-wrap:balance}
+.page:has(span[id^="lamp-"]) :is(h1,h2,h3,li){overflow-wrap:anywhere}
+@media(max-width:410px){#lamp-title{font-size:clamp(2rem,10vw,2.5rem)}}
+
+#lamp{scroll-margin-top:8rem}
+.page span[id^="lamp-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="lamp-"]) + h2{margin-top:.5em}
+.page img[src^="lamp-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="lamp-"]) p{overflow-wrap:anywhere}

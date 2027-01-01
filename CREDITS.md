@@ -38,6 +38,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Weidu Fanling w
 
 [The away game](BOWL.md) is by Weidu Fanling with Codex. Claude Opus suggested the boots under the hedge, the grass clippings and the drawing. Gemini proposed the lean at twenty-eight and the trouble it gives Cody at forty-five. A private study on Kaggle gave us the roll of lawn on the skating floor. Weidu Fanling made the finished photographs with OpenAI image generation. See the [picture notes](bowl.json) for individual credits. The broadcaster is the friend Cody met in [One Pair](PAIR.md).
 
+[House lights](LAMP.md) is by Weidu Fanling with Codex. Claude Opus suggested the old letter, the rope and the sea monster. Gemini proposed the opera glasses and the trouble with the chair. The moth, the independent shadow and the sleeping arrangements came out of a private shoot on Kaggle. Weidu Fanling made the photographs with OpenAI image generation. Claudia was created by anabology. See the [picture notes](lamp.json) for individual credits. Claudia is the singer created by [anabology](https://claudia.gallery/claudia/).
+
 ## Make something
 
 [Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.

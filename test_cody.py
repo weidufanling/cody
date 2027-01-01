@@ -442,6 +442,241 @@ def video_permissions(credits):
     return credits[start:credits.index(b"## Where the materials come from", start)].strip()
 
 
+class LampTests(unittest.TestCase):
+    def test_lamp(self):
+        photos = cody.lamp()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "House lights"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["lamp"]["cover"], photos)
+        ages = sorted({p["age"] for p in photos.values()})
+        self.assertEqual(cody.DATA["history"]["lamp"]["age"], ages[0] if len(ages) == 1 else ages)
+        guide = cody.local_file("LAMP.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for href in (cody.SINGER_SHEET, "BOWL.html", "EPOCH.html", "AIR.html", "SHIFT.html", "KITE.html", "index.html#lamp"):
+            self.assertIn('href="' + href + '"', guide)
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertEqual(photo["age"], 28)
+            who = ("Claudia" if photo["refs"] == [cody.SINGER_SHEET] else
+                   "Cody and Claudia" if cody.SINGER_SHEET in photo["refs"] else "Cody")
+            self.assertIn(f"{who} at 28 ·", item["source"])
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_lamp_context(self):
+        shots = cody.gallery("house lights")["matches"]
+        records = cody.lamp()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "House lights"],list(records))
+        guide = cody.context("lamp", "Choosing a reference")["markdown"]
+        self.assertIn("angle", guide)
+        cast = cody.DATA["history"]["lamp"]["cast"]
+        self.assertEqual(set(cast), {"Cody", "Claudia"})
+        for detail in ("singer", "left", "eight-point star", "diner", "orange", "black bob"):
+            self.assertIn(detail, cast["Claudia"])
+        for name, details in cast.items():
+            self.assertIn("**" + name + ".** " + details, guide)
+        self.assertIn("left", cast["Cody"])
+        self.assertEqual(cody.DATA["history"]["lamp"]["earlier_stories"], ["BOWL.md","KITE.md","SHIFT.md","AIR.md","EPOCH.md"])
+        for name in ["lamp.json", "LAMP.md", "BOWL.md", "KITE.md", "SHIFT.md", "AIR.md", "EPOCH.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_lamp_pack(self):
+        import re
+        from zipfile import ZipFile
+        archive = cody.local_file("Cody-Lamp.zip")
+        self.assertLess(archive.stat().st_size, 16_000_000)
+        with ZipFile(archive) as pack:
+            self.assertEqual(len(pack.namelist()), 2 * len(cody.lamp()) + 4)
+            body=pack.read("LAMP.md").decode()
+            self.assertTrue(body.startswith("# House lights"))
+            self.assertIn("CREDITS.md",body)
+            self.assertIn(cody.DATA["history"]["lamp"]["byline"],body)
+            self.assertIn(cody.DATA["history"]["lamp"]["credit"],body)
+            for chapter in ("EPOCH","AIR","SHIFT","KITE","BOWL"):
+                self.assertIn(f"(https://weidu-cody.gzed9.chatgpt.site/{chapter}.html)",body)
+            for filename in re.findall(r"\]\((lamp-[\w-]+\.webp)\)", body):
+                self.assertIn(filename,pack.namelist())
+            self.assertEqual(json.loads(pack.read("lamp.json")), cody.read_json("lamp.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.lamp().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                caption = pack.read(photo["id"] + ".txt").decode()
+                self.assertTrue(caption.startswith("House lights. " + photo["title"] + "."))
+                self.assertIn(photo["alt"], caption)
+                self.assertTrue(caption.endswith("\n\n" + photo["caption"] + "\n"))
+
+    def test_lamp_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("lamp-../private", "lamp-/tmp/test", "after-dock", "lamp-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="House lights")
+                for index in ("gallery.json", "lamp.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.lamp()
+                self.assertEqual(mcp.photo_resources("lamp"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_lamp_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.lamp()
+        manifest = cody.read_json("manifest.json")
+        name, photo = next(iter(batch.items()))
+        source = photo["refs"][0]
+        wrong_age = "wheel-nape.webp"
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "lamp" else orig(k)):
+            cody.check_location("lamp", items, manifest)
+            for refs in ([wrong_age], ["reunion.png"], ["lane-peg.webp"], [name], [], ["angle-unknown.webp"], ["nonsense.webp"], ["thunder-01.webp"], [source, source],
+                         [42], "angle-front.webp", list(batch)[1:2]):
+                with patch.dict(photo, refs=refs), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("lamp", items, manifest)
+            for age in (10, 70, 18, 9, "45", 45.0, 45, 28.0, "28", None, False):
+                with patch.dict(photo, age=age), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("lamp", items, manifest)
+
+    def test_lamp_mcp(self):
+        import base64
+        result = mcp.call({"name": "cody_context", "arguments": {
+            "topic": "lamp", "section": "Choosing a reference"}})
+        self.assertFalse(result["isError"])
+        self.assertEqual(json.loads(result["content"][0]["text"])["file"], "LAMP.md")
+        index = mcp.resource("cody://kit/lamp.json", read=True)
+        self.assertEqual(json.loads(index["text"]), cody.read_json("lamp.json"))
+        hero = cody.DATA["history"]["lamp"]["cover"]
+        art = mcp.resource("cody://kit/" + hero, read=True)
+        self.assertEqual(art["mimeType"], "image/webp")
+        self.assertEqual(base64.b64decode(art["blob"]), cody.local_file(hero).read_bytes())
+
+    def test_lamp_entry_points(self):
+        from html import escape
+        import re
+        from zipfile import ZipFile
+        record = cody.DATA["history"]["lamp"]
+        self.assertEqual(record["story"], "LAMP.md")
+        self.assertEqual(record["photographs"], "lamp.json")
+        self.assertEqual(record["pack"], "Cody-Lamp.zip")
+        address = "https://weidu-cody.gzed9.chatgpt.site/"
+        cover = cody.lamp()[record["cover"]]
+        home = cody.local_file("index.html").read_text()
+        self.assertIn('aria-labelledby="lamp-title"', home)
+        self.assertIn('id="lamp-title">' + escape(record["title"]), home)
+        self.assertIn('href="#picture=' + cover["file"] + '"', home)
+        self.assertIn('alt="' + escape(cover["alt"]) + '"', home)
+        guide = cody.local_file("LAMP.html").read_text()
+        self.assertIn('property="og:image" content="' + address + cover["file"] + '"', guide)
+        self.assertIn('content="' + escape(record["scope"]), guide)
+        for text in (home, guide):
+            self.assertIn('href="Cody-Lamp.zip"', text)
+        self.assertIn(address + "#lamp", cody.local_file("README.md").read_text())
+        with ZipFile(cody.local_file(record["pack"])) as pack:
+            instructions = pack.read("Read me.txt").decode()
+            for filename in ("EPOCH.html", "LAMP.html", "BOWL.html", "KITE.html", "SHIFT.html", "AIR.html"):
+                self.assertIn(address + filename, instructions)
+                self.assertTrue(cody.local_file(filename).is_file())
+
+    def test_lamp_reference_links(self):
+        guide = cody.local_file("LAMP.html").read_text()
+        self.assertIn('href="angles.html#left~right"', guide)
+        self.assertIn('href="#choosing-a-reference"', guide)
+        records = cody.lamp()
+        angles = {p["file"] for p in cody.read_json("angles.json")}
+        for record in records.values():
+            fragment = guide.split('<span id="' + record["id"] + '"></span>', 1)[1].split('<span id="lamp-', 1)[0]
+            self.assertIn('href="index.html#picture=' + record["file"] + '"', fragment)
+            pos = 0
+            for ref in record["refs"]:
+                target = 'href="' + ref + '"'
+                self.assertIn(target, fragment[pos:])
+                pos = fragment.find(target, pos) + len(target)
+                if ref == cody.SINGER_SHEET:
+                    self.assertIn("Singer sheet by anabology", fragment)
+                    self.assertNotIn('src="' + ref + '"', guide)
+                    self.assertNotIn("cody://kit/" + ref, mcp.RESOURCES)
+                    continue
+                self.assertIn(ref, angles)
+                self.assertTrue(cody.local_file(ref).is_file())
+                self.assertEqual(mcp.RESOURCES["cody://kit/" + ref], ref)
+
+    def test_lamp_separate_from_performance(self):
+        session = set(cody.lamp()) | {cody.SINGER_SHEET}
+        for age in [None, *cody.STUDIO_SHOTS]:
+            for angle in cody.ANGLES:
+                for framing in ("close", "wide"):
+                    self.assertTrue(session.isdisjoint(cody.studio_refs(age, angle, framing)))
+            for look in cody.DATA["looks"]:
+                shot = cody.shot("Two taps at the table", look, age=age, duo=True, memory_age=10)
+                self.assertTrue(session.isdisjoint(shot["references"]))
+                self.assertIn("adult", shot["prompt"])
+        with self.assertRaises(ValueError):
+            cody.shot("Two taps", age=10)
+        with self.assertRaises(ValueError):
+            cody.studio_refs(age=10)
+
+    def test_lamp_only_sitting(self):
+        batch = cody.lamp()
+        photo = next(iter(batch.values()))
+        items = cody.read_json("gallery.json")
+        manifest = cody.read_json("manifest.json")
+        angles = {p["file"] for p in cody.read_json("angles.json")}
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "lamp" else orig(k)):
+            for source in angles:
+                with patch.dict(photo, refs=[source]):
+                    cody.check_location("lamp", items, manifest)
+                    with self.assertRaisesRegex(ValueError, "references"):
+                        cody.check_location("lamp", items, {k:v for k,v in manifest.items() if k != source})
+            for bad in ("sky-mid.webp", "air-pencil.webp", "after-dock.webp", "kite-lesson.webp",
+                        "bowl-dot.webp", "bowl-ticket.webp", "shift-clock.webp", "pair-01.webp", *batch):
+                with patch.dict(photo, refs=[bad]), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("lamp", items, manifest)
+
+    def test_lamp_continuity(self):
+        record = cody.DATA["history"]["lamp"]
+        self.assertEqual(record["earlier_stories"], ["BOWL.md","KITE.md","SHIFT.md","AIR.md","EPOCH.md"])
+        self.assertIn("chair", cody.context("epoch","On the other end")["markdown"])
+        self.assertIn(record["byline"],cody.local_file("LAMP.md").read_text())
+        self.assertIn(record["credit"],cody.local_file("LAMP.md").read_text())
+        self.assertIn(record["credit"],cody.local_file("CREDITS.md").read_text())
+        self.assertIn(record["byline"],cody.local_file("CREDITS.md").read_text())
+        for name in ("README.md","CANON.md","llms.txt","TOOLS.md"):
+            raw = cody.local_file(name).read_text()
+            for link in ("(LAMP.md)","(BOWL.md)","(KITE.md)","(SHIFT.md)","(EPOCH.md)","(AIR.md)"):
+                self.assertIn(link,raw)
+        for name in ("CANON.html","index.html"):
+            self.assertIn('href="LAMP.html"',cody.local_file(name).read_text())
+        self.assertIn('href="index.html#lamp"',cody.local_file("LAMP.html").read_text())
+
+    def test_lamp_singer(self):
+        batch = cody.lamp()
+        last = list(batch.values())[-1]
+        items = cody.read_json("gallery.json")
+        manifest = cody.read_json("manifest.json")
+        guide = cody.local_file("LAMP.html").read_text()
+        self.assertIn("face sheet by anabology", guide)
+        self.assertIn('href="https://claudia.gallery/claudia/"', guide)
+        self.assertIn('href="' + cody.SINGER_SHEET + '"', guide)
+        self.assertNotIn(cody.SINGER_SHEET, manifest)
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "lamp" else orig(k)):
+            for refs in ([cody.SINGER_SHEET], [cody.SINGER_SHEET, "angle-front.webp"],
+                         ["angle-whole-left.webp", "angle-left.webp", cody.SINGER_SHEET]):
+                with patch.dict(last, refs=refs):
+                    cody.check_location("lamp", items, manifest)
+            for refs in ([cody.SINGER_SHEET + "?wrong"], [cody.SINGER_SHEET] * 2,
+                         ["https://example.com/portrait.png"], ["angle-left.webp", "air-pencil.webp"],
+                         ["air-sugar.webp", cody.SINGER_SHEET], [cody.SINGER_SHEET, "sky-tea.webp"]):
+                with patch.dict(last, refs=refs), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("lamp", items, manifest)
+
+
 class BowlTests(unittest.TestCase):
     def test_bowl(self):
         photos = cody.bowl()
@@ -502,7 +737,7 @@ class BowlTests(unittest.TestCase):
             for filename in re.findall(r"\]\((bowl-[\w-]+\.webp)\)", body):
                 self.assertIn(filename,pack.namelist())
             self.assertEqual(json.loads(pack.read("bowl.json")), cody.read_json("bowl.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "b11117d6e6e5b556df5618fe0b218cb7d7285a623cac74c175877958b43739ee")
             for photo in cody.bowl().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -2597,7 +2832,7 @@ class StudioTests(unittest.TestCase):
         from zipfile import ZipFile
         terms = cody.local_file("CREDITS.md").read_bytes()
         archives = sorted(cody.local_file("manifest.json").parent.glob("Cody-*.zip"))
-        self.assertGreaterEqual(len(archives), 19)
+        self.assertGreaterEqual(len(archives), 20)
         for archive in archives:
             with self.subTest(archive=archive.name), ZipFile(archive) as pack:
                 if archive.name == "Cody-Studio.zip":
@@ -2625,6 +2860,8 @@ class StudioTests(unittest.TestCase):
                 elif archive.name == "Cody-Kite.zip":
                     self.assertEqual(hashlib.sha256(credits).hexdigest(), "769a2fc05576f09639fc2d622172398eb876a042189cd6dc82f3045b341b1b85")
                 elif archive.name == "Cody-Bowl.zip":
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "b11117d6e6e5b556df5618fe0b218cb7d7285a623cac74c175877958b43739ee")
+                elif archive.name == "Cody-Lamp.zip":
                     self.assertEqual(credits, terms)
                 else:
                     self.assertEqual(hashlib.sha256(credits).hexdigest(), "a9ccf25c919ff98e99f1f1120b6a78ffed93679b79fb27985496e26f4695c467")

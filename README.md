@@ -4,6 +4,14 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
+## House lights
+
+[![Cody has his eyes on the road. Beside him in the blue ute, Claudia slips an old envelope between the cushions and shoots him a sideways smile.](lamp-stowaway.webp)](LAMP.md)
+
+Cody goes to mend a screen at a drive-in in the Australian wheatbelt. On the other side, a full house is waiting for him to start.
+
+[**Read House lights**](LAMP.md) · [The away game](BOWL.md) · [Ground crew](KITE.md) · [The relief](SHIFT.md) · [Dead Air](AIR.md) · [The Age of Correspondence](EPOCH.md) · [See 19 photographs](https://weidu-cody.gzed9.chatgpt.site/#lamp) · [Photos and captions](Cody-Lamp.zip) · [Image data](lamp.json)
+
 ## The away game
 
 [![Lying flat on the polished rink, Claudia and Cody purse their lips at a black lawn bowl marked with a single pink dot.](bowl-dot.webp)](BOWL.md)
@@ -227,14 +235,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [448 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [467 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **420 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board, 16 from The back row, 18 from The back half, 19 from Class 17, 20 from Low bridge, 20 from The deep end, 13 from Dead Air, 18 from The relief, 17 from Ground crew and 21 from The away game. Four studies and 24 film stills bring the gallery to 448. Frame exports are counted separately.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **439 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board, 16 from The back row, 18 from The back half, 19 from Class 17, 20 from Low bridge, 20 from The deep end, 13 from Dead Air, 18 from The relief, 17 from Ground crew, 21 from The away game and 19 from House lights. Four studies and 24 film stills bring the gallery to 467. Frame exports are counted separately.
 
 ## Run it at home
 

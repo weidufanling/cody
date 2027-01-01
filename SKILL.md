@@ -48,3 +48,5 @@ For The relief read SHIFT.md and the final scene in EPOCH.md. Match the camera a
 For Ground crew read KITE.md and the final scene in SHIFT.md. Claudia is the singer from the diner. Match the camera angle and age in kite.json. Leave the original studio reference sets intact.
 
 For The away game read BOWL.md after KITE.md. Use bowl.json to match the view and age. Keep Cody at 28 on the green. In Chicago, Cody and the broadcaster Claudia are both 45. See air-pencil.webp for Claudia. Leave the original studio reference sets intact.
+
+For House lights read LAMP.md after BOWL.md. Cody and Claudia, the singer from the diner, are both 28. Use lamp.json for references in order. Match Cody to the studio angle. Use the face sheet by anabology for Claudia and keep her eight-point star on her own left.

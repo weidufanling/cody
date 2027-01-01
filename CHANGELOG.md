@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.11.0 · House lights · 1 January 2027
+
+[House lights](LAMP.md) continues [The Age of Correspondence](EPOCH.md). Cody goes to mend a screen at a drive-in in the Australian wheatbelt. On the other side, a full house is waiting for him to start.
+
+The [captioned pack](Cody-Lamp.zip) contains 19 photographs. The [index](lamp.json) records the original prompt, camera angle and references in order. The gallery now holds 439 standalone works, four studies and 24 film stills.
+
 ## 2.10.0 · The away game · 1 January 2027
 
 [The away game](BOWL.md) continues [The Age of Correspondence](EPOCH.md). Cody sends a bowl through a hedge in Perth. Seventeen years later it rolls into a Chicago skating rink. Claudia’s got a question for her.

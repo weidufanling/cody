@@ -102,3 +102,9 @@ In [Ground crew](KITE.md) Cody and Claudia take a sleeve and a scarlet mitten to
 [The away game](BOWL.md) follows [Ground crew](KITE.md) in [The Age of Correspondence](EPOCH.md). At twenty-eight Cody delivers a black wood on a bowling green in Western Australia. By the time it reaches a roller rink in Chicago, Cody is forty-five.
 
 Claudia is the sports broadcaster. This is the rink where [the two friends shared a bend](PAIR.md) when they were ten. For her voice on the air, go back to [the microphone](AIR.md#air-pencil).
+
+## The last showing
+
+[House lights](LAMP.md) follows [The away game](BOWL.md) in [The Age of Correspondence](EPOCH.md). Cody is twenty-eight. He’s at a remote Australian drive-in as the sun goes down. The screen is blank and the audience is on the far side.
+
+Claudia is the singer from [the diner](STORY.md), also twenty-eight. She and [the broadcaster in Chicago](EPOCH.md#the-two-claudias) each remember a different first meeting with Cody.

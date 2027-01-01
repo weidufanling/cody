@@ -96,3 +96,7 @@ Try [making the whale breathe](FIN.md#choosing-a-reference). Shoot a pair of car
 ## Two rinks
 
 [The away game](BOWL.md#choosing-a-reference) takes Cody from the green at twenty-eight to the roller rink at forty-five. Match the camera height and the direction of the rolling bowl. Change to the older portrait set when the grass gives way to maple.
+
+## On either side of the screen
+
+For [House lights](LAMP.md#choosing-a-reference) use the studio sitting at twenty-eight. Set the camera at the height of a driver’s eyes. As Cody turns away, follow his blue left temple round to the nape. Check the position of Claudia’s star against [her face sheet](https://claudia.gallery/kit/claudia-face-sheet.png).

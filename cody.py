@@ -11,6 +11,7 @@ PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
 SINGER_SHEET = "https://claudia.gallery/kit/claudia-face-sheet.png"
 PHOTO_SETS = {
+    "lamp": dict(category="House lights", prefix="lamp", index="lamp.json", ages=(28,)),
     "bowl": dict(category="The away game", prefix="bowl", index="bowl.json", ages=(28,45)),
     "kite": dict(category="Ground crew", prefix="kite", index="kite.json", ages=(28,45)),
     "shift": dict(category="The relief", prefix="shift", index="shift.json", ages=(28,45)),
@@ -129,6 +130,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def lamp():
+    """House lights, at the last showing in a remote Australian drive-in."""
+    return photographs("lamp")
 
 
 def bowl():
@@ -551,6 +557,17 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "lamp":
+        # House lights uses Cody’s studio angles at 28 and Claudia’s linked sheet.
+        valid.intersection_update(manifest)
+        valid.intersection_update(p["file"] for p in read_json("angles.json"))
+        valid.add(SINGER_SHEET)
+        for name, photo in batch.items():
+            age, refs = photo.get("age"), photo.get("refs")
+            if (type(age) is not int or age not in info["ages"] or not isinstance(refs, list)
+                    or not refs or not all(isinstance(f, str) and f in valid for f in refs)
+                    or len(set(refs)) != len(refs)):
+                raise ValueError(f"Check adult age and references for {name}.")
     if key == "bowl":
         # Each released source keeps its own sitting age. A new view can also
         # use a photograph already approved earlier in this collection.
