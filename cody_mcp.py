@@ -32,7 +32,7 @@ RESOURCES = {
         "angle-breath.webp",
         "angle-silver.webp",
         "angle-cuff.webp",
-        "PAIR.md", "RINK.md", "THUNDER.md", "STORY.md", "CANON.md", "MAKING.md", "CREDITS.md", "CONTRIBUTING.md",
+        "EPOCH.md", "PAIR.md", "RINK.md", "THUNDER.md", "STORY.md", "CANON.md", "MAKING.md", "CREDITS.md", "CONTRIBUTING.md",
         "CHANGELOG.md", "TOOLS.md", "cody.json", "gallery.json", "books.json",
         "cody-face-sheet.png", "cody-full-length-study.png", "front.png",
         "hood.png", "turn.png", "crystal-back.png", "reunion.png",

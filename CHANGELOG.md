@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.7.0 · Dead Air · 1 January 2027
+
+[Dead Air](AIR.md) opens [The Age of Correspondence](EPOCH.md). Two women called Claudia meet on live radio. They both know Cody. When they ring her up, they get an answer before they can ask the question.
+
+The [captioned pack](Cody-Air.zip) contains 13 photographs. The [index](air.json) records the original prompt, camera angle and references in order. The gallery now holds 364 standalone works, four studies and 24 film stills.
+
 ## 2.6.0 · The deep end · 31 December 2026
 
 [Can you describe it?](LANE.md) follows Cody at 10. Cody told Claudia he could do a backward somersault off the top board. He told her this in Chicago, where he felt fairly safe.

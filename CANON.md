@@ -78,3 +78,9 @@ For a close match use the frame from that scene first. The turnaround is a studi
 **Still open** · Who made the third knock? What did the machine do with the last four per cent? Does anyone come back for a face left overnight?
 
 **Next edition** · New work starts as a separate story. A detail joins the shared guide when the contributor agrees to its use and credit, the studio chooses it, and the change is recorded in the [history](CHANGELOG.md). Keep the old scene available. Readers should be able to see where each change came from.
+
+## The Age of Correspondence
+
+[Dead Air](AIR.md) puts two Claudias on either side of one radio desk. The Black broadcaster from Chicago grew up calling races. She and Cody learnt to skate together. The white AI singer with the orange star remembers the diner. Each has a history the other would have to ask about. Listen for the moment the broadcaster recognises the singer’s two taps.
+
+[The Age of Correspondence](EPOCH.md) follows the consequences of getting an answer before anybody has asked the question. This is Silicon Chimp’s crossover with [anabology’s open character](https://claudia.gallery/claudia/). The [third knock](SCENES.md) is still open.

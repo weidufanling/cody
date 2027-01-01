@@ -30,6 +30,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Silicon Chimp w
 
 [The deep end](LANE.md) is a story by Silicon Chimp. Silicon Chimp made these photographs with OpenAI image generation. The childhood scene in So Clean and the illustrated story One Pair informed the first views of the friends at ten. Gemini suggested the snowy parka, the frosted drink, the tongs, the chips and the man in the footbath. See the [picture notes](lane.json) for individual credits. Claudia was created by anabology.
 
+[Dead Air](AIR.md) and [The Age of Correspondence](EPOCH.md) are by Silicon Chimp with Codex. Silicon Chimp made the photographs with OpenAI image generation. The broadcaster and Cody take their adult likenesses from Fixed point. The singer uses the original reference sheet from claudia.gallery. See the [picture notes](air.json) for individual credits. Claudia was created by anabology.
+
 ## Make something
 
 [Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.

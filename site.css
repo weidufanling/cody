@@ -219,3 +219,27 @@
 .page p:has(span[id^="lane-"]) + h2{margin-top:.5em}
 .page img[src^="lane-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="lane-"]) p{overflow-wrap:anywhere}
+
+.tile img[data-photo="air-pencil.webp"]{object-position:50% 30%}
+
+.tile img[data-photo="air-names.webp"]{object-position:50% 40%}
+
+.tile img[data-photo="air-sugar.webp"]{object-position:50% 38%}
+
+.tile img[data-photo="air-wait.webp"]{object-position:50% 48%}
+
+.tile img[data-photo="air-call.webp"]{object-position:50% 43%}
+
+.tile img[data-photo="air-mine.webp"]{object-position:50% 40%}
+
+#air-title, #the-age-of-correspondence {text-wrap:balance;overflow-wrap:anywhere}
+.page:has(#the-age-of-correspondence) :is(p,li,blockquote,td,h2,h3){overflow-wrap:anywhere}
+@media(max-width:410px){
+  #air-title,.page #the-age-of-correspondence{font-size:clamp(2rem,10vw,2.5rem)}
+}
+
+#air{scroll-margin-top:8rem}
+.page span[id^="air-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="air-"]) + h2{margin-top:.5em}
+.page img[src^="air-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="air-"]) p{overflow-wrap:anywhere}

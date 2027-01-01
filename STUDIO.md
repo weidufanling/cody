@@ -80,3 +80,7 @@ Try [making the whale breathe](FIN.md#choosing-a-reference). Shoot a pair of car
 ## Cody at ten
 
 [The deep end](LANE.md#choosing-a-reference) has a separate set of childhood photographs. Use those for the two friends at the pool. The adult studio controls stay with the grown performer.
+
+## At the radio desk
+
+[Dead Air](AIR.md#choosing-a-reference) brings three adults into the same room. Choose the broadcaster, the singer or Cody before you choose the camera angle.

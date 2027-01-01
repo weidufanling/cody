@@ -4,6 +4,14 @@
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
+## Dead Air
+
+[![Across a green desk the broadcaster in burgundy holds back a laugh. The singer in a blue satin jacket keeps a straight face. Both wear headphones.](air-names.webp)](AIR.md)
+
+Two women called Claudia meet on live radio. They both know Cody. When they ring her up, they get an answer before they can ask the question.
+
+[**Read Dead Air**](AIR.md) · [**The Age of Correspondence**](EPOCH.md) · [See 13 photographs](https://weidu-cody.gzed9.chatgpt.site/#air) · [Photos and captions](Cody-Air.zip) · [Image data](air.json)
+
 ## Make a music video with Cody
 
 [![Cody in Signal](signal-cover.jpg)](https://weidu-cody.gzed9.chatgpt.site/maker)
@@ -195,14 +203,14 @@ At nine Cody could do a thunderstorm for six hot chips. On opening night his bes
 
 | Try this | Start here |
 | --- | --- |
-| Find a portrait, costume or location | [379 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
+| Find a portrait, costume or location | [392 selected pictures](https://weidu-cody.gzed9.chatgpt.site/#gallery) · [Face sheet](cody-face-sheet.png) · [Full-length study](cody-full-length-study.png) |
 | Follow a turn, blink or handoff | [14 silent reels](MOTION.md) · [Go straight to the turn](https://weidu-cody.gzed9.chatgpt.site/motion.html#reel=change.mp4&frame=207) |
 | Tell your own story | [Three beginnings and six camera ideas](SCENES.md) · [Image prompts](PROMPTS.md) · [Interactive shot builder](https://weidu-cody.gzed9.chatgpt.site/#make) |
 | Cut a scene on your phone or desktop | [How the film works, with an eight-second exercise](MAKING.md) |
 | Explore the character with an assistant | [Python and local MCP](TOOLS.md) · [Agent guide](SKILL.md) · [Machine-readable index](llms.txt) |
 | Follow a change or join in | [History](CHANGELOG.md) · [Contributions](CONTRIBUTING.md) · [Credits and use](CREDITS.md) |
 
-The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **351 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board, 16 from The back row, 18 from The back half, 19 from Class 17, 20 from Low bridge and 20 from The deep end. Four studies and 24 film stills bring the gallery to 379. Frame exports are counted separately.
+The motion archive has **5,121 individually addressable frames** in 63 passages. Some are only an eyelash apart. They include 720 frames from Claudia’s matching angles. The gallery holds **364 standalone works**. These include 100 illustrated story pages, eight other worlds, 18 studio references, 18 photographs from After the show, 18 from Freewheel, 19 from Bird fare, 18 from Fixed point, 18 from Saturday rate, 19 from Spin cycle, 22 from The high board, 16 from The back row, 18 from The back half, 19 from Class 17, 20 from Low bridge, 20 from The deep end and 13 from Dead Air. Four studies and 24 film stills bring the gallery to 392. Frame exports are counted separately.
 
 ## Run it at home
 

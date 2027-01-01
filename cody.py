@@ -9,7 +9,9 @@ import re
 ROOT = Path(__file__).resolve().parent
 PLAYER = "https://weidu-cody.gzed9.chatgpt.site/motion.html"
 # Keep the file and topic allowlist in code. Public index data cannot add paths.
+SINGER_SHEET = "https://claudia.gallery/kit/claudia-face-sheet.png"
 PHOTO_SETS = {
+    "air": dict(category="Dead Air", prefix="air", index="air.json", ages=(28,45)),
     "lane": dict(category="The deep end", prefix="lane", index="lane.json", ages=(10,)),
     "fin": dict(category="Low bridge", prefix="fin", index="fin.json", ages=(28,)),
     "crumb": dict(category="Class 17", prefix="crumb", index="crumb.json", ages=(45,)),
@@ -23,7 +25,7 @@ PHOTO_SETS = {
     "freewheel": dict(category="Freewheel", prefix="wheel", index="freewheel.json", age=70),
     "after": dict(category="After the show", prefix="after", index="editorial.json", age=28),
 }
-GUIDES = {**{key: key.upper() + ".md" for key in PHOTO_SETS}, "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
+GUIDES = {"epoch": "EPOCH.md", **{key: key.upper() + ".md" for key in PHOTO_SETS}, "pair": "PAIR.md", "rink": "RINK.md", "thunder": "THUNDER.md", "canon": "CANON.md", "story": "STORY.md", "prompts": "PROMPTS.md",
           "motion": "MOTION.md", "scenes": "SCENES.md", "making": "MAKING.md",
           "direct": "DIRECT.md", "video": "VIDEO.md", "film": "FILM.md", "credits": "CREDITS.md"}
 TAPS = re.compile(r"\b(two (?:little )?(?:taps|knocks)|(?:taps|knocks) twice)\b", re.I)
@@ -124,6 +126,11 @@ def editorial():
 def freewheel():
     """Adult Cody at seventy, separate from the original studio references."""
     return photographs("freewheel")
+
+
+def air():
+    """Dead Air, an encounter between the two Claudias and Cody."""
+    return photographs("air")
 
 
 def lane():
@@ -526,6 +533,23 @@ def check_location(key, items, manifest):
     if not batch or list(batch) != filenames:
         raise ValueError(f"Check the order and contents of {info['index']}.")
     valid = {p["file"] for p in items if p.get("category") == "Studio"}
+    if key == "air":
+        # The singer's external reference is a link only. Never open it here.
+        public = {p["file"]: p.get("category") for p in items if p["file"] in manifest}
+        sitting = {name for k in ("sky", "crumb", "move", "tide")
+                   for name, p in photographs(k).items()
+                   if p.get("age") == 45 and public.get(name) == PHOTO_SETS[k]["category"]}
+        valid = sitting | {SINGER_SHEET}
+        available = valid.copy()
+        for name, photo in batch.items():
+            age, refs = photo.get("age"), photo.get("refs")
+            if (type(age) is not int or age not in info["ages"] or not isinstance(refs, list)
+                    or not refs or not all(isinstance(f, str) and f in available for f in refs)
+                    or (age == 28 and not sitting.isdisjoint(refs))
+                    or len(set(refs)) != len(refs)):
+                raise ValueError(f"Check adult age and references for {name}.")
+            if name in manifest:
+                available.add(name)
     if key == "lane":
         # Childhood references stay within the rink story, the reunion and this shoot.
         childhood = {"reunion-close.png": "So Clean", "reunion.png": "So Clean"}
@@ -606,7 +630,7 @@ def check_location(key, items, manifest):
             raise ValueError("Circular photo reference in " + info["index"])
         valid.update(ready)
         unresolved.difference_update(ready)
-    return {info["index"], GUIDES[key], key.upper()+".html", DATA["history"][key]["pack"]}
+    return {info["index"], GUIDES[key], key.upper()+".html", DATA["history"][key]["pack"]} | ({"EPOCH.md", "EPOCH.html"} if key == "air" else set())
 
 
 def check():

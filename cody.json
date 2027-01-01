@@ -6,7 +6,7 @@
     "he/him",
     "she/her"
   ],
-  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10.",
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight.",
   "identity": {
     "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
     "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "2.6.0",
+  "version": "2.7.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -171,6 +171,31 @@
       },
       "continuity": "The Australian summer after One Pair. Both friends are ten.",
       "earlier_story": "PAIR.md"
+    },
+    "air": {
+      "title": "The Age of Correspondence",
+      "story": "AIR.md",
+      "age": [
+        28,
+        45
+      ],
+      "scope": "Two women called Claudia meet on live radio. They both know Cody. When they ring her up, they get an answer before they can ask the question.",
+      "cover": "air-names.webp",
+      "photographs": "air.json",
+      "pack": "Cody-Air.zip",
+      "cast": {
+        "Cody": "At forty-five the blue temple sits on Cody’s left, beside the red brushwork. Follow the long pale lock down the right. Cody uses he/him and she/her.",
+        "Chicago Claudia": "The broadcaster is forty-five. Look for the silver in her locs. She knew Cody when they were learning to skate.",
+        "The singer": "The AI singer is twenty-eight. Her black bob has an orange streak beside an eight-pointed star on her own left. The point count varies in these generated stills. Use eight for a close-up of the clip. She was with Cody at the diner."
+      },
+      "essay": "EPOCH.md",
+      "essay_title": "The Age of Correspondence",
+      "collection": "Dead Air",
+      "continuity": "Two Claudias share a broadcast. Each remembers meeting Cody in a different place.",
+      "earlier_stories": [
+        "PAIR.md",
+        "STORY.md"
+      ]
     }
   }
 }

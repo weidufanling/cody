@@ -40,3 +40,5 @@ For Class 17 use CRUMB.md and crumb.json. Keep Cody at 45. Select the matching a
 For Low bridge use FIN.md and fin.json. Keep Cody at 28. Choose the matching view from angles.json. For a moving shot, follow the weight from Cody’s hand through the lantern frame to Claudia at the far end.
 
 The deep end has its own cast notes under history.lane in cody.json. Match each angle to the photographs and illustrations in the entry’s reference list, in order. Keep these childhood pictures separate from the adult performance tools.
+
+For Dead Air, read EPOCH.md and AIR.md. Choose from air.json and history.air.cast in cody.json. Match each Claudia to her own adult reference. The singer’s sheet at claudia.gallery is an external link. The performance tools still use the studio sittings.

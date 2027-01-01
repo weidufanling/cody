@@ -2,7 +2,7 @@
 
 For the friends at ten, see [The deep end](LANE.md) and [One Pair](PAIR.md).
 
-For adult photography, see [Low bridge](FIN.md), [Class 17](CRUMB.md), [The back half](TROT.md), [The back row](AISLE.md), [The high board](TIDE.md), [Spin cycle at twenty-eight](SPIN.md), [Saturday rate at forty-five and twenty-eight](MOVE.md), [Fixed point at forty-five](SKY.md), [Bird fare at twenty-eight](BIRD.md), [Freewheel at seventy](FREEWHEEL.md), [After the show](AFTER.md) and [the studio guide](STUDIO.md).
+For adult photography, see [Dead Air](AIR.md), [Low bridge](FIN.md), [Class 17](CRUMB.md), [The back half](TROT.md), [The back row](AISLE.md), [The high board](TIDE.md), [Spin cycle at twenty-eight](SPIN.md), [Saturday rate at forty-five and twenty-eight](MOVE.md), [Fixed point at forty-five](SKY.md), [Bird fare at twenty-eight](BIRD.md), [Freewheel at seventy](FREEWHEEL.md), [After the show](AFTER.md) and [the studio guide](STUDIO.md).
 
 These are the original studio prompts for the first eight story pictures, generated using OpenAI’s built-in image generation with [dream.jpeg](dream.jpeg) and [laugh.jpg](laugh.jpg) as the two reference images. Each image has its own full prompt. The pictures are interpretations. Compare with the source when matching a film shot.
 
