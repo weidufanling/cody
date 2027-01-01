@@ -1,11 +1,11 @@
 <section class="splash">
 <img src="pair-04.webp" alt="Claudia and Cody skate arm in arm between Chicago snow and Australian summer, one red skate each." fetchpriority="high">
 <div class="wrap intro">
-<div class="kicker">A character by Silicon Chimp</div>
+<div class="kicker">A character by Weidu Fanling</div>
 <h1>Cody</h1>
 <p>Two kids. One pair of skates.<br>Who let go first?</p>
 <div class="actions"><a class="btn" href="maker.html">Make a music video</a><a href="PAIR.html">Read One Pair</a><a href="books.html">Picture stories</a><a href="angles.html">Studio references</a></div>
-</div><span class="identify kicker">One Pair · Silicon Chimp</span>
+</div><span class="identify kicker">One Pair · Weidu Fanling</span>
 </section>
 <main class="wrap" id="main">
 <div class="line row"><a href="CANON.html">He/him &amp; she/her</a><a href="#gallery"><strong>GALLERY_COUNT</strong> selected images</a><a href="motion.html"><strong>5,121</strong> film frames</a><a href="books.html"><strong>BOOK_COUNT</strong> picture stories</a></div>

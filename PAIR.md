@@ -1,6 +1,6 @@
 # One Pair
 
-*An afternoon with Cody and Claudia · A story by Silicon Chimp*
+*An afternoon with Cody and Claudia · A story by Weidu Fanling*
 
 ![Two children, one red skate apiece, at the bend between snow and summer](pair-04.webp)
 
@@ -206,4 +206,4 @@ Claudia moves the salt out of the way so the stranger can rest an elbow.
 
 [Their first words in the diner](STORY.md) · [Cody and Kit at nine](THUNDER.md) · [The illustrated edition](https://weidu-cody.gzed9.chatgpt.site/books.html#pair-01) · [Film notes](RINK.md)
 
-*In Silicon Chimp’s telling of the reunion in So Clean, the girl is an African American Claudia and the boy is Cody. Chicago, the Australian hall, the skates and the stamp are inventions for this branch of their story.*
+*In Weidu Fanling’s telling of the reunion in So Clean, the girl is an African American Claudia and the boy is Cody. Chicago, the Australian hall, the skates and the stamp are inventions for this branch of their story.*

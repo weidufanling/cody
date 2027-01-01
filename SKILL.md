@@ -1,6 +1,6 @@
 ---
 name: cody
-description: Plan a still, performance, story, edit or post with Silicon Chimp’s fictional character Cody. Search local references, preserve continuity or design a deliberate transformation, and check a brief before making anything.
+description: Plan a still, performance, story, edit or post with Weidu Fanling’s fictional character Cody. Search local references, preserve continuity or design a deliberate transformation, and check a brief before making anything.
 ---
 
 For a music video, start at VIDEO.md and CREDITS.md. Use DIRECT.md for performance cues and FILM.md for the local renderer. Work from the creator’s own recording. Inspect a plan before opening its media. Try a short section first and review the actual export. Use studio references at the requested age and angle. A text prompt does not make lips match. Check a performance against the vocal and disclose any missing takes. Keep private audio and unreleased lyrics local unless the creator authorises sharing. Never upload a release or spend money without authority.

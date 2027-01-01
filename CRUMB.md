@@ -1,6 +1,6 @@
 # Class 17
 
-*A story in photographs by Silicon Chimp*
+*A story in photographs by Weidu Fanling*
 
 [Photo references](#choosing-a-reference) · [Download photos and captions](Cody-Crumb.zip)
 
@@ -148,7 +148,7 @@ Put the camera at the height of the cake. Let the audience see the first slice c
 
 For the third shot, stay on the other side of the table with Claudia. What’s she doing with the lid of the tin? Make one take in which she puts it on and another in which she quietly takes it off. Try both endings with the same close-up of Cody.
 
-Silicon Chimp made these photographs with AI. Each prompt records the request. The caption and description follow the finished picture. The references are in the order used.
+Weidu Fanling made these photographs with AI. Each prompt records the request. The caption and description follow the finished picture. The references are in the order used.
 
 **The oval**  
 [The short way in](#crumb-gate) · [Positions vacant](#crumb-lists) · [Technical advice](#crumb-duck) · [A change coming](#crumb-awning)
@@ -183,7 +183,7 @@ He’d come to fix the public address system. Somebody was going to have to tell
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Horizontal 3:2 establishing shot, entire body of Cody alone in profile facing RIGHT. Mid stride, energetically climbing over the lowest rail of a low white pipe fence onto an empty brown grass oval with one boot planted on the ground and the other cocked over the rail, sleeves rippling in the breeze. A scuffed blue tin lunchbox held in his near hand. Stunted salmon gums and a row of faded green and ivory striped marquee roofs beyond him and a vast clean blue sky. Early angled morning sun. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-gate.webp) · [All the photographs](#choosing-a-reference)
 
@@ -205,7 +205,7 @@ A gust had turned every single job description over.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Vertical 2:3 full length direct REAR of Cody. From the gloom of the iron pavilion looking out. One boot on a little overturned wooden crate, pencil balanced behind right ear, looking at an enormous corkboard densely pinned with little scraps of white, blush and yellow paper outside a showground hall. Both hands in trouser pockets. No legible lettering. Morning shadows of a gum tree spangle his lilac shirt and the papers. Neck, longer right lock and hoop earrings seen clearly. Just Cody. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-lists.webp) · [All the photographs](#choosing-a-reference)
 
@@ -227,7 +227,7 @@ The complaints about the microphone had started in Poultry.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Landscape 3:2. A white goose and a very serious man having a private conversation. Tight waist-up photograph taken right at goose eye height over the wooden fence of an open poultry shed with fine bars of light and dust in the air. Cody is on the right of frame in exact left profile facing screen LEFT, bent over one elbow, raising one eyebrow towards a magnificent white domestic goose at frame left. The goose is leaning in with its orange beak just open, telling him something. Both eyes sharp. Nobody else. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-duck.webp) · [All the photographs](#choosing-a-reference)
 
@@ -249,7 +249,7 @@ After ten minutes he began to wonder if anybody was coming back with the pegs.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Vertical 2:3 waist up, frontal portrait. Very young morning, wind on the dusty oval of a small agricultural fair. Peering into the distance with a slightly apprehensive squint, Cody braces his arms wide, one hand firmly gripping a wooden pole on either side of him as the ochre canvas awning billows above his head in a gust. Light coming through the ochre fabric brings a honey glow to the top of his hair. Deep blue grey storm clouds through the gap. Solo shot, shafts of light in dust. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-awning.webp) · [All the photographs](#choosing-a-reference)
 
@@ -271,7 +271,7 @@ A cold breeze came through the stars. On the other side of them it was August.
 <p>undefinedVertical 2:3 solo portrait in the textile section. Tight RIGHT profile, nose points to frame right, framing head to lower chest. Cody has just parted two floor-to-ceiling handmade patchwork quilts hanging on a line with his shoulders and is momentarily tangled, peeking out. He smothers a grin. Cream quilting, faded red stars and tiny blue flowers in the morning window light, a thousand individual stitches. One rough wooden clothes peg on top. Keep hands outside frame.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-quilt.webp) · [All the photographs](#choosing-a-reference)
 
@@ -293,7 +293,7 @@ He’d been asked to leave his opinions at the door.
 <p>undefinedVertical 2:3, full-length left profile of Cody alone sitting on an old folding wooden chair at the end of a judging table. The ENTIRE wall behind him is covered edge to edge by a dense display of hundreds of old pleated silk prize rosettes, teal, blue, faded red, yellow and dusky pink ribbons with trailing tails. Cody leans way back, arms folded, ankles crossed with both brown boots in frame, eyes shut, stealing forty winks. No lettering, subdued patina, direct flash on a country hall floor.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-rib.webp) · [All the photographs](#choosing-a-reference)
 
@@ -315,7 +315,7 @@ He’d been asked to leave his opinions at the door.
 <p>undefinedundefinedHorizontal 3:2. Seen from inside an open little wooden wicket at an agricultural hall. Claudia on the LEFT, deadpan, is pressing her cheek against the top of two stacked dusty pale blue round cake tins with lids in her arms at chest height. Only the upper part of each person, hands hidden below the tins. Both tins have the same small hand-painted white swallow bird on the side and scraped steel rims. Cody at RIGHT bends close with lips pursed, openly suspicious, eyes on the two tins. The two old friends fill the width of the picture. Behind them, washed out eucalyptus trees in bright dusty sunlight. A beautifully timed natural comedy.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-arrive.webp) · [All the photographs](#choosing-a-reference)
 
@@ -337,7 +337,7 @@ He’d been given one ribbon and the loan of a pair of scissors.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. He wears the SAME rusty orange ribbed wool pullover in the reference, faded dark brown straight trousers and scuffed brown lace-up work boots. Vertical 2:3 high angled photograph looking down on an old dark green felt-covered trestle. Standing on the far side Cody leans in towards the table with his hands held behind him like an inspector, one eyebrow lifted in lofty judgement, looking directly up at the camera. Exactly two quite different modest cakes on white paper doilies at the centre, one dark round fruitcake, one slightly paler round fruitcake with three blanched almonds. There is a single old brass fork at the very edge and two blue scraps of ribbon. Observe the knobbly natural homemade crust and raisins and angled table edge. Painted wood floor, lovely north window daylight. Only Cody. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-closecall.webp) · [All the photographs](#choosing-a-reference)
 
@@ -359,7 +359,7 @@ He could pick out the half a teaspoon of marmalade.
 <p>undefinedVertical 2:3. Intimate almost exact left profile of Cody, nose to frame LEFT, eyes closed in concentration, savouring just a tiny dark cake crumb balanced on the pad of his right index finger a fraction from his bottom lip. Single bent wrist, four fingers and thumb anatomically true. The blue cropped temple, long cheek stroke and ear disc are clearly visible. A fine stripe of sun reflected through the dusty mesh flyscreen runs along the fingers and the lips, background black. No other person.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-taste.webp) · [All the photographs](#choosing-a-reference)
 
@@ -381,7 +381,7 @@ His mother used to keep the good scissors in here.
 <p>undefinedSquare 1:1. An audacious extreme low angle, camera sitting inside a deep old round blue biscuit tin. Its scratched silver metal interior side wall frames the edges of this photograph, a roughly circular aperture. Above it, Cody bends over and peers straight down with one eye tightly shut, examining a tiny dent. The iris and face tack sharp. Daylight glowing through a white marquee roof, small crisply cast shadow of the silver earring on his neck. Both hands outside the frame. Only Cody.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-interior.webp) · [All the photographs](#choosing-a-reference)
 
@@ -403,7 +403,7 @@ His mother used to keep the good scissors in here.
 <p>undefinedundefinedLandscape 3:2. Chest up, close over the counter at an agricultural show. Claudia and Cody are shoulder to shoulder. The two look sideways at each other with an unspoken joke. A SINGLE round faded pale blue biscuit tin is standing upright on its edge in front of them so its entire circular, perfectly flat LID faces the viewer. It bears a single simple white enamel silhouette of a swallow bird in flight and a small dent at the edge. Her two brown hands grip the outer rim. Cody’s hands out of frame. Behind them is the very softly blurred geometry of a patchwork quilt exhibition. Faces and tin in sharp focus. Bright even skylight and the brief hard shadow of a press flash.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-swallow.webp) · [All the photographs](#choosing-a-reference)
 
@@ -425,7 +425,7 @@ His mother used to keep the good scissors in here.
 <p>undefinedundefinedLandscape 3:2. Their two faces close side by side at floor level, peering out from beneath the same windblown white cotton tablecloth, the hem fallen over their heads and forming a cave around them. A tiny stain of brown tea has made a continent on the cloth. Faces low over the pine boards of the pavilion floor looking for something. Claudia on left, lying on her stomach, trying very hard to keep a straight face, eyes on Cody. Cody on right lying right down beside her, gazing down the lens with open astonishment. Their forearms rest across one another on the floor, hands out of frame. Light diffused through cotton, subtle red bounce from her jacket. A strong double portrait.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-billow.webp) · [All the photographs](#choosing-a-reference)
 
@@ -447,7 +447,7 @@ It fitted somebody.
 <p>undefinedVertical 2:3 close head and shoulder portrait against a soft out-of-focus pale turquoise and cream Ferris wheel and bright sky. Has just balanced a shallow round weathered pale blue metal cake-tin LID upside down on top of his head, like an incredibly elegant flat pillbox hat. Tilts head to keep it there, eyes looking up at his own forehead, a sly almost imperceptible smile, amused defiance of the wind, fine hairs around the disc lit by a low western sun. Background creamy fairground bokeh. Hands outside frame. Only Cody.undefined</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-halo.webp) · [All the photographs](#choosing-a-reference)
 
@@ -469,7 +469,7 @@ At the halfway mark the swallow was still in front.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Landscape 3:2. Quietly funny full-length, medium long lens photograph in flat overcast light, a very ordinary Australian patch of showground grass on a windy day. At RIGHT Cody is TROTTING, one boot on ground, looking hurried and a little anxious, in a spontaneous inelegant effort to catch up with a pale blue metal biscuit-tin lid rolling away on its edge on the grass a few paces in front of him, at LEFT. The lid bears a single faded white swallow motif. His nose towards screen left, his blue temple and red cheek slash. Wind in his hair, woollen sleeves down, running elbows close in. Unposed, framed from the sports pavilion, rails of white wooden oval fence, a parked caravan and black cockatoos lifting from a row of eucalyptus trees. Solo. Understate everything, no special effects. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-dash.webp) · [All the photographs](#choosing-a-reference)
 
@@ -491,7 +491,7 @@ There was a woman looking in from the other side.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Vertical 2:3. Shot on the ground beside a dusty faded green Australian farm ute. In a ray of sidelight Cody is crouched ON ONE KNEE, bent low to peer under the ute to see where the missing cake tin lid went, with an extremely dubious expression, boot planted on gravel, one forearm draped over his raised knee. Hair and cheek in sharp relief against the shaded corrugated iron hall. One very dusty tyre frames the right edge near the lens. Look for his direct eyeline to the camera under the axle, grime on kneecap and the wool texture. No signage or visible plates. Only Cody. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-gravel.webp) · [All the photographs](#choosing-a-reference)
 
@@ -513,7 +513,7 @@ There was a woman looking in from the other side.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Horizontal 3:2 intimate dual profile in an old fairground mirror maze at twilight. TWO Codys, twins each 45 years old from two different realities, one in each pane of a pair of old sideshow mirrors that meet at a V, separated by ONE narrow vertical strip of glowing tungsten bulbs. A single photograph. On frame LEFT show EXACTLY the right profile from the FIRST reference with long pale lock and short dash of red, looking to the right, in the pale LILAC collared shirt. On frame RIGHT show EXACTLY the left profile from the SECOND reference with short BLUE temple and zigzag looking to the left, in the original RUST rib knit sweater from the photo. These are different people, with different clothes. Both slightly bemused, making direct eye contact with one another, lips just parted. Chest up cropped tightly. Background a peach-and-blue sunset blurred by old silvered glass. Each side framed in worn gold wood and practical tiny round fairground lightbulbs. Exactly two profiles, no others. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-double.webp) · [All the photographs](#choosing-a-reference)
 
@@ -535,7 +535,7 @@ They’d both missed tea.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Claudia, the other person in the reference photographs, is his lifelong friend, the same Black woman aged 45 with dark locs in a high bun, round delicate gold wire-rim glasses and stud earrings. Change her outfit to a cherry-red windbreaker over a plain ivory T-shirt, dark blue jeans and worn white canvas sneakers. Only Claudia and Cody in view. Wide horizontal 3:2 candid night shot of both friends on the lowered tailgate of a dusty olive green farm pickup truck at dusk. Spend special attention on the change of clothes. We see both full length including the dangling boots and white sneakers. Shoulders almost touching. Claudia has her knees together, absorbed in a small piece of dark cake in her hands. Cody at frame right looks quietly at her in left profile. A single open round light blue cake tin sits between them on the tailgate. Beneath a solitary showground floodlight. Slivers of white marquee roofs in background against deep navy sky. A soft little pop of warm camera flash brings out faces, a red tail lamp glows. Authentic after the show moment. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-tailgate.webp) · [All the photographs](#choosing-a-reference)
 
@@ -557,7 +557,7 @@ He’d forgotten she could do that voice.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Claudia, the other person in the reference photographs, is his lifelong friend, the same Black woman aged 45 with dark locs in a high bun, round delicate gold wire-rim glasses and stud earrings. Change her outfit to a cherry-red windbreaker over a plain ivory T-shirt, dark blue jeans and worn white canvas sneakers. Only Claudia and Cody in view. Horizontal 3:2 press photo from the back of a sideshow stall at night. A gleeful candid photograph of two old mates shot mid laugh. Cody is doubled over with his head against Claudia’s shoulder as they both try to get control of themselves. She has turned toward him and lifts her eyebrows like a comedian. Only faces, necks and the shoulders of her bright red rain jacket and his lilac cotton shirt are in the shot. Far behind them rows of goldfish in bags of clear water lit up by warm fairy lights, the slightest streaking of highlights, natural skin, direct point and shoot flash. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-offer.webp) · [All the photographs](#choosing-a-reference)
 
@@ -579,6 +579,6 @@ By the fourth lap he knew exactly what he was going to say.
 <p>Create a single new, uncannily lifelike colour documentary photograph at a small Western Australian agricultural show, present day. The attached photographs are character references for the SAME fictional people at 45. Cody is the slim androgynous musician with the remarkable face paint. Reproduce Cody, 45, exactly. Keep the natural weathering on the cheeks, fine lines at eyes, long straight nose, grey-blue eyes, silver-platinum asymmetric shag with dark ash roots. His own LEFT is the blue cropped temple, angular dark red paint around the eye zigzagging down to his nostril and a separate broad red cheek slash. His own RIGHT has the long pale lock, short red under-eye dash and thin faded jaw swipe. One silver disc inside a fine silver hoop drop earring per ear. No mirroring. Change his clothes to a faded lilac cotton work shirt with two flap chest pockets, sleeves rolled to the elbows, tucked into sand-coloured straight work trousers with a brown leather belt and scuffed brown elastic-side work boots. Vertical 2:3. A whole body photograph of Cody alone riding a carved emerald green wooden horse on a vintage carousel, full left profile facing left, one hand easily gripping the striped vertical brass pole, other hand on the pommel. Both boots in their own stirrups. He is howling with laughter in spite of himself. Camera moving with the old ride at just the right speed so that his face and the horse are entirely sharp against the whirling long gold and blue trails of lights at blue hour. Saturated reds, glint of gold leaf, chipped green paint. Real practical light, tangible imperfect rural surfaces, unposed expression, lifelike skin, weight, joints and anatomy. Shot on medium format colour negative with subtle grain and beautiful tonal depth, no beauty treatment. No text, logo, illustration, extra people, montage, border or watermark. One full bleed photograph.</p>
 </details>
 
-*Silicon Chimp with OpenAI image generation, using Cody’s studio references at 45.*
+*Weidu Fanling with OpenAI image generation, using Cody’s studio references at 45.*
 
 [Open in the gallery](index.html#picture=crumb-whirl.webp) · [All the photographs](#choosing-a-reference)

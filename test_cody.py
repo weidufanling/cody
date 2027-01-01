@@ -704,7 +704,7 @@ class LaneTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.lane()) + 3)
             self.assertEqual(json.loads(pack.read("lane.json")), cody.read_json("lane.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "0682e357217d085e35e163f44896e0ac340cfc2972e0a6e6c26038221b4aefd6")
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "73efcac05878b5f44ed2ef17215c1987b77933c15e48b0cc12997169e531c97b")
             for photo in cody.lane().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -877,7 +877,7 @@ class FinTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.fin()) + 3)
             self.assertEqual(json.loads(pack.read("fin.json")), cody.read_json("fin.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "bd98df034fa49939c346b24ce4a99783dc4e0bd5a8cbf2eb051cffbb3d0234b8")
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "7c188d0a1f25572ae5bcf8e2ff3b0d3f572cae920ffda1d8d6bf27474ef8471f")
             for photo in cody.fin().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1014,7 +1014,7 @@ class CrumbTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.crumb()) + 3)
             self.assertEqual(json.loads(pack.read("crumb.json")), cody.read_json("crumb.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "cd101971c2760701e098d65a16c17245841075ee318e031c0d1a473f987779a7")
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "3db31f6fd881837a3d649d9aefdc9237611398a9adb68f0fa931c38f028504de")
             for photo in cody.crumb().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1135,7 +1135,7 @@ class TrotTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.trot()) + 3)
             self.assertEqual(json.loads(pack.read("trot.json")), cody.read_json("trot.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "a7016a145bd1d1cb8992323b7de09b0b163d02376cf4c3e5f3009df9cfce3746")
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "372c34605bc7757a27f76b7e1d027d5ceeabc950ce800bd49217c25ec823d45e")
             for photo in cody.trot().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1256,7 +1256,7 @@ class AisleTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.aisle()) + 3)
             self.assertEqual(json.loads(pack.read("aisle.json")), cody.read_json("aisle.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "bface2fd2c3ab6270a36781ca4f9cda64b4c9cbbab09cb9fac9799c81a3a713b")
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "b650b0ad238e0ea4dfbc122a94dd497957efa70a895e54b4ce37621d7a4ddc8a")
             for photo in cody.aisle().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1351,7 +1351,7 @@ class TideTests(unittest.TestCase):
         with ZipFile(archive) as pack:
             self.assertEqual(len(pack.namelist()), 2 * len(cody.tide()) + 3)
             self.assertEqual(json.loads(pack.read("tide.json")), cody.read_json("tide.json"))
-            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "742a9d6a9cc66d2264d1d736e0eb978d96f588e625f8d54e1ba0aff4e4d79d68")
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "c8708f1af2ab899775547c1b4a86235b3812833afe0cb354494d765d8fb05065")
             for photo in cody.tide().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1908,21 +1908,21 @@ class StudioTests(unittest.TestCase):
                     credits = pack.read("CREDITS.md")
                 self.assertEqual(video_permissions(credits), video_permissions(terms))
                 if archive.name == "Cody-Tide.zip":
-                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "742a9d6a9cc66d2264d1d736e0eb978d96f588e625f8d54e1ba0aff4e4d79d68")
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "c8708f1af2ab899775547c1b4a86235b3812833afe0cb354494d765d8fb05065")
                 elif archive.name == "Cody-Aisle.zip":
-                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "bface2fd2c3ab6270a36781ca4f9cda64b4c9cbbab09cb9fac9799c81a3a713b")
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "b650b0ad238e0ea4dfbc122a94dd497957efa70a895e54b4ce37621d7a4ddc8a")
                 elif archive.name == "Cody-Trot.zip":
-                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "a7016a145bd1d1cb8992323b7de09b0b163d02376cf4c3e5f3009df9cfce3746")
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "372c34605bc7757a27f76b7e1d027d5ceeabc950ce800bd49217c25ec823d45e")
                 elif archive.name == "Cody-Crumb.zip":
-                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "cd101971c2760701e098d65a16c17245841075ee318e031c0d1a473f987779a7")
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "3db31f6fd881837a3d649d9aefdc9237611398a9adb68f0fa931c38f028504de")
                 elif archive.name == "Cody-Fin.zip":
-                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "bd98df034fa49939c346b24ce4a99783dc4e0bd5a8cbf2eb051cffbb3d0234b8")
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "7c188d0a1f25572ae5bcf8e2ff3b0d3f572cae920ffda1d8d6bf27474ef8471f")
                 elif archive.name == "Cody-Lane.zip":
-                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "0682e357217d085e35e163f44896e0ac340cfc2972e0a6e6c26038221b4aefd6")
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "73efcac05878b5f44ed2ef17215c1987b77933c15e48b0cc12997169e531c97b")
                 elif archive.name == "Cody-Air.zip":
                     self.assertEqual(credits, terms)
                 else:
-                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "a3d6924ec5192e80c95a892c4c3ba8300572ced8f0c809534d51bc1dbcb385bc")
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "a9ccf25c919ff98e99f1f1120b6a78ffed93679b79fb27985496e26f4695c467")
 
     def test_studio_assets(self):
         import hashlib

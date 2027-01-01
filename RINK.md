@@ -1,6 +1,6 @@
 # Under the wheels
 
-*One Pair · Silent film treatment and reference notes · Silicon Chimp*
+*One Pair · Silent film treatment and reference notes · Weidu Fanling*
 
 [Read the story](PAIR.md) · [Play the rink sounds](https://weidu-cody.gzed9.chatgpt.site/PAIR#rink) · [Browse the artwork](https://weidu-cody.gzed9.chatgpt.site/books.html#pair-01)
 

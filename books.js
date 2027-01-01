@@ -91,7 +91,7 @@
       el('references').hidden=book.id==='thunder'||!!book.refs;
       showStrip(book);
     }
-    document.title = page.title + ' · ' + book.title + ' · Cody by Silicon Chimp';
+    document.title = page.title + ' · ' + book.title + ' · Cody by Weidu Fanling';
     el('art').alt = page.alt;
     el('art').src = page.file;
     el('open').href = page.file;

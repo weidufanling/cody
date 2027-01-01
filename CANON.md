@@ -16,7 +16,7 @@ The taps spread. By the time they reach the Coat Check, everyone knows them. Wha
 
 [![Cody in gold knit with a short, straight fringe and red paint around one eye](reunion-close.png)](THUNDER.md)
 
-Silicon Chimp identifies the figure in the [reunion at 03:06.5](source.json) as Cody in boyhood. The close-up gives us a fringe, a colour and the moment before reaching for someone. The boy’s history comes from the studio.
+Weidu Fanling identifies the figure in the [reunion at 03:06.5](source.json) as Cody in boyhood. The close-up gives us a fringe, a colour and the moment before reaching for someone. The boy’s history comes from the studio.
 
 Cody is trans. At nine he’s mostly concerned about getting paid for his thunder. In [The Boy Who Sold Thunder](THUNDER.md), he taps twice and waits for Kit to decide if she wants company. Years later Cody asks that same friend to use “she” in a sentence. Start with the age, the relationship and what Cody wants in the scene. The grown performer uses both sets of pronouns.
 
@@ -32,7 +32,7 @@ After a falling-out Claudia stamps the back of Cody’s hand so he can get back 
 
 **Play the friendship.** Let Claudia be wrong in public. Let Cody be funny in private. Reverse it the next time. Give each a reason to return even after the rink offers them a spare pair of skates.
 
-**Keep the worlds straight.** The two kids are peers and friends. The diner is a different first meeting, just as real to the people who live it. At the rink, Claudia has her own family, an upstairs neighbour, a train home and a taste for sports commentary. Her life in Chicago belongs to her. The Coat Check has nothing to do with it. These are Silicon Chimp’s versions of the pair.
+**Keep the worlds straight.** The two kids are peers and friends. The diner is a different first meeting, just as real to the people who live it. At the rink, Claudia has her own family, an upstairs neighbour, a train home and a taste for sports commentary. Her life in Chicago belongs to her. The Coat Check has nothing to do with it. These are Weidu Fanling’s versions of the pair.
 
 ## What can change
 
@@ -71,7 +71,7 @@ For a close match use the frame from that scene first. The turnaround is a studi
 
 ## Where one story ends
 
-**Source** · [So Clean](https://www.youtube.com/watch?v=4QfNaCCgq20) by Silicon Chimp, 2025. Four windows, a star at 00:15 and a figure in red paint at 01:45. The [frame log](source.json) records what is on screen.
+**Source** · [So Clean](https://www.youtube.com/watch?v=4QfNaCCgq20) by Weidu Fanling, 2025. Four windows, a star at 00:15 and a figure in red paint at 01:45. The [frame log](source.json) records what is on screen.
 
 **This telling** · [A table for two](STORY.md) gives those images a shared life. The diner, chosen names and Tuesdays belong to this story. It makes no claim about the origin of another creator’s character.
 
@@ -83,4 +83,4 @@ For a close match use the frame from that scene first. The turnaround is a studi
 
 [Dead Air](AIR.md) puts two Claudias on either side of one radio desk. The Black broadcaster from Chicago grew up calling races. She and Cody learnt to skate together. The white AI singer with the orange star remembers the diner. Each has a history the other would have to ask about. Listen for the moment the broadcaster recognises the singer’s two taps.
 
-[The Age of Correspondence](EPOCH.md) follows the consequences of getting an answer before anybody has asked the question. This is Silicon Chimp’s crossover with [anabology’s open character](https://claudia.gallery/claudia/). The [third knock](SCENES.md) is still open.
+[The Age of Correspondence](EPOCH.md) follows the consequences of getting an answer before anybody has asked the question. This is Weidu Fanling’s crossover with [anabology’s open character](https://claudia.gallery/claudia/). The [third knock](SCENES.md) is still open.

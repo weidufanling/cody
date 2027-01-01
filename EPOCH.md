@@ -94,7 +94,7 @@ Physicists have explored how to [derive quantum theory from principles about inf
 
 ---
 
-*An independent Silicon Chimp story, developed with Codex. Claudia by [anabology](https://claudia.gallery/). The two histories and their meeting belong to this telling.*
+*An independent Weidu Fanling story, developed with Codex. Claudia by [anabology](https://claudia.gallery/). The two histories and their meeting belong to this telling.*
 
 [Meet Cody](CANON.md) · [Who made the third knock?](SCENES.md)
 

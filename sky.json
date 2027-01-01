@@ -15,7 +15,7 @@
       "angle-front.webp",
       "wheel-seventy.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "ee6d1df701b558e01f687f44342d588c27c8c7e6c25eeaa72d6284a9117f8249"
   },
   {
@@ -35,7 +35,7 @@
       "wheel-near.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "f568ba6180c3ca068f8e3c90d636771f9be27f6db66385b42ab361d8990f6338"
   },
   {
@@ -55,7 +55,7 @@
       "wheel-far.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "f973086ef9b10d09a049d9720bbb368aeb6b226337d242d872bc9682ca136e3b"
   },
   {
@@ -74,7 +74,7 @@
       "angle-rear.webp",
       "wheel-nape.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "b31ad5c6fad290e6989fc0ec703fdf3d24caf3e99b118594934dafa582d4d5db"
   },
   {
@@ -94,7 +94,7 @@
       "bird-company.webp",
       "wheel-duet.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "7bf3757536ddec67d6d493942a5ccc643797031ab60b7709647d87c050906cbe"
   },
   {
@@ -113,7 +113,7 @@
       "sky-blue.webp",
       "sky-signal.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "3c339dadbfd7150191ae9e603d953e0643a69462b7c85d9dbe4bcfe3756beb1f"
   },
   {
@@ -132,7 +132,7 @@
       "sky-neck.webp",
       "sky-signal.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "a57caefef9bc0338806905761eafc15bd636d71b4457da13602c4f49a5059fdc"
   },
   {
@@ -152,7 +152,7 @@
       "sky-signal.webp",
       "sky-mid.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "6e81bb523344e7df243fcd5c97411195a219571ddf6619d452d112a3eadd4b07"
   },
   {
@@ -171,7 +171,7 @@
       "sky-mid.webp",
       "sky-blue.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Circular framing suggested by private FLUX.2 klein 4B study 07 on Kaggle.",
+    "origin": "Weidu Fanling with OpenAI image generation. Circular framing suggested by private FLUX.2 klein 4B study 07 on Kaggle.",
     "sha256": "e02c85377506dae509995c953719268abbd7533470b47028c87c02732168a1c4"
   },
   {
@@ -189,7 +189,7 @@
     "refs": [
       "sky-neck.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "ec5c9d915576356b2796d58d11b247774778d3976f9e2ce4038b35242ca01213"
   },
   {
@@ -208,7 +208,7 @@
       "sky-lock.webp",
       "sky-mid.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "bb0d795bd7b05b65921afc334b3619d3b58f786ae513688b035a835494baca9f"
   },
   {
@@ -227,7 +227,7 @@
       "sky-blue.webp",
       "sky-mid.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d30f43dd51dab17584e5e36ca8eb0ca633d9946bdc85448be6898caf5209b555"
   },
   {
@@ -246,7 +246,7 @@
       "sky-mid.webp",
       "sky-lock.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "ed950861cd9911a64dc7fa8ca00f8c9eb8a0d7608a057fb087f3cce7bc0edc5b"
   },
   {
@@ -265,7 +265,7 @@
       "sky-blue.webp",
       "sky-mid.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "5c7dff934558d0d31cd68bd73d762580185c94eeb8964e8d2181261670b066af"
   },
   {
@@ -302,7 +302,7 @@
     "refs": [
       "sky-neck.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "7faa70b07e4ac0ad48a4a630a0d559ad77909c525c15a56764527011566356a0"
   },
   {
@@ -321,7 +321,7 @@
       "sky-lock.webp",
       "sky-mid.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "574d63ea4de08956dcfdeeec1295ce33ef0fdda41ee566095d987827f67b2e8b"
   },
   {
@@ -340,7 +340,7 @@
       "sky-mid.webp",
       "sky-blue.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "289aa94ef08b0890372822f39b0c6d66512b9e1d647831f8df1ee4269a241da7"
   }
 ]

@@ -18,7 +18,7 @@ For this film we put the public Jam Room mix at zero and locked it. Our landscap
 
 ## 2. Keep two clocks
 
-The numbers **00:15** and **01:45** mark places in Silicon Chimp’s earlier film *So Clean*. At the first, a star sits in an eye. At the second, the red paint is changing on Cody’s face. Their distance on that reel gives the characters a problem to solve in [The Four Windows](STORY.md#the-four-windows).
+The numbers **00:15** and **01:45** mark places in Weidu Fanling’s earlier film *So Clean*. At the first, a star sits in an eye. At the second, the red paint is changing on Cody’s face. Their distance on that reel gives the characters a problem to solve in [The Four Windows](STORY.md#the-four-windows).
 
 The times down the left of this table are positions in the **new music video**, rounded to the nearest tenth of a second.
 

@@ -24,12 +24,16 @@ const pageSize=12;
 const wordsForSearch=s=>s.toLowerCase().replace(/[’']/g,'').replace(/[-_.]/g,' ');
 const textIndex=gallery.map(p=>wordsForSearch(Object.values(p).join(' ')));
 const filters=Array.from(document.querySelectorAll('#gallery .filters button'));
-const photos=$('photos'),viewer=$('viewer'),storageKey='siliconchimp.cody.favourites.v1';
+const photos=$('photos'),viewer=$('viewer'),storageKey='weidufanling.cody.favourites.v1';
 const favourites=new Set();
 let persistent=true;
 try {
- const saved=JSON.parse(localStorage.getItem(storageKey)||'[]');
+ // Older copies used a different studio prefix. Keep their favourites intact.
+ const current=localStorage.getItem(storageKey);
+ const previous=current===null && Object.keys(localStorage).find(key=>key.endsWith('.cody.favourites.v1'));
+ const saved=JSON.parse(current??(previous?localStorage.getItem(previous):null)??'[]');
  if(Array.isArray(saved))for(const file of saved)if(byFile.has(file))favourites.add(file);
+ if(previous && favourites.size)localStorage.setItem(storageKey,JSON.stringify([...favourites]));
 } catch {persistent=false}
 let filter=filters[0],items=[],n=0,refreshFavourites=false,fromLink=false;
 const onlyFavourites=()=>filter===$('favourites');
@@ -214,7 +218,7 @@ function brief(){
 $('location').onchange=()=>{$('action').value=places[$('location').selectedIndex][4];brief()};
 document.querySelectorAll('.form select,.form input,.form textarea').forEach(el=>el.oninput=brief);
 $('idea').onclick=()=>{const i=($('location').selectedIndex+1)%places.length;$('location').selectedIndex=i;$('style').selectedIndex=[3,0,4,2,1][i];$('face').selectedIndex=[0,1,2,4,5][i];$('shot-angle').value='auto';$('location').onchange()};
-const draft=()=>[$('brief').textContent,'',...Array.from($('refs').querySelectorAll('a'),a=>'https://weidu-cody.gzed9.chatgpt.site/'+a.getAttribute('href')),'Cody by Silicon Chimp.'+($('duo').checked?' Claudia by anabology (claudia.gallery).':''),'https://weidu-cody.gzed9.chatgpt.site/CREDITS.html'].join('\n');
+const draft=()=>[$('brief').textContent,'',...Array.from($('refs').querySelectorAll('a'),a=>'https://weidu-cody.gzed9.chatgpt.site/'+a.getAttribute('href')),'Cody by Weidu Fanling.'+($('duo').checked?' Claudia by anabology (claudia.gallery).':''),'https://weidu-cody.gzed9.chatgpt.site/CREDITS.html'].join('\n');
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(draft());$('copied').textContent='Brief copied.'}catch{$('copied').textContent='Copy unavailable here. Use Save text to keep your brief.'}};
 $('save').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([draft()],{type:'text/plain'}));a.download='Cody-scene.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
 brief();

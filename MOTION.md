@@ -20,7 +20,7 @@ ffmpeg -i change.mp4 -vf "select=eq(n\,207)" -frames:v 1 cody-207.png
 
 ## From So Clean
 
-Silicon Chimp’s 2025 performance is the reference for the original face and movement. These four reels contain **2,431 frames** at **30 fps**, displayed at **1080 × 720**. The [source record](source.json) explains how the squeezed portrait file was checked against landscape references. The whole picture is shown at 3:2, with its original screen direction.
+Weidu Fanling’s 2025 performance is the reference for the original face and movement. These four reels contain **2,431 frames** at **30 fps**, displayed at **1080 × 720**. The [source record](source.json) explains how the squeezed portrait file was checked against landscape references. The whole picture is shown at 3:2, with its original screen direction.
 
 | Reel | Frames | Original frame numbers in playback order |
 | --- | ---: | --- |
@@ -55,4 +55,4 @@ The nine Cody and duet studies contain **1,970 frames**. The other **720 frames*
 - Each reel decoded from start to end. SHA-256 hashes of all 5,121 decoded frames gave **zero exact duplicates** across the 14 files. Adjacent frames can look very similar, especially during a held gaze. These are frames of moving performances, with multiple frames per pose.
 - The 14 MP4s total 65,651,740 bytes. Each contains one H.264 video track and no audio. The music video’s historical launch material and the 1969 recording are excluded.
 
-Cody and *So Clean* by Silicon Chimp. Claudia by [anabology](https://claudia.gallery/). See the [creator guide](TOOLS.md) for using a reference in a scene.
+Cody and *So Clean* by Weidu Fanling. Claudia by [anabology](https://claudia.gallery/). See the [creator guide](TOOLS.md) for using a reference in a scene.

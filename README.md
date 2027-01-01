@@ -1,6 +1,6 @@
 # Cody
 
-**A character by Silicon Chimp.** He/him and she/her. First seen in *So Clean* (2025).
+**A character by Weidu Fanling.** He/him and she/her. First seen in *So Clean* (2025).
 
 [**Enter Cody’s gallery**](https://weidu-cody.gzed9.chatgpt.site/) · [Read the story](STORY.md) · [Browse the motion archive](https://weidu-cody.gzed9.chatgpt.site/motion.html) · [Play with the mix](https://jam.weidufanling.au/)
 
@@ -233,4 +233,4 @@ python3 -B -m unittest test_cody
 
 Draw it, film it, write it or just tell us. [Leave an idea](https://github.com/weidufanling/cody/issues/new). If we’d like to take it into a published work we’ll ask first and agree on a credit with you.
 
-Cody and *So Clean* by Silicon Chimp. Claudia is an open character by anabology ([claudia.gallery](https://claudia.gallery/)). Independent, AI-assisted work. See [credits and use](CREDITS.md).
+Cody and *So Clean* by Weidu Fanling. Claudia is an open character by anabology ([claudia.gallery](https://claudia.gallery/)). Independent, AI-assisted work. See [credits and use](CREDITS.md).

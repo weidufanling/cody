@@ -14,7 +14,7 @@
     "refs": [
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d0a984729baa795f85480e4b3df3dd7c048e247f37085c0d4090dbdf311f5303"
   },
   {
@@ -33,7 +33,7 @@
       "angle-right.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "6b1fa6e6a48a5242a31585139e86711a59f88d5f7555ee69a1e0376722bf6bdc"
   },
   {
@@ -52,7 +52,7 @@
       "angle-left.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "87cbeea617023f43164836f000b224b52f1ebb09bec19865e739d8f0f7a9cf1e"
   },
   {
@@ -70,7 +70,7 @@
     "refs": [
       "angle-left-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d3880d33d83e65181e7e19243d4f3d5877a186df3706b735d28d225411e82433"
   },
   {
@@ -89,7 +89,7 @@
       "angle-right-rear.webp",
       "move-playback.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "3b2fbcc995c5a98eac8ed0abc44d8cae7bab0c70d4f545b9ba5959077f583b63"
   },
   {
@@ -107,7 +107,7 @@
     "refs": [
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "b23206a8d95a8ae76e7c97ee574fdb136fe0a11140dfcb487a17d69f374c423c"
   },
   {
@@ -126,7 +126,7 @@
       "angle-left.webp",
       "move-playback.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "b29b126600049e7cdd5d418514c92a5c8b905387fe56fb4270a2af0da8de76f9"
   },
   {
@@ -145,7 +145,7 @@
       "angle-left.webp",
       "angle-whole-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "1b0cba40713a2590ecbc7e1ab80790ab86828106b6e479182dd7ce307e7f1702"
   },
   {
@@ -164,7 +164,7 @@
       "angle-above.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "0e8fe1a0140187eeafdbe29c577f59f1b3952a7466756a452f07ef95d53794f3"
   },
   {
@@ -182,7 +182,7 @@
     "refs": [
       "angle-right.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "a923cea9fb28e90975ad854a7eb23ad4e4b36e4ee97d80170a2d314e77a1aff9"
   },
   {
@@ -201,7 +201,7 @@
       "angle-left-turn.webp",
       "bird-company.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "362bebe02240748dcc25997fa1da8d978a5e363504566b13533195c0fa6ea69b"
   },
   {
@@ -221,7 +221,7 @@
       "angle-whole-rear.webp",
       "move-playback.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "4d17c1400be1091ff8a564913fd9f1acc6a1af0668f05f0768ba7b41b717c0dd"
   },
   {
@@ -240,7 +240,7 @@
       "angle-right-turn.webp",
       "angle-whole-right.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "3f85ada027cce01617768f6d19c88a5ba31e25fd28f92885513488ab03e06012"
   },
   {
@@ -258,7 +258,7 @@
     "refs": [
       "angle-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d41d5359f6f83ce34b412ac426d372908daa43a4a6e91a66a628be83049102a8"
   },
   {
@@ -277,7 +277,7 @@
       "angle-right-turn.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "f7555f460a387266d04fbfe2ceee1d22a10f10243cf2259643f275e2eadad1da"
   },
   {
@@ -295,7 +295,7 @@
     "refs": [
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "ef53af69c62621224f6afd820b4f9e13e6e146ffe5384b0771730c4701dfacab"
   },
   {
@@ -314,7 +314,7 @@
       "angle-whole-rear.webp",
       "angle-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "a9483e81879d1147f132b2e52abf99ac9e61f5480fda4a914a6d3e3803b210e5"
   },
   {
@@ -333,7 +333,7 @@
       "angle-front.webp",
       "angle-left-turn.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "00b43999305d4daef90c001c679dc40f08031fcadda48b9821ba5804168224cd"
   },
   {
@@ -352,7 +352,7 @@
       "angle-right.webp",
       "move-playback.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "9a04e9d06ba85eace46f13b3a37643fcaa83fdab8a2ddf5b610b2428cfc7d459"
   }
 ]

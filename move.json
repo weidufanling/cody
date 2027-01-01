@@ -16,7 +16,7 @@
       "sky-rustcircle.webp",
       "sky-spirit.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "98dcb5f745e208be2f89253012959979867484e65835301b068a86e90e58a665"
   },
   {
@@ -35,7 +35,7 @@
       "sky-blue.webp",
       "move-tall.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "b76c0dd639b861b9c0be8def47655330e403d3baaa42912e7b37881a59045217"
   },
   {
@@ -54,7 +54,7 @@
       "sky-neck.webp",
       "move-tall.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "e73affbd5099f1b5fa8410a5596b7de0220487b30ab564868b13e369a9aa8e8a"
   },
   {
@@ -73,7 +73,7 @@
       "sky-lock.webp",
       "move-tall.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "180e4474069889bfd07d8d645e6a59bf7ae377c77bb04afccebd9dbda2bc1bf9"
   },
   {
@@ -92,7 +92,7 @@
       "sky-neck.webp",
       "move-tall.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "e68a21c569f0cebbed32523258cc6f4bd63cc5a9ff5f3e51082e6489b2222be0"
   },
   {
@@ -111,7 +111,7 @@
       "sky-blue.webp",
       "move-tall.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "a594cc5746e3e71ebcd6627ab9d4f02f3c2ead00b0f4ac132493109e3c67465e"
   },
   {
@@ -130,7 +130,7 @@
       "sky-mid.webp",
       "move-tall.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "dd6d9d8beda792b1f1f8e6ef32b5aa20c415651f9dfdf6d3bf18dd289360281e"
   },
   {
@@ -149,7 +149,7 @@
       "angle-front.webp",
       "angle-left-turn.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Framing suggested by private FLUX.2 klein 4B study 01 on Kaggle. The only image inputs were the listed studio references.",
+    "origin": "Weidu Fanling with OpenAI image generation. Framing suggested by private FLUX.2 klein 4B study 01 on Kaggle. The only image inputs were the listed studio references.",
     "sha256": "7dc0a5e4c395856f4d410f31e9d505d82ccc7ffc02b0212aac059f679f3844ef"
   },
   {
@@ -168,7 +168,7 @@
       "angle-rear.webp",
       "angle-whole-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "5e09b52b6ca5911f9795c3ff2acebdc33cddf3673d076697a7bf0f48894dadf1"
   },
   {
@@ -187,7 +187,7 @@
       "angle-left.webp",
       "bird-company.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "56c885a937ceb2bbc97c40907bdc3e6a369e34548958aff892954ff15be956b2"
   },
   {
@@ -206,7 +206,7 @@
       "angle-front.webp",
       "angle-left-turn.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "0aadacb3e3b333906499d18e4a003e2f14be6006aa5b61d19926b969af05f62b"
   },
   {
@@ -225,7 +225,7 @@
       "angle-left-turn.webp",
       "bird-company.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "b2f496a75650122ecde4540a439bbfefc6946334c7daa9a6b262cf8af1958ca2"
   },
   {
@@ -243,7 +243,7 @@
     "refs": [
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Framing suggested by private FLUX.2 klein 4B study 12 on Kaggle. The only image inputs were the listed studio references.",
+    "origin": "Weidu Fanling with OpenAI image generation. Framing suggested by private FLUX.2 klein 4B study 12 on Kaggle. The only image inputs were the listed studio references.",
     "sha256": "bac79a09e450d61d57a179b4f80bad51318ba46eb00b83834e09b0191e91baad"
   },
   {
@@ -263,7 +263,7 @@
       "sky-signal.webp",
       "sky-mid.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "1f263bba0b2afe09efbd02c503d9eb025c90f56db8831744348c897a1ee0aba1"
   },
   {
@@ -284,7 +284,7 @@
       "sky-rustcircle.webp",
       "sky-tea.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "72cf043b0ec1b0d5615633f39ad2416a1aa279eee0f99b3f00dd6df9163b9b1a"
   },
   {
@@ -303,7 +303,7 @@
       "sky-mid.webp",
       "sky-rustcircle.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "ce2280b6f1ac8b44854bcfae7d3d5d45c69d1096a2d976a9798cf84d723940f1"
   },
   {
@@ -322,7 +322,7 @@
       "sky-lock.webp",
       "sky-mid.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "ac7584a0af27e94ba65dc21249ca50b4115266d045dbd9f7a3444efdcb67af2f"
   },
   {
@@ -342,7 +342,7 @@
       "move-suit.webp",
       "sky-signal.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d41b2d0da7ed10ae612e6dc9d8c625be3c66b48bb80c31568d5f04e0004c5675"
   }
 ]

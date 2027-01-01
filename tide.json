@@ -15,7 +15,7 @@
       "angle-whole-rear.webp",
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "d607d58536ebb63074018a654fbe6d2a4f92f2151bfdc7b15eee39b332ac2192"
   },
   {
@@ -34,7 +34,7 @@
       "angle-front.webp",
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "670c3982f5987b5e00e0417288b006335309a86f1e6afffeb3f92703a3387ee8"
   },
   {
@@ -53,7 +53,7 @@
       "angle-left.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "3cf77bc7d39d834173aacb6a201f97e2b2b69f21ec0e2d8bef3e2b42b3e2d0f5"
   },
   {
@@ -71,7 +71,7 @@
     "refs": [
       "angle-whole-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "42fd059efb924ba74ecffeb2e00d22feb19141829a0e28a5097bd0577766ff2b"
   },
   {
@@ -90,7 +90,7 @@
       "angle-left.webp",
       "angle-whole-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Framing inspired by private Kaggle study 03 from session 9, made with FLUX.2 klein 4B.",
+    "origin": "Weidu Fanling with OpenAI image generation. Framing inspired by private Kaggle study 03 from session 9, made with FLUX.2 klein 4B.",
     "sha256": "e06aff86f6b71a2ada2adac585528469d66958c9166b47179ee6410cf9a3262e"
   },
   {
@@ -109,7 +109,7 @@
       "angle-front.webp",
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Framing inspired by private Kaggle study 04 from session 9, made with FLUX.2 klein 4B.",
+    "origin": "Weidu Fanling with OpenAI image generation. Framing inspired by private Kaggle study 04 from session 9, made with FLUX.2 klein 4B.",
     "sha256": "02505eb0c134f2f1083f62196dbf8e13c246139086ef94ae1e3273d02431497e"
   },
   {
@@ -127,7 +127,7 @@
     "refs": [
       "angle-right.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Framing inspired by private Kaggle study 12 from session 9, made with FLUX.2 klein 4B.",
+    "origin": "Weidu Fanling with OpenAI image generation. Framing inspired by private Kaggle study 12 from session 9, made with FLUX.2 klein 4B.",
     "sha256": "950067a9494ca786796f9224a7ef334f974efdc2eac24922a98249074f341548"
   },
   {
@@ -146,7 +146,7 @@
       "angle-left.webp",
       "angle-whole-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Framing inspired by private Kaggle study 14 from session 9, made with FLUX.2 klein 4B.",
+    "origin": "Weidu Fanling with OpenAI image generation. Framing inspired by private Kaggle study 14 from session 9, made with FLUX.2 klein 4B.",
     "sha256": "070443982b5349287a45ae5ad48546c6420e16b4ce5d9f5437161d22bb5b2620"
   },
   {
@@ -165,7 +165,7 @@
       "angle-left.webp",
       "angle-whole-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation and a camera suggestion from Gemini.",
+    "origin": "Weidu Fanling with OpenAI image generation and a camera suggestion from Gemini.",
     "sha256": "b90d7a02413c723ed06de11011698da5e9475c056cc1c2014f4873736114e146"
   },
   {
@@ -184,7 +184,7 @@
       "angle-left.webp",
       "angle-silver.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation and a camera suggestion from Gemini.",
+    "origin": "Weidu Fanling with OpenAI image generation and a camera suggestion from Gemini.",
     "sha256": "31874426fdc765be73889496aef4a7d982c0014ae344e43dd6d823a14d756810"
   },
   {
@@ -202,7 +202,7 @@
     "refs": [
       "angle-cuff.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation and a camera suggestion from Gemini.",
+    "origin": "Weidu Fanling with OpenAI image generation and a camera suggestion from Gemini.",
     "sha256": "94424f82d9ddf2115b42c785608ec44c21cbf8b7164699c2d74a4600f30c3315"
   },
   {
@@ -221,7 +221,7 @@
       "angle-whole-right.webp",
       "angle-right.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation and a camera suggestion from Gemini.",
+    "origin": "Weidu Fanling with OpenAI image generation and a camera suggestion from Gemini.",
     "sha256": "f275def6584750c64c98d5792aee0f19ff46284e4ff1278636bec99593f19dac"
   },
   {
@@ -241,7 +241,7 @@
       "angle-above.webp",
       "angle-cuff.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation and a camera suggestion from Gemini.",
+    "origin": "Weidu Fanling with OpenAI image generation and a camera suggestion from Gemini.",
     "sha256": "7f79a495d47881fe8ad2f01fdea80fea4d1ee02dcac043736372745f58f3173d"
   },
   {
@@ -260,7 +260,7 @@
       "angle-left-rear.webp",
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "0b10ec4c23be27b639faef65648e1f0cb6dfb3dcb5b189c8c5275f87706e7261"
   },
   {
@@ -279,7 +279,7 @@
       "angle-left.webp",
       "angle-whole-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "72a703d636b9e544a1122fe34d7c4c36e2a98985c0e4a5d859b1288f4b2c08db"
   },
   {
@@ -298,7 +298,7 @@
       "angle-above.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "ffd840c3e69fa8ce8cbc63f712f10ef7a4cf5365b1d74f0a0640f61cec468edb"
   },
   {
@@ -317,7 +317,7 @@
       "angle-below.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "590fc373a30641d14d3d9bef20976cd30703382d92d6b4780f901aad79a57eb5"
   },
   {
@@ -336,7 +336,7 @@
       "angle-left.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "1b428c8a4e0431ade4b1fb53d843f857a79b472c34ae8c46e11a0a43baa12a30"
   },
   {
@@ -354,7 +354,7 @@
     "refs": [
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "85f5503d5307ee3e903da8e76881184362ffc6f878be4a88115d7e2be3385909"
   },
   {
@@ -373,7 +373,7 @@
       "angle-front.webp",
       "angle-right.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "14e8c1f611befc3d7a70c305ed9a6e7c45581878102cefbcf19602b90542eef8"
   },
   {
@@ -391,7 +391,7 @@
     "refs": [
       "angle-right.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "9fb67a5fddcd5b3dafb47ca5ea5d7525ea9bcb41a62db28c9cd9e6c986744828"
   },
   {
@@ -410,7 +410,7 @@
       "angle-whole-rear.webp",
       "angle-right.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation, using Cody’s studio references at 28.",
+    "origin": "Weidu Fanling with OpenAI image generation, using Cody’s studio references at 28.",
     "sha256": "b469dac70224a8a93d202950c2c1a7b58cc1dcc5a1b3c7bdafccc891e290acb0"
   }
 ]

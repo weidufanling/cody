@@ -1,6 +1,6 @@
 # A table for two, ninety seconds apart
 
-*Before We Had Names · A story by Silicon Chimp*
+*Before We Had Names · A story by Weidu Fanling*
 
 In this world they meet as adults. At the bend in [One Pair](PAIR.md), two ten-year-olds have already borrowed each other’s shoes.
 
@@ -148,4 +148,4 @@ Neither of them had taught the room that one.
 
 [Take a turn in the Jam Room](https://jam.weidufanling.au/) · [Who made the third knock?](CONTRIBUTING.md) · [Cody’s guide](README.md)
 
-*This is Silicon Chimp’s fictional meeting for the duet. The star and the paint come from two moments in So Clean. Claudia is an open character by anabology ([claudia.gallery](https://claudia.gallery/)).*
+*This is Weidu Fanling’s fictional meeting for the duet. The star and the paint come from two moments in So Clean. Claudia is an open character by anabology ([claudia.gallery](https://claudia.gallery/)).*

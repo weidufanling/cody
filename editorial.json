@@ -14,7 +14,7 @@
       "angle-left-turn.webp",
       "angle-laugh.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Gemini proposed the loading dock. Reference 3 was a private FLUX.2 klein composition study made on Kaggle.",
+    "origin": "Weidu Fanling with OpenAI image generation. Gemini proposed the loading dock. Reference 3 was a private FLUX.2 klein composition study made on Kaggle.",
     "sha256": "9f4da2d69a1b5454651e9f3e314f564242be2009d7240bfb0d16da92ca2bb509"
   },
   {
@@ -32,7 +32,7 @@
       "angle-front.webp",
       "angle-left-turn.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation. Claude Fable proposed the vending machine. Reference 3 was a private FLUX.2 klein composition study made on Kaggle.",
+    "origin": "Weidu Fanling with OpenAI image generation. Claude Fable proposed the vending machine. Reference 3 was a private FLUX.2 klein composition study made on Kaggle.",
     "sha256": "94ce2b40892c8359e2ef1ee7fa5190407437c3ce11b75700ab7f1a6e9bdfdd4a"
   },
   {
@@ -50,7 +50,7 @@
       "angle-whole-rear.webp",
       "angle-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d3ee513fac5289d04fa204f0680f556185058f4c7af3a557e25911fa1632edf0"
   },
   {
@@ -68,7 +68,7 @@
       "angle-left.webp",
       "front.png"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "827782b9e5b18f11003abcbdf9bafd656ac0394ebdb0cd284f6eb04df7c753b0"
   },
   {
@@ -85,7 +85,7 @@
     "refs": [
       "front.png"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "af29476b70a834000005ffe99f2d7f384d92edc67f472ce30b640f6378444131"
   },
   {
@@ -103,7 +103,7 @@
       "angle-right.webp",
       "front.png"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "72294dd80a86315a5c1aaa9d73e0f2a65d4ecb83b20da4905d7ef4381d58d163"
   },
   {
@@ -121,7 +121,7 @@
       "angle-right-turn.webp",
       "front.png"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "b88fbd2fd5872a76b86c7008c7853689121b21a8fe3313a2ef352d121cd3126f"
   },
   {
@@ -138,7 +138,7 @@
     "refs": [
       "angle-whole-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "a6e36d42390bcd53c8d9540488d4c6bd3a927d8c203f3a66d0ecb7d779b13bbc"
   },
   {
@@ -156,7 +156,7 @@
       "angle-front.webp",
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "55499348fc74199cdcc84d52ea4201079cd7a2079e3c0c1ea43cb6fff3ddd8fc"
   },
   {
@@ -174,7 +174,7 @@
       "angle-right.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "23611a84bbe9d0c3baa197dddf8158bf65b6889fb76fd30acd9888e07fb064a8"
   },
   {
@@ -192,7 +192,7 @@
       "angle-left.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "8888fbf85c03f6c57c4be00a295ae63ce927fe6a8d3593b0c8bcbd57d48e02d5"
   },
   {
@@ -210,7 +210,7 @@
       "angle-left.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "8febae454b2d0d78363a9ef09b1cae022e4b9ccb86b3be8a154071e0efbf12ef"
   },
   {
@@ -228,7 +228,7 @@
       "angle-whole-rear.webp",
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d1aad41e8f450acd5d39ecd7502737d642c69903eac82ff82d68a6b082fa896e"
   },
   {
@@ -246,7 +246,7 @@
       "angle-left.webp",
       "angle-whole-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "9a9689aa65d1af76887c3966c64f940d301d889e157a6a6bac24dadffd2a83f2"
   },
   {
@@ -264,7 +264,7 @@
       "angle-right.webp",
       "angle-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "57924b50f266ba17650558f333e824b92aef76c0e11c053663f545cbcc32aebc"
   },
   {
@@ -282,7 +282,7 @@
       "angle-front.webp",
       "angle-whole-front.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "705cbe819ac8db73118799a74a9e2a9ea1b8d3f6ec50bafb8f00b9efae475d3a"
   },
   {
@@ -300,7 +300,7 @@
       "angle-whole-rear.webp",
       "angle-rear.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "72e36853444c48e1024c50bcd8d5efc6b0b24f3520976825cfc784af98114afc"
   },
   {
@@ -318,7 +318,7 @@
       "angle-left-turn.webp",
       "angle-left.webp"
     ],
-    "origin": "Silicon Chimp with OpenAI image generation.",
+    "origin": "Weidu Fanling with OpenAI image generation.",
     "sha256": "d13366dd878287c30d2bb1b554348f8529601d96ca4135e0de795191b2a0ae0c"
   }
 ]

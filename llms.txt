@@ -1,4 +1,4 @@
-# Cody by Silicon Chimp
+# Cody by Weidu Fanling
 
 - [Make a music video](VIDEO.md)
 - [Performance and sync](DIRECT.md)

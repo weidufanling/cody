@@ -45,7 +45,7 @@ Show someone three pictures of Cody with different faces. Cover the red paint. A
 
 [Send a contribution](CONTRIBUTING.md) · [Make a shot](https://weidu-cody.gzed9.chatgpt.site/#make)
 
-*Writing starts developed with Claude Fable 5.2. Camera exercises developed with Gemini Neon. Adapted by Silicon Chimp for this guide.*
+*Writing starts developed with Claude Fable 5.2. Camera exercises developed with Gemini Neon. Adapted by Weidu Fanling for this guide.*
 
 ## The spare plate
 
