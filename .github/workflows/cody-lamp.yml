@@ -1,0 +1,36 @@
+name: Verify and import the House lights pack
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/cody-lamp.yml]
+permissions:
+  contents: read
+jobs:
+  release:
+    if: github.repository == 'weidufanling/cody' && github.ref == 'refs/heads/main' && github.event.before == '7efa90ddc5f137ae5f1a38eb6eccff2932a3ea5b'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Fetch the published pack and verify its size and both hashes
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --fail --silent --show-error --max-filesize 8529249 --max-time 180 'https://weidu-cody.gzed9.chatgpt.site/Cody-Lamp.zip' -o Cody-Lamp.zip
+          test "$(wc -c < Cody-Lamp.zip)" = '8529249'
+          echo 'c3ba8e67ece722930f2a3e932b1e48b755e479e8cee9bc5e5fdae245b4cf279e  Cody-Lamp.zip' | sha256sum -c -
+          test "$(git hash-object Cody-Lamp.zip)" = 'bbe46b1f04686322deb0f8645d81cfd1fb97128b'
+          unzip -tq Cody-Lamp.zip
+      - name: Store only the verified archive as a Git object
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          printf '{"encoding":"base64","content":"' >pack.json
+          base64 -w 0 Cody-Lamp.zip >>pack.json
+          printf '"}\n' >>pack.json
+          sha=$(gh api --method POST repos/weidufanling/cody/git/blobs --input pack.json --jq .sha)
+          test "$sha" = 'bbe46b1f04686322deb0f8645d81cfd1fb97128b'
+          echo "Verified Cody-Lamp.zip at $sha"
