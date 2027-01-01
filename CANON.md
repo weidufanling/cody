@@ -90,3 +90,9 @@ For a close match use the frame from that scene first. The turnaround is a studi
 In [Dead Air](AIR.md) the printer issues a ticket to a station neither Claudia can pronounce. In [The Age of Correspondence](EPOCH.md#on-the-other-end) the singer recognises the squeak of a chair in a recording. At the far end of the line someone has been waiting eleven years.
 
 In [The relief](SHIFT.md) Cody takes a turn at the station. Start with a sound anyone would recognise. Give the person at the other end time to recognise it too.
+
+## A wave from the beach
+
+At the end of [The relief](SHIFT.md) the train leaves. The woman on the platform keeps waving.
+
+In [Ground crew](KITE.md) Cody and Claudia take a sleeve and a scarlet mitten to the beach. Claudia is the singer who chose her name in the diner. The broadcaster from Chicago has her own history with Cody. See [Dead Air](AIR.md) for the day the two women met.

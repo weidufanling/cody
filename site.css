@@ -269,3 +269,29 @@
 .page p:has(span[id^="shift-"]) + h2{margin-top:.5em}
 .page img[src^="shift-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="shift-"]) p{overflow-wrap:anywhere}
+
+.tile img[data-photo="kite-thread.webp"]{object-position:50% 42%}
+
+.tile img[data-photo="kite-lesson.webp"]{object-position:50% 43%}
+
+.tile img[data-photo="kite-watches.webp"]{object-position:50% 46%}
+
+.tile img[data-photo="kite-pattern.webp"]{object-position:50% 47%}
+
+.tile img[data-photo="kite-tunnel.webp"]{object-position:50% 48%}
+
+.tile img[data-photo="kite-spool.webp"]{object-position:50% 6%}
+
+.tile img[data-photo="kite-glider.webp"]{object-position:50% 1%}
+
+.tile img[data-photo="kite-opposite.webp"]{object-position:50% 39%}
+
+#kite-title{overflow-wrap:anywhere;text-wrap:balance}
+.page:has(span[id^="kite-"]) :is(h1,h2,h3,li){overflow-wrap:anywhere}
+@media(max-width:410px){#kite-title{font-size:clamp(2rem,10vw,2.5rem)}}
+
+#kite{scroll-margin-top:8rem}
+.page span[id^="kite-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="kite-"]) + h2{margin-top:.5em}
+.page img[src^="kite-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="kite-"]) p{overflow-wrap:anywhere}

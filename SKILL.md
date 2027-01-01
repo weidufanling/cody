@@ -44,3 +44,5 @@ The deep end has its own cast notes under history.lane in cody.json. Match each 
 For Dead Air, read EPOCH.md and AIR.md. Choose from air.json and history.air.cast in cody.json. Match each Claudia to her own adult reference. The singer’s sheet at claudia.gallery is an external link. The performance tools still use the studio sittings.
 
 For The relief read SHIFT.md and the final scene in EPOCH.md. Match the camera angle and age in shift.json. Leave the original studio reference sets intact.
+
+For Ground crew read KITE.md and the final scene in SHIFT.md. Claudia is the singer from the diner. Match the camera angle and age in kite.json. Leave the original studio reference sets intact.

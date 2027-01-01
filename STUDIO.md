@@ -88,3 +88,7 @@ Try [making the whale breathe](FIN.md#choosing-a-reference). Shoot a pair of car
 ## The listening station
 
 [The relief](SHIFT.md#choosing-a-reference) shows how to match a portrait to an action. Match the age and angle of the performer before changing the room.
+
+## A wave from the beach
+
+[Ground crew](KITE.md#choosing-a-reference) pairs Cody with the singer. Use the same gust to move the fabric of the kite and the ends of their hair.

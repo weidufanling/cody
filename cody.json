@@ -6,7 +6,7 @@
     "he/him",
     "she/her"
   ],
-  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight. The relief follows Cody at 28.",
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight. The relief follows Cody at 28. Ground crew follows Cody at 28.",
   "identity": {
     "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
     "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "2.8.0",
+  "version": "2.9.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -216,6 +216,28 @@
         "EPOCH.md"
       ],
       "continuity": "The listening station on the second ticket in The Age of Correspondence."
+    },
+    "kite": {
+      "title": "The other side of the glass",
+      "story": "KITE.md",
+      "age": 28,
+      "scope": "A girl on a train wants her mum to know she waved back. Cody and Claudia take a twelve-foot mitten to the beach.",
+      "cover": "kite-lesson.webp",
+      "photographs": "kite.json",
+      "pack": "Cody-Kite.zip",
+      "cast": {
+        "Cody": "Follow the blue temple on Cody’s left and the long pale lock on the right. On the left the red paint crosses the brow and breaks above a second stroke on the cheek. The right eye has the shorter mark.",
+        "Claudia": "The singer has a black bob with an orange streak and an eight-pointed star in her hair on her left. Keep the star on her own left when the camera moves. This is the friend Cody met in the diner."
+      },
+      "byline": "Weidu Fanling with Codex",
+      "credit": "Claude Fable suggested the two watches, the book of bad goodbyes and the last watch on the beach. Gemini proposed the reel at Cody’s hip, the sun in Claudia’s eyes and the sand on his knuckles. A private study on Kaggle suggested the rhyme between a red mitten by the door and a red light across the dunes. Weidu Fanling made the finished photographs with OpenAI image generation.",
+      "collection": "Ground crew",
+      "earlier_stories": [
+        "SHIFT.md",
+        "AIR.md",
+        "EPOCH.md"
+      ],
+      "continuity": "The waving hand at the end of The relief. Cody is with the singer he met in the diner."
     }
   }
 }

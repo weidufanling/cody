@@ -33,6 +33,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [Ground crew](KITE.md)
+- [Ground crew pictures and prompts](kite.json)
 - [The relief](SHIFT.md)
 - [The relief pictures and prompts](shift.json)
 - [Dead Air](AIR.md)
