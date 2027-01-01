@@ -32,6 +32,8 @@ The [adult studio references](STUDIO.md) are synthetic images by Weidu Fanling w
 
 [Dead Air](AIR.md) and [The Age of Correspondence](EPOCH.md) are by Weidu Fanling with Codex. Weidu Fanling made the photographs with OpenAI image generation. The broadcaster and Cody take their adult likenesses from Fixed point. The singer uses the original reference sheet from claudia.gallery. See the [picture notes](air.json) for individual credits. Claudia was created by anabology.
 
+[The relief](SHIFT.md) is by Weidu Fanling with Codex. Claude Fable suggested the wrist taps and the balancing act above the chair. Gemini proposed the windblown score and the hollow in the floor. Weidu Fanling used Kaggle for composition studies and OpenAI image generation for the finished photographs. See the [picture notes](shift.json) for individual credits. Claudia was created by anabology.
+
 ## Make something
 
 [Music video permissions for Cody Studio 2.0](https://github.com/weidufanling/cody/blob/main/CREDITS.md#make-something) also cover earlier copies of the same downloads, including those with an older permission note.

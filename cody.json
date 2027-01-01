@@ -6,7 +6,7 @@
     "he/him",
     "she/her"
   ],
-  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight.",
+  "age": "The adult duet uses a late-twenties look. See the illustrated boyhood chapter for Cody at nine. Spin cycle follows Cody at twenty-eight. Fixed point follows Cody at forty-five. Saturday rate revisits twenty-eight from forty-five. Freewheel imagines Cody at seventy. The high board follows Cody at 28. The back row follows Cody at 28. The back half follows Cody at 28. Class 17 follows Cody at 45. Low bridge follows Cody at 28. The deep end follows Cody at 10. In Dead Air, Cody and Chicago Claudia are forty-five and the singer is twenty-eight. The relief follows Cody at 28.",
   "identity": {
     "close": "Cody is an androgynous adult in the late twenties with a pale, fine-boned face, grey-blue eyes and a softly pointed chin. A choppy platinum shag falls into a long wispy lock on Cody’s right. The hair is feathered at the nape, with an icy-blue patch at Cody’s left temple. A broad, broken red brush mark crosses the left brow and eye towards the nose. A separate diagonal slash cuts across the left cheek. A shorter red mark sits under the right eye. Both ears have silver hoops with circular drop charms.",
     "wide": "Cody is a slim, androgynous adult in the late twenties with a platinum shag, a wisp of icy blue at the left temple, red asymmetric face paint strongest over the left eye, and swinging silver drop hoops."
@@ -38,7 +38,7 @@
     "Watch the first, middle and last frames and the fastest movement. Check lip timing against the actual vocal.",
     "Keep Claudia’s star, orange streak and headset with Claudia, except in an intentional handoff."
   ],
-  "version": "2.7.0",
+  "version": "2.8.0",
   "gesture": "Two taps. Wait for the reply, however late it comes.",
   "places": [
     "The Four Windows",
@@ -196,6 +196,26 @@
         "PAIR.md",
         "STORY.md"
       ]
+    },
+    "shift": {
+      "title": "Four minutes",
+      "story": "SHIFT.md",
+      "age": 28,
+      "scope": "Cody gets four hours at Sunday rates to sing one note. A girl on a train has been waiting eleven years to hear it.",
+      "cover": "shift-clock.webp",
+      "photographs": "shift.json",
+      "pack": "Cody-Shift.zip",
+      "cast": {
+        "Cody": "Follow the blue temple on Cody’s left and the long pale lock on the right. On the left the red paint crosses the brow and breaks above a second stroke on the cheek. The right eye has the shorter mark."
+      },
+      "byline": "Weidu Fanling with Codex",
+      "credit": "Claude Fable suggested the wrist taps and the balancing act above the chair. Gemini proposed the windblown score and the hollow in the floor. Weidu Fanling used Kaggle for composition studies and OpenAI image generation for the finished photographs.",
+      "collection": "The relief",
+      "earlier_stories": [
+        "AIR.md",
+        "EPOCH.md"
+      ],
+      "continuity": "The listening station on the second ticket in The Age of Correspondence."
     }
   }
 }

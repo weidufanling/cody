@@ -84,3 +84,9 @@ For a close match use the frame from that scene first. The turnaround is a studi
 [Dead Air](AIR.md) puts two Claudias on either side of one radio desk. The Black broadcaster from Chicago grew up calling races. She and Cody learnt to skate together. The white AI singer with the orange star remembers the diner. Each has a history the other would have to ask about. Listen for the moment the broadcaster recognises the singer’s two taps.
 
 [The Age of Correspondence](EPOCH.md) follows the consequences of getting an answer before anybody has asked the question. This is Weidu Fanling’s crossover with [anabology’s open character](https://claudia.gallery/claudia/). The [third knock](SCENES.md) is still open.
+
+## The listening station
+
+In [Dead Air](AIR.md) the printer issues a ticket to a station neither Claudia can pronounce. In [The Age of Correspondence](EPOCH.md#on-the-other-end) the singer recognises the squeak of a chair in a recording. At the far end of the line someone has been waiting eleven years.
+
+In [The relief](SHIFT.md) Cody takes a turn at the station. Start with a sound anyone would recognise. Give the person at the other end time to recognise it too.

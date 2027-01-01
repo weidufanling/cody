@@ -42,3 +42,5 @@ For Low bridge use FIN.md and fin.json. Keep Cody at 28. Choose the matching vie
 The deep end has its own cast notes under history.lane in cody.json. Match each angle to the photographs and illustrations in the entry’s reference list, in order. Keep these childhood pictures separate from the adult performance tools.
 
 For Dead Air, read EPOCH.md and AIR.md. Choose from air.json and history.air.cast in cody.json. Match each Claudia to her own adult reference. The singer’s sheet at claudia.gallery is an external link. The performance tools still use the studio sittings.
+
+For The relief read SHIFT.md and the final scene in EPOCH.md. Match the camera angle and age in shift.json. Leave the original studio reference sets intact.

@@ -33,6 +33,8 @@
 - [Illustrated stories, captions and generation prompts](books.json)
 - [Gallery](gallery.json)
 - [Studio references](angles.json)
+- [The relief](SHIFT.md)
+- [The relief pictures and prompts](shift.json)
 - [Dead Air](AIR.md)
 - [The Age of Correspondence](EPOCH.md)
 - [Dead Air pictures and prompts](air.json)

@@ -1,5 +1,11 @@
 # Cody through time
 
+## 2.8.0 · The relief · 1 January 2027
+
+[The relief](SHIFT.md) continues [The Age of Correspondence](EPOCH.md). Cody gets four hours at Sunday rates to sing one note. A girl on a train has been waiting eleven years to hear it.
+
+The [captioned pack](Cody-Shift.zip) contains 18 photographs. The [index](shift.json) records the original prompt, camera angle and references in order. The gallery now holds 382 standalone works, four studies and 24 film stills.
+
 ## 2.7.0 · Dead Air · 1 January 2027
 
 [Dead Air](AIR.md) opens [The Age of Correspondence](EPOCH.md). Two women called Claudia meet on live radio. They both know Cody. When they ring her up, they get an answer before they can ask the question.

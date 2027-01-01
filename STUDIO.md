@@ -84,3 +84,7 @@ Try [making the whale breathe](FIN.md#choosing-a-reference). Shoot a pair of car
 ## At the radio desk
 
 [Dead Air](AIR.md#choosing-a-reference) brings three adults into the same room. Choose the broadcaster, the singer or Cody before you choose the camera angle.
+
+## The listening station
+
+[The relief](SHIFT.md#choosing-a-reference) shows how to match a portrait to an action. Match the age and angle of the performer before changing the room.

@@ -243,3 +243,29 @@
 .page p:has(span[id^="air-"]) + h2{margin-top:.5em}
 .page img[src^="air-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
 .page:has(span[id^="air-"]) p{overflow-wrap:anywhere}
+
+.tile img[data-photo="shift-wrist.webp"]{object-position:50% 38%}
+
+.tile img[data-photo="shift-hover.webp"]{object-position:50% 27%}
+
+.tile img[data-photo="shift-supper.webp"]{object-position:50% 39%}
+
+.tile img[data-photo="shift-laugh.webp"]{object-position:50% 43%}
+
+.tile img[data-photo="shift-stairs.webp"]{object-position:50% 38%}
+
+.tile img[data-photo="shift-clock.webp"]{object-position:50% 40%}
+
+.tile img[data-photo="shift-tea.webp"]{object-position:50% 22%}
+
+.tile img[data-photo="shift-coat.webp"]{object-position:50% 41%}
+
+#shift-title{overflow-wrap:anywhere;text-wrap:balance}
+.page:has(span[id^="shift-"]) :is(h1,h2,h3,li){overflow-wrap:anywhere}
+@media(max-width:410px){#shift-title{font-size:clamp(2rem,10vw,2.5rem)}}
+
+#shift{scroll-margin-top:8rem}
+.page span[id^="shift-"]{display:block;scroll-margin-top:1rem}
+.page p:has(span[id^="shift-"]) + h2{margin-top:.5em}
+.page img[src^="shift-"]{height:auto;max-height:72vh;object-fit:contain;background:#061013}
+.page:has(span[id^="shift-"]) p{overflow-wrap:anywhere}

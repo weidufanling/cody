@@ -442,6 +442,224 @@ def video_permissions(credits):
     return credits[start:credits.index(b"## Where the materials come from", start)].strip()
 
 
+class ShiftTests(unittest.TestCase):
+    def test_shift(self):
+        photos = cody.shift()
+        items = [g for g in cody.read_json("gallery.json") if g["category"] == "The relief"]
+        self.assertEqual(list(photos), [p["file"] for p in items])
+        self.assertIn(cody.DATA["history"]["shift"]["cover"], photos)
+        ages = sorted({p["age"] for p in photos.values()})
+        self.assertEqual(cody.DATA["history"]["shift"]["age"], ages[0] if len(ages) == 1 else ages)
+        guide = cody.local_file("SHIFT.html").read_text()
+        self.assertEqual(guide.count('class="shot-prompt"'), len(photos))
+        for href in ("SKY.html#three-ages", "EPOCH.html", "AIR.html", "index.html#shift"):
+            self.assertIn('href="' + href + '"', guide)
+        for item in items:
+            photo = photos[item["file"]]
+            self.assertIn(photo["age"], (28,45))
+            self.assertIn(f"Cody at {photo['age']} ·", item["source"])
+            self.assertEqual(photo["caption"], item["line"])
+            self.assertEqual(photo["alt"], item["alt"])
+            self.assertEqual(photo["title"], item["title"])
+            self.assertEqual(guide.count('id="' + photo["id"] + '"'), 1)
+            self.assertIn('src="%s" width="%d" height="%d"' % (
+                photo["file"], photo["width"], photo["height"]), guide)
+            self.assertGreaterEqual(min(photo["width"], photo["height"]), 1024)
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + photo["file"]], photo["file"])
+
+    def test_shift_context(self):
+        shots = cody.gallery("the relief")["matches"]
+        records = cody.shift()
+        self.assertEqual([p["file"] for p in shots if p["category"] == "The relief"],list(records))
+        guide = cody.context("shift", "Choosing a reference")["markdown"]
+        self.assertIn("angle", guide)
+        cast = cody.DATA["history"]["shift"]["cast"]
+        self.assertEqual(set(cast), {"Cody"})
+        for name, details in cast.items():
+            self.assertIn("**" + name + ".** " + details, guide)
+        self.assertIn("left", cast["Cody"])
+        self.assertEqual(cody.DATA["history"]["shift"]["earlier_stories"], ["AIR.md","EPOCH.md"])
+        for name in ["shift.json", "SHIFT.md", "EPOCH.md", *records]:
+            self.assertEqual(mcp.RESOURCES["cody://kit/" + name], name)
+        for record in records.values():
+            self.assertIn("(#" + record["id"] + ")", guide)
+
+    def test_shift_pack(self):
+        import re
+        from zipfile import ZipFile
+        archive = cody.local_file("Cody-Shift.zip")
+        self.assertLess(archive.stat().st_size, 16_000_000)
+        with ZipFile(archive) as pack:
+            self.assertEqual(len(pack.namelist()), 2 * len(cody.shift()) + 4)
+            body=pack.read("SHIFT.md").decode()
+            self.assertTrue(body.startswith("# The relief"))
+            self.assertIn("CREDITS.md",body)
+            self.assertIn(cody.DATA["history"]["shift"]["byline"],body)
+            self.assertIn(cody.DATA["history"]["shift"]["credit"],body)
+            self.assertIn("(https://weidu-cody.gzed9.chatgpt.site/EPOCH.html)",body)
+            for filename in re.findall(r"\]\((shift-[\w-]+\.webp)\)", body):
+                self.assertIn(filename,pack.namelist())
+            self.assertEqual(json.loads(pack.read("shift.json")), cody.read_json("shift.json"))
+            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            for photo in cody.shift().values():
+                self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
+                caption = pack.read(photo["id"] + ".txt").decode()
+                self.assertTrue(caption.startswith("The relief. " + photo["title"] + "."))
+                self.assertIn(photo["alt"], caption)
+
+    def test_shift_bad_names(self):
+        with TemporaryDirectory() as tmp, patch.object(cody, "ROOT", Path(tmp)):
+            for key in ("shift-../private", "shift-/tmp/test", "after-dock", "shift-"):
+                shot = dict.fromkeys(["caption","title","alt","prompt","group","origin","angle"],"Test")
+                shot.update(id=key, file=key+".webp", category="The relief")
+                for index in ("gallery.json", "shift.json"):
+                    (Path(tmp) / index).write_text(json.dumps([shot]))
+                with self.assertRaises(ValueError):
+                    cody.shift()
+                self.assertEqual(mcp.photo_resources("shift"), {})
+            self.assertEqual(mcp.photo_resources("../unknown"), {})
+            with self.assertRaises(ValueError):
+                cody.photographs("../unknown")
+
+    def test_shift_references(self):
+        items = cody.read_json("gallery.json")
+        batch = cody.shift()
+        manifest = cody.read_json("manifest.json")
+        name, photo = next(iter(batch.items()))
+        source = photo["refs"][0]
+        wrong_age = "wheel-nape.webp"
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "shift" else orig(k)):
+            cody.check_location("shift", items, manifest)
+            for refs in ([wrong_age], ["reunion.png"], ["lane-peg.webp"], [name], [], ["angle-unknown.webp"], ["nonsense.webp"], ["thunder-01.webp"], [source, source],
+                         [42], "angle-front.webp", list(batch)[1:2]):
+                with patch.dict(photo, refs=refs), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("shift", items, manifest)
+            for age in (10, 70, 18, 9, "45", 45.0, None, False):
+                with patch.dict(photo, age=age), self.assertRaisesRegex(ValueError, "references"):
+                    cody.check_location("shift", items, manifest)
+
+    def test_shift_mcp(self):
+        import base64
+        result = mcp.call({"name": "cody_context", "arguments": {
+            "topic": "shift", "section": "Choosing a reference"}})
+        self.assertFalse(result["isError"])
+        self.assertEqual(json.loads(result["content"][0]["text"])["file"], "SHIFT.md")
+        index = mcp.resource("cody://kit/shift.json", read=True)
+        self.assertEqual(json.loads(index["text"]), cody.read_json("shift.json"))
+        hero = cody.DATA["history"]["shift"]["cover"]
+        art = mcp.resource("cody://kit/" + hero, read=True)
+        self.assertEqual(art["mimeType"], "image/webp")
+        self.assertEqual(base64.b64decode(art["blob"]), cody.local_file(hero).read_bytes())
+
+    def test_shift_entry_points(self):
+        from html import escape
+        import re
+        from zipfile import ZipFile
+        record = cody.DATA["history"]["shift"]
+        self.assertEqual(record["story"], "SHIFT.md")
+        self.assertEqual(record["photographs"], "shift.json")
+        self.assertEqual(record["pack"], "Cody-Shift.zip")
+        address = "https://weidu-cody.gzed9.chatgpt.site/"
+        cover = cody.shift()[record["cover"]]
+        home = cody.local_file("index.html").read_text()
+        self.assertIn('aria-labelledby="shift-title"', home)
+        self.assertIn('id="shift-title">' + escape(record["title"]), home)
+        self.assertIn('href="#picture=' + cover["file"] + '"', home)
+        self.assertIn('alt="' + escape(cover["alt"]) + '"', home)
+        guide = cody.local_file("SHIFT.html").read_text()
+        self.assertIn('property="og:image" content="' + address + cover["file"] + '"', guide)
+        self.assertIn('content="' + escape(record["scope"]), guide)
+        for text in (home, guide):
+            self.assertIn('href="Cody-Shift.zip"', text)
+        self.assertIn(address + "#shift", cody.local_file("README.md").read_text())
+        with ZipFile(cody.local_file(record["pack"])) as pack:
+            instructions = pack.read("Read me.txt").decode()
+            for filename in ("EPOCH.html", "SHIFT.html", "AIR.html"):
+                self.assertIn(address + filename, instructions)
+                self.assertTrue(cody.local_file(filename).is_file())
+
+    def test_shift_reference_links(self):
+        guide = cody.local_file("SHIFT.html").read_text()
+        self.assertIn('href="angles.html#left~right"', guide)
+        self.assertIn('href="#choosing-a-reference"', guide)
+        records = cody.shift()
+        earlier = {p["file"]:28 for p in cody.read_json("angles.json")}
+        for key in ("after","bird","sky","move","spin","tide","aisle","trot","crumb","fin","air"):
+            earlier.update({name:p.get("age",cody.PHOTO_SETS[key].get("age"))
+                            for name,p in cody.photographs(key).items()})
+        for record in records.values():
+            fragment = guide.split('<span id="' + record["id"] + '"></span>', 1)[1].split('<span id="shift-', 1)[0]
+            self.assertIn('href="index.html#picture=' + record["file"] + '"', fragment)
+            pos = 0
+            for ref in record["refs"]:
+                target = 'href="' + ref + '"'
+                self.assertIn(target, fragment[pos:])
+                pos = fragment.find(target, pos) + len(target)
+                self.assertTrue(cody.local_file(ref).is_file())
+                self.assertEqual(earlier[ref], record["age"])
+                self.assertEqual(mcp.RESOURCES["cody://kit/" + ref], ref)
+            earlier[record["file"]] = record["age"]
+
+    def test_shift_separate_from_performance(self):
+        session = set(cody.shift()) | {cody.SINGER_SHEET}
+        for age in [None, *cody.STUDIO_SHOTS]:
+            for angle in cody.ANGLES:
+                for framing in ("close", "wide"):
+                    self.assertTrue(session.isdisjoint(cody.studio_refs(age, angle, framing)))
+            for look in cody.DATA["looks"]:
+                shot = cody.shot("Two taps at the table", look, age=age, duo=True, memory_age=10)
+                self.assertTrue(session.isdisjoint(shot["references"]))
+                self.assertIn("adult", shot["prompt"])
+        with self.assertRaises(ValueError):
+            cody.shot("Two taps", age=10)
+        with self.assertRaises(ValueError):
+            cody.studio_refs(age=10)
+
+    def test_shift_only_earlier_photographs(self):
+        batch = cody.shift()
+        names = list(batch)
+        items = cody.read_json("gallery.json")
+        manifest = cody.read_json("manifest.json")
+        with patch.object(cody, "photographs", side_effect=lambda k, orig=cody.photographs: batch if k == "shift" else orig(k)):
+            first = batch[names[0]]
+            for source, age in (("sky-mid.webp",45),("air-platform.webp",45),
+                                ("angle-left.webp",28),("fin-fuel.webp",28)):
+                # Patch the final shot so no dependent reference changes age.
+                last = batch[names[-1]]
+                with patch.dict(last, refs=[source],age=age):
+                    cody.check_location("shift",items,manifest)
+                    with self.assertRaisesRegex(ValueError,"references"):
+                        cody.check_location("shift",items,{k:v for k,v in manifest.items() if k!=source})
+                with patch.dict(last,refs=[source],age=(45 if age == 28 else 28)),self.assertRaisesRegex(ValueError,"references"):
+                    cody.check_location("shift",items,manifest)
+            for bad in ("https://example.com/portrait.png", cody.SINGER_SHEET, "pair-01.webp"):
+                with patch.dict(first,refs=[bad]), self.assertRaisesRegex(ValueError,"references"):
+                    cody.check_location("shift",items,manifest)
+            if len(names) > 1:
+                with patch.dict(last,refs=[names[0]],age=first["age"]):
+                    cody.check_location("shift",items,manifest)
+                with patch.dict(last,refs=[names[0]],age=(45 if first["age"] == 28 else 28)), self.assertRaisesRegex(ValueError,"references"):
+                    cody.check_location("shift",items,manifest)
+                with patch.dict(first,refs=[names[-1]]), self.assertRaisesRegex(ValueError,"references"):
+                    cody.check_location("shift",items,manifest)
+
+    def test_shift_continuity(self):
+        record = cody.DATA["history"]["shift"]
+        self.assertEqual(record["earlier_stories"], ["AIR.md","EPOCH.md"])
+        self.assertIn("chair", cody.context("epoch","On the other end")["markdown"])
+        self.assertIn(record["byline"],cody.local_file("SHIFT.md").read_text())
+        self.assertIn(record["credit"],cody.local_file("SHIFT.md").read_text())
+        self.assertIn(record["credit"],cody.local_file("CREDITS.md").read_text())
+        self.assertIn(record["byline"],cody.local_file("CREDITS.md").read_text())
+        for name in ("README.md","CANON.md","llms.txt","TOOLS.md"):
+            raw = cody.local_file(name).read_text()
+            for link in ("(SHIFT.md)","(EPOCH.md)","(AIR.md)"):
+                self.assertIn(link,raw)
+        for name in ("CANON.html","index.html"):
+            self.assertIn('href="SHIFT.html"',cody.local_file(name).read_text())
+        self.assertIn('href="index.html#shift"',cody.local_file("SHIFT.html").read_text())
+
+
 class AirTests(unittest.TestCase):
     def test_air(self):
         photos = cody.air()
@@ -500,7 +718,7 @@ class AirTests(unittest.TestCase):
                 for filename in re.findall(r"\]\((air-[\w-]+\.webp)\)", body):
                     self.assertIn(filename,pack.namelist())
             self.assertEqual(json.loads(pack.read("air.json")), cody.read_json("air.json"))
-            self.assertEqual(pack.read("CREDITS.md"), cody.local_file("CREDITS.md").read_bytes())
+            self.assertEqual(hashlib.sha256(pack.read("CREDITS.md")).hexdigest(), "a778be509d793f4846f0277bfa6c94cb81ef5fb67a6661941714b71de142273c")
             for photo in cody.air().values():
                 self.assertEqual(hashlib.sha256(pack.read(photo["file"])).hexdigest(), photo["sha256"])
                 caption = pack.read(photo["id"] + ".txt").decode()
@@ -1898,7 +2116,7 @@ class StudioTests(unittest.TestCase):
         from zipfile import ZipFile
         terms = cody.local_file("CREDITS.md").read_bytes()
         archives = sorted(cody.local_file("manifest.json").parent.glob("Cody-*.zip"))
-        self.assertGreaterEqual(len(archives), 16)
+        self.assertGreaterEqual(len(archives), 17)
         for archive in archives:
             with self.subTest(archive=archive.name), ZipFile(archive) as pack:
                 if archive.name == "Cody-Studio.zip":
@@ -1920,6 +2138,8 @@ class StudioTests(unittest.TestCase):
                 elif archive.name == "Cody-Lane.zip":
                     self.assertEqual(hashlib.sha256(credits).hexdigest(), "73efcac05878b5f44ed2ef17215c1987b77933c15e48b0cc12997169e531c97b")
                 elif archive.name == "Cody-Air.zip":
+                    self.assertEqual(hashlib.sha256(credits).hexdigest(), "a778be509d793f4846f0277bfa6c94cb81ef5fb67a6661941714b71de142273c")
+                elif archive.name == "Cody-Shift.zip":
                     self.assertEqual(credits, terms)
                 else:
                     self.assertEqual(hashlib.sha256(credits).hexdigest(), "a9ccf25c919ff98e99f1f1120b6a78ffed93679b79fb27985496e26f4695c467")
